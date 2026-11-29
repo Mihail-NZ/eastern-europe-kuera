@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "categories": [
     {
       "id": "industry",
@@ -1971,6 +1971,1612 @@
           "lang": "현지어"
         }
       ]
+    },
+    {
+        "id":  "hungary-new-gov-battery-regulation-korean-firms-fined-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리"
+                      ],
+        "tags":  [
+                     "한국",
+                     "배터리",
+                     "환경규제",
+                     "삼성SDI",
+                     "SK온",
+                     "정권교체"
+                 ],
+        "title":  "헝가리 머저르 정부, 배터리 규제 강화…한국 기업 잇단 과징금",
+        "summary":  "2026년 4월 총선으로 출범한 머저르 페테르 정부가 배터리 공장에 대한 환경·안전 감독을 대폭 강화했다. 전담 감독기구 신설과 과징금 상한 인상이 추진되는 가운데 SK온·삼성SDI·에코프로비엠 등 한국 기업이 잇따라 제재를 받았다.",
+        "points":  [
+                       "머저르 총리는 9월 배터리 제조·재활용 시설을 감독할 새 환경 당국 신설과 대형 오염 기업 과징금 상한을 50억 포린트로 올리는 방안을 발표했다.",
+                       "5년 안에 세 번 환경 규정을 어긴 대기업에는 연 순매출의 최소 0.5%를 과징금으로 물리는 방안도 제시됐으며, 총리는 삼성SDI 괴드 공장을 직접 예로 들었다.",
+                       "SK온은 8월과 9월 각 1억 포린트, 삼성SDI는 환경허가 조건 위반으로 500만 포린트의 과징금을 받았고, 에코프로비엠은 일부 작업 중단 뒤 시정 후 재가동했다."
+                   ],
+        "why":  "한국 배터리 기업의 헝가리 누적 투자는 80억 달러를 넘어, 규제 불확실성이 길어지면 증설 지연이나 후속 투자의 타국 이전으로 이어질 수 있다.",
+        "published":  "2026-11-17",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "MTN 머니투데이방송 – 헝가리 규제 강화에 K배터리 현지화 전략 ‘시험대’",
+                            "url":  "https://news.mtn.co.kr/article/2026111616394558478",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Reuters(Kitco 게재) – Hungary to create watchdog to oversee EV battery plants, boost fines for polluters",
+                            "url":  "https://www.kitco.com/news/off-the-wire/2026-09-03/hungary-create-watchdog-oversee-ev-battery-plants-boost-fines",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "samsung-sdi-hungary-bmw-gen6-46-series-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리"
+                      ],
+        "tags":  [
+                     "한국",
+                     "배터리",
+                     "삼성SDI",
+                     "BMW",
+                     "전기차"
+                 ],
+        "title":  "삼성SDI, BMW 6세대 배터리 공급사 선정…헝가리서 46시리즈 생산",
+        "summary":  "BMW그룹이 11월 9일 노이어 클라쎄용 6세대 배터리 셀 공급사로 삼성SDI와 LG에너지솔루션을 추가 선정했다. 삼성SDI는 헝가리 괴드 공장에 46시리즈 원통형 라인을 구축 중이며 2028년 양산을 목표로 한다.",
+        "points":  [
+                       "BMW의 유럽 셀 공급사는 CATL·EVE에너지 등 중국 2곳에 삼성SDI가 더해져 3곳이 됐고, LG에너지솔루션은 미국에서 공급한다.",
+                       "공급 셀은 46시리즈 원통형(4695·46120)으로, BMW는 이전 세대보다 에너지 밀도가 약 20% 높다고 설명했다.",
+                       "BMW는 생산 거점 가까이에서 조달하는 ‘현지 생산·현지 공급’ 원칙으로 공급사를 골랐으며, 계약 규모는 공개되지 않았다."
+                   ],
+        "why":  "규제 논란 속에서도 헝가리 공장이 유럽 완성차의 차세대 배터리 거점으로 자리매김해, 한국 배터리의 중동부유럽 생산 기반이 계속 커질 것임을 보여준다.",
+        "published":  "2026-11-09",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "지디넷코리아 – LG엔솔·삼성SDI, BMW ‘46시리즈’ 동반 수주…차세대 배터리 격전",
+                            "url":  "https://zdnet.co.kr/view?no=20261110102020",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "electrive – BMW to source battery cells from LGES and Samsung SDI",
+                            "url":  "https://www.electrive.com/2026/11/09/bmw-to-source-battery-cells-from-lges-and-samsung-sdi/",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-trade-chief-hungary-battery-esg-declaration-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리"
+                      ],
+        "tags":  [
+                     "한국",
+                     "배터리",
+                     "통상",
+                     "ESG",
+                     "경제외교"
+                 ],
+        "title":  "통상교섭본부장 헝가리行…한국 배터리 기업 ESG 공동선언",
+        "summary":  "박정성 산업통상부 통상교섭본부장이 11월 9일 부다페스트를 찾아 헝가리 부총리·장관들과 면담하고 한국 배터리 기업들의 애로를 전달했다. 같은 날 삼성SDI·SK온 등 진출 기업은 환경·안전·인권 준수를 약속하는 공동선언을 채택했다.",
+        "points":  [
+                       "박 본부장은 오르반 어니터 부총리 겸 외교장관, 커피터니 이슈트반 경제에너지장관 등을 만나 EU 배터리 규정 대비 시간 확보와 합리적 적용을 요청했다.",
+                       "공동선언에는 삼성SDI, SK온, 에코프로비엠, 동화일렉트로라이트, 더블유씨피, 성일하이텍이 참여해 대기·수질·토양 보호와 외국인 노동자 권리 존중을 약속했다.",
+                       "헝가리 경제에너지장관은 한국이 헝가리의 3대 교역·투자 상대국이며 2026년 양국 교역·산업 협력이 10% 늘었다고 밝혔다."
+                   ],
+        "why":  "헝가리 새 정부의 규제 강화에 한국 정부가 직접 외교적 대응에 나선 첫 고위급 조치로, 기업의 자율 준수 약속과 정부 간 협의가 한국 배터리 투자의 향방을 가를 전망이다.",
+        "published":  "2026-11-09",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "헤럴드경제(The Herald Business) – Korea sends trade chief to Hungary to support battery firms amid tightening regulations",
+                            "url":  "https://biz.heraldcorp.com/article/10931222",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Daily News Hungary – South Korean battery firms in Hungary issue joint declaration about safety and foreign workers’ rights",
+                            "url":  "https://dailynewshungary.com/korean-battery-firms-hungary-declaration/",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "연합뉴스(서플 게재) – 헝가리 신정부 배터리규제에 업계 촉각…정부 외교지원 목소리도",
+                            "url":  "https://supple.kr/news/cmwgyy7plrlgxal9pjh3t3thn",
+                            "lang":  "KR"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-chunmoo-cgr080-third-executive-local-plant",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "천무",
+                     "한화에어로스페이스",
+                     "현지생산",
+                     "합작법인"
+                 ],
+        "title":  "천무 유도탄 폴란드 현지생산 본격화…5.6조 계약 뒤 공장 착공",
+        "summary":  "한화에어로스페이스는 2025년 12월 29일 폴란드 군비청과 천무용 CGR-080 유도미사일을 공급하는 약 5조6천억 원 규모 3차 실행계약을 맺었다. 이 미사일은 한화와 WB그룹의 합작법인이 폴란드에서 생산하며, 2026년 11월 4일 고주프비엘코폴스키에서 공장 착공식이 열렸다.",
+        "points":  [
+                       "계약액은 부가세 제외 4조5천억 원, 포함 5조6천억 원이며 2030년부터 납품될 예정이다.",
+                       "합작법인 한화 WB 어드밴스드 시스템(HWBAS)은 한화에어로스페이스 51%, WB일렉트로닉스 49% 지분 구조다.",
+                       "코리아타임스는 이번 계약으로 천무 대폴란드 누적 수출액이 약 12조6천억 원에 이른다고 전했다."
+                   ],
+        "why":  "한국 방산기업이 해외에 처음 세우는 유도미사일 생산시설로, 완제품 수출에서 현지 합작생산으로 넘어가는 K방산 유럽 전략의 상징적 사례다.",
+        "published":  "2026-11-04",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "머니투데이 – 천무, 또 축포 쐈다 폴란드 5.6조 수출",
+                            "url":  "https://www.mt.co.kr/politics/2025/12/30/2025122920045529417",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Korea Times – Hanwha Aerospace signs $4 bil. Chunmoo missile contract with Poland",
+                            "url":  "https://www.koreatimes.co.kr/southkorea/globalcommunity/20251230/hanwha-aerospace-signs-4-bil-chunmoo-missile-contract-with-poland",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Defence Industry Europe – Hanwha WB Advanced System breaks ground on Polish factory to produce CGR080 missiles",
+                            "url":  "https://defence-industry.eu/hanwha-wb-advanced-system-breaks-ground-on-polish-factory-to-produce-cgr080-missiles/",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "north-korean-pows-transferred-to-south-korea-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "북한",
+                     "우크라이나",
+                     "포로",
+                     "귀순",
+                     "유엔총회"
+                 ],
+        "title":  "젤렌스키 “북한군 포로 2명 한국으로 보냈다”…정부 사실상 확인",
+        "summary":  "젤렌스키 대통령은 2026년 9월 23일 유엔총회 연설에서 2025년 1월 쿠르스크에서 생포한 북한군 포로 2명을 최근 한국으로 보냈다고 밝혔다. 외교부는 신변안전을 이유로 세부 내용은 밝히지 않았지만 이를 부인하지 않았다.",
+        "points":  [
+                       "두 포로는 생포 뒤 여러 차례 한국행 의사를 밝혀 왔고, 한국 정부는 2026년 6월 이들을 받아들이겠다는 입장을 밝혔다.",
+                       "한국 정부는 비공개로 하기로 한 이송 사실이 공개된 데 유감을 표했다.",
+                       "한국·우크라이나 추정으로 2024년 이후 북한이 러시아에 보낸 병력은 1만4천~1만5천 명에 이른다."
+                   ],
+        "why":  "우크라이나 전쟁에 참전한 북한군이 한국에 정착하는 첫 사례로, 한-우크라이나 협력과 북한·러시아와의 관계에 모두 파장을 남겼다.",
+        "published":  "2026-09-23",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "주간경향 – 젤렌스키 “북한군 포로 2명 한국행”···정부 사실상 확인",
+                            "url":  "https://weekly.khan.co.kr/article/202609241042001",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Korea Times – Ukraine sent 2 captured North Korean soldiers to South Korea, Zelenskyy says",
+                            "url":  "https://www.koreatimes.co.kr/world/20260924/ukraine-sent-2-captured-north-korean-soldiers-to-south-korea-zelenskyy-says",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-central-europe-air-routes-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리",
+                          "체코"
+                      ],
+        "tags":  [
+                     "한국",
+                     "직항",
+                     "항공",
+                     "관광",
+                     "인적교류"
+                 ],
+        "title":  "인천-부다페스트 아시아나 취항, 한-체코 운수권 주 10회로 확대",
+        "summary":  "아시아나항공이 2026년 4월 3일 인천-부다페스트 직항을 새로 띄웠고, 한국과 체코는 7월 말 항공회담에서 여객 운수권을 주 7회에서 10회로 늘리기로 했다. 중부유럽 하늘길이 빠르게 넓어지고 있다.",
+        "points":  [
+                       "아시아나의 부다페스트 노선은 311석 A350으로 수·금·일 주 3회 운항한다.",
+                       "한국은 2026년 3월 헝가리와의 운수권도 주 6회에서 14회로 늘렸다.",
+                       "인천-프라하는 대한항공 주 4회, 아시아나 주 3회가 운항 중이며, 운수권 확대로 신규 항공사 진입 여지가 생겼다."
+                   ],
+        "why":  "관광·유학·기업 출장 수요가 커진 헝가리·체코와의 직항 확대는 한국과 중부유럽 인적 교류의 기반을 넓힌다.",
+        "published":  "2026-08-06",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "헤럴드경제 – 아시아나, ‘인천-부다페스트’ 노선 신규 취항…주 3회 운항",
+                            "url":  "https://www.heraldk.com/article/2026040220513243556",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Korea Times – Korea, Czech Republic agree to expand air routes",
+                            "url":  "https://www.koreatimes.co.kr/business/20260806/korea-czech-republic-agree-to-expand-air-routes",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Portfolio.hu – Direct flight between Budapest and Seoul to be launched",
+                            "url":  "https://www.portfolio.hu/en/economy/20251031/direct-flight-between-budapest-and-seoul-to-be-launched-796788",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "ukraine-fm-sybiha-seoul-visit-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "한국",
+                     "우크라이나",
+                     "외교장관회담",
+                     "북한군 포로",
+                     "재건"
+                 ],
+        "title":  "시비하 우크라이나 외교장관 11년 만의 방한, 북한군 포로 협의",
+        "summary":  "안드리 시비하 우크라이나 외교장관이 2026년 6월 30일 서울에서 조현 외교부 장관과 회담했다. 이재명 정부 출범 뒤 우크라이나 고위 인사의 첫 방한이자 우크라이나 외교장관으로는 11년 만의 방한이었다.",
+        "points":  [
+                       "양측은 북한군 포로 문제를 당사자의 자유의사를 존중해 국제법과 인도주의 원칙에 맞게 해결하기로 했으나 송환 결정은 나오지 않았다.",
+                       "한국 정부는 헌법상 자국민인 이들을 수용한다는 입장을 밝혔고, 양측은 재건 사업에 한국 기업 참여 방안도 논의했다.",
+                       "시비하 장관은 판문점 공동경비구역을 방문해 이곳이 우크라이나 전선과 물리적으로 연결돼 있다고 말했다."
+                   ],
+        "why":  "북한군 포로·재건·북러 군사협력을 직접 다룬 고위급 대화로, 새 정부의 대우크라이나 관계 방향을 보여 준 회담이다.",
+        "published":  "2026-06-30",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "머니투데이 – 한-우크라 외교장관, ‘북한군 포로’ 송환 협의…“국제인도법 따라 진행”",
+                            "url":  "https://www.mt.co.kr/article/2026063017160443832",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Korea JoongAng Daily – Ukraine\u0027s top envoy makes rare visit to Seoul, but no movement on North Korean POW transfer",
+                            "url":  "https://www.koreajoongangdaily.com/korea/ukraines-top-envoy-makes-rare-visit-to-seoul-but-no-movement-on-north-korean-pow-transfer/12748357",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "ecopro-debrecen-cathode-mass-production-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리"
+                      ],
+        "tags":  [
+                     "한국",
+                     "배터리",
+                     "양극재",
+                     "에코프로",
+                     "공급망"
+                 ],
+        "title":  "에코프로, 헝가리 데브레첸 양극재 공장 첫 양산 출하",
+        "summary":  "에코프로가 6월 8일 헝가리 데브레첸 공장에서 하이니켈 NCA 양극재 첫 양산 출하식을 열었다. 리튬 가공부터 양극재까지 한 부지에서 생산하는 유럽 첫 통합 거점으로, 유럽 프리미엄 완성차에 공급된다.",
+        "points":  [
+                       "에코프로비엠 데브레첸 공장은 3개 라인, 연 5만4천 톤 규모로 전기차 약 60만 대분의 양극재를 생산할 수 있다.",
+                       "같은 단지에서 에코프로이노베이션이 연 8천 톤의 수산화리튬을, 에코프로에이피가 산업용 가스를 공급한다.",
+                       "에코프로비엠은 약 400억 원을 들여 기존 NCA 라인에서 NCM 양극재도 만들 수 있도록 전환하고 있으며, 유럽 고객 출하는 2027년 4분기로 예상된다."
+                   ],
+        "why":  "헝가리에 셀 공장뿐 아니라 소재 공급망까지 한국 기업이 구축되면서, 한국 배터리 산업의 중동부유럽 의존도와 현지 규제 리스크가 함께 커지고 있다.",
+        "published":  "2026-06-08",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "한경비즈니스 – 리튬 가공부터 양극재까지…에코프로, 헝가리서 ‘원스톱’ 출격",
+                            "url":  "https://magazine.hankyung.com/business/article/202606107284b",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Korea Times – EcoPro BM begins overhaul of Hungary plant to target European EV market",
+                            "url":  "https://koreatimes.co.kr/business/companies/20260824/ecopro-bm-begins-overhaul-of-hungary-plant-to-target-european-ev-market",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "czechia-dukovany-eu-fsr-review-closed",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "체코"
+                      ],
+        "tags":  [
+                     "한국",
+                     "원전",
+                     "한수원",
+                     "EU",
+                     "외국보조금"
+                 ],
+        "title":  "EU, 한수원 체코 두코바니 원전 보조금 심사 종결",
+        "summary":  "EU 집행위원회가 2026년 6월 5일 한수원에 두코바니 원전 사업에 대해 외국보조금규정(FSR)에 따른 심층 조사를 개시하지 않겠다고 통보했다. 2025년 2월부터 이어진 예비 심사가 마무리되면서 본계약 이후 남아 있던 주요 걸림돌이 해소됐다.",
+        "points":  [
+                       "예비 심사는 입찰에서 탈락한 프랑스 EDF가 한국 정부 보조금으로 경쟁이 왜곡됐다고 문제를 제기한 것이 계기였다.",
+                       "한수원은 보조금을 받은 적이 없고 입찰이 규정 시행 전에 시작돼 적용 대상이 아니라고 주장해 왔다.",
+                       "체코 산업통상부 장관은 사업에 좋은 소식이라고 밝혔다. 체코 정부의 국가 지원 계획에 대한 EU의 별도 조사(2025년 11월 개시)는 계속되고 있다."
+                   ],
+        "why":  "한국 원전의 첫 유럽 수출 사업이 EU 규제 리스크를 넘었다는 의미가 있다. 테멜린 등 후속 사업 경쟁에도 영향을 준다.",
+        "published":  "2026-06-05",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "헤럴드경제 – EU, 한국팀이 수주한 체코 원전사업 보조금 조사 중단",
+                            "url":  "https://biz.heraldcorp.com/article/10777321",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "World Nuclear News – KHNP says EC has dropped foreign subsidy probe into Czech project",
+                            "url":  "https://world-nuclear-news.org/articles/eu-drops-probe-into-korean-subsidies-for-czech-project",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "estonia-chunmoo-contracts-2025-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "에스토니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "천무",
+                     "한화에어로스페이스",
+                     "발트3국"
+                 ],
+        "title":  "에스토니아, 천무 6대 도입 이어 3대 추가 계약",
+        "summary":  "에스토니아 국방투자센터(ECDI)가 2025년 12월 한화에어로스페이스와 천무 발사대 6대와 유도미사일 3종 도입 계약을 맺은 데 이어, 2026년 5월 KOTRA와 정부 간 계약으로 3대를 추가 도입하기로 했다. 폴란드에 이어 유럽 두 번째 천무 운용국이 된다.",
+        "points":  [
+                       "첫 계약은 사거리 80·160·290km급 유도미사일 3종과 운용·교육 지원을 포함하며, 에스토니아 국방부는 약 2억9천만 유로로 밝혔다.",
+                       "추가 3대 계약은 2026년 5월 11일 발표됐고 KOTRA가 정부 간(G2G) 계약 주체로 나섰다.",
+                       "에스토니아는 2027년 하반기 첫 천무 도입을 예상하며, 미국 하이마스와 함께 운용할 계획이다."
+                   ],
+        "why":  "발트3국에 대한 첫 천무 수출로, K9에 이어 천무까지 도입한 에스토니아가 북유럽·발트 지역 K방산 확산의 교두보가 됐다.",
+        "published":  "2026-05-11",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "시대일보 – 한화에어로스페이스, 에스토니아와 ‘천무’ 4400억원 수출 계약",
+                            "url":  "https://www.sidae.com/article/2025122208110453644",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "헤럴드경제 – 한화에어로, 에스토니아에 ‘천무’ 3문 추가 수출",
+                            "url":  "https://www.heraldk.com/article/2026051016493160260",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Estonian Ministry of Defence – Estonia will purchase three additional Chunmoo multiple rocket launchers produced in South Korea",
+                            "url":  "https://www.kaitseministeerium.ee/en/news/estonia-will-purchase-three-additional-chunmoo-multiple-rocket-launchers-produced-south-korea",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "romania-ifv-lynx-over-redback",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "루마니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "레드백",
+                     "한화에어로스페이스",
+                     "보병전투차량",
+                     "SAFE"
+                 ],
+        "title":  "루마니아 보병전투차량, 한화 레드백 대신 獨 링스 선정",
+        "summary":  "루마니아 국방부가 2026년 4월 노후 MLI-84를 대체할 보병전투차량으로 독일 라인메탈의 링스 KF41을 선정했다. 80% 현지화와 가격 인하를 내건 한화에어로스페이스의 레드백은 탈락했다.",
+        "points":  [
+                       "총 298대 가운데 232대는 EU SAFE 대출로 조달해 라인메탈의 메디아시 공장에서 생산한다.",
+                       "Defense News는 사업 규모를 약 34억 유로(약 40억 달러)로 추산했다.",
+                       "CV90, 레드백, 아스코드가 경쟁했으며, 한화는 장기적으로 루마니아 시장 공략을 이어가겠다고 밝혔다."
+                   ],
+        "why":  "EU SAFE 자금이 역내 기업에 유리하게 작용한 사례로, 유럽 재무장 수요 속에서 한국 방산이 마주한 ‘바이 유러피언’ 장벽을 드러냈다.",
+        "published":  "2026-04-30",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "뉴스1 – ‘5.8조 루마니아 IFV’ 獨 라인메탈 확정…한화 “시장 공략 지속”",
+                            "url":  "https://www.news1.kr/amp/industry/general-industry/6182859",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Defense News – Romania picks Rheinmetall’s Lynx combat vehicle in $4 billion acquisition",
+                            "url":  "https://www.defensenews.com/global/europe/2026/04/30/romania-picks-rheinmetalls-lynx-combat-vehicle-in-4-billion-acquisition/",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-k2pl-local-production-agreements",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "K2 전차",
+                     "현대로템",
+                     "현지생산"
+                 ],
+        "title":  "현대로템·폴란드 부마르, K2PL 전차 현지생산 협약 체결",
+        "summary":  "현대로템이 2026년 4월 27일 바르샤바에서 폴란드 국영 방산그룹 PGZ 계열사들과 K2PL 전차 현지생산·정비 관련 협약 4건을 맺었다. 2025년 8월 2차 실행계약의 핵심인 폴란드 내 K2PL 조립생산 체계를 구체화한 것이다.",
+        "points":  [
+                       "부마르-와벵디와 K2PL·구난전차 하도급 생산 계약, PCO·WZE와의 부품 공급 계약, 기존 K2GF 정비 계약이 포함됐다.",
+                       "감시카메라·관성항법장치 등 일부 부품은 폴란드산을 쓰는 ‘폴란드 솔루션’이 적용된다.",
+                       "폴란드 라디오는 현지 생산 K2PL이 2028년 말 실전 배치될 것으로 전했다."
+                   ],
+        "why":  "현대로템이 폴란드를 유럽 K2 생산 거점으로 삼는 첫 실행 단계로, 한국 전차의 유럽 현지화 모델이 자리 잡는지 가늠할 시험대다.",
+        "published":  "2026-04-27",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "미디어펜 – K2 전차, 이제 ‘메이드 인 폴란드’로… 현지 생산 공식 계약 체결",
+                            "url":  "https://www.mediapen.com/news/view/1096469",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Polskie Radio – Poland signs deals to produce and service South Korean K2 tanks",
+                            "url":  "https://polskieradio.pl/395/7784/Artykul/3679482,poland-signs-deals-to-produce-and-service-south-korean-k2-tanks",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Asia Economy – K2 Tank to Be Manufactured in Europe…Hyundai Rotem Signs Production Cooperation Agreement in Poland",
+                            "url":  "https://www.asiae.co.kr/en/article/2026042809223857583",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "lges-wroclaw-ess-first-shipment-46-series-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "배터리",
+                     "LG에너지솔루션",
+                     "ESS",
+                     "LFP"
+                 ],
+        "title":  "LG엔솔 브로츠와프 공장, 폴란드산 ESS 첫 출하·46시리즈 라인 추진",
+        "summary":  "LG에너지솔루션이 4월 23일 폴란드 브로츠와프 공장에서 만든 LFP 기반 ESS 배터리를 국영 전력사 PGE의 자르노비에츠 프로젝트에 처음 출하했다. 이어 EU 혁신기금 지원을 받아 같은 단지에 차세대 46시리즈 원통형 배터리 라인을 짓는 계획도 공개됐다.",
+        "points":  [
+                       "자르노비에츠 ESS는 출력 262MW, 저장용량 981MWh 규모로, 전극부터 셀·모듈·컨테이너까지 폴란드에서 생산한 약 45톤짜리 유닛 204기가 투입된다.",
+                       "46시리즈 라인은 연 12GWh(셀 약 9천만 개) 규모로 2028년 하반기 생산 예정이며, EU 혁신기금에서 9,083만 유로를 지원받는다.",
+                       "유럽 최대 전기차 배터리 공장인 브로츠와프 공장이 중국산 LFP 공세 속에 ESS와 차세대 원통형 셀로 생산 구성을 넓히고 있다."
+                   ],
+        "why":  "전기차 수요 둔화 속에서 한국 최대의 동유럽 배터리 거점이 ESS·차세대 셀로 활로를 찾는 사례로, 폴란드 에너지 전환과 한국 배터리 산업이 맞물리는 지점이다.",
+        "published":  "2026-04-23",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "스마트투데이 – ‘유럽 최대급’...LG엔솔, ESS 배터리 첫 출하",
+                            "url":  "https://www.smarttoday.co.kr/ko-kr/articles/106899",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "XYZ (Poland Unpacked) – LG Energy Solution invests in next-generation cells",
+                            "url":  "https://xyz.pl/poland-unpacked/lg-energy-solution-invests-in-next-generation-cells-3107/",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Cyprus Shipping News – LG Energy Solution Ships First ESS Batteries from Poland",
+                            "url":  "https://cyprusshippingnews.com/2026/04/29/lg-energy-solution-ships-first-ess-batteries-from-poland/",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "czechia-dukovany-concept-design-temelin",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "체코"
+                      ],
+        "tags":  [
+                     "한국",
+                     "원전",
+                     "한수원",
+                     "APR1000",
+                     "테멜린"
+                 ],
+        "title":  "한수원, 두코바니 개념설계 제출…테멜린 우선협상권 재확인",
+        "summary":  "한수원이 2026년 4월 17일 체코 발주사 EDU II에 두코바니 5·6호기(APR1000 2기)의 개념설계 도면과 문서를 제출했다. 일주일 뒤 EDU II 사장은 언론 인터뷰에서 테멜린 추가 원전에 대한 한수원의 우선협상권을 재확인했다.",
+        "points":  [
+                       "개념설계는 체코 측 요청에 따라 이중 격납건물 구조를 채택하고, 냉각 계통과 내진 설계를 부지 특성에 맞췄다.",
+                       "목표 일정은 2029년 착공, 2036년 가동이며, 승인되면 인허가 근거가 될 기본설계 단계로 넘어간다.",
+                       "EDU II는 본계약 때 테멜린 3·4호기의 가격·상업 조건을 옵션으로 넣어 두었다고 설명했고, 체코 정부는 2027년 중반 테멜린 방향을 결정할 예정이다."
+                   ],
+        "why":  "두코바니가 계약 단계를 넘어 설계 실행 단계에 들어섰음을 보여 준다. 테멜린까지 이어지면 한국의 체코 원전 수주는 4기로 늘어날 수 있다.",
+        "published":  "2026-04-22",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "더구루 – 한수원, 체코 두코바니 원전 ‘맞춤형 설계도’ 전달",
+                            "url":  "https://theguru.co.kr/mobile/article.html?no=100872",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "MTN – 28조+α 체코 테멜린 원전, ‘한수원 우선협상권’ 재확인",
+                            "url":  "https://news.mtn.co.kr/news-detail/2026042410302326302",
+                            "lang":  "KR"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-poland-comprehensive-strategic-partnership-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "폴란드",
+                     "정상회담",
+                     "포괄적 전략적 동반자",
+                     "이재명"
+                 ],
+        "title":  "한-폴란드, 13년 만에 “포괄적 전략적 동반자”로 관계 격상",
+        "summary":  "이재명 대통령과 도날트 투스크 폴란드 총리가 2026년 4월 13일 청와대에서 첫 정상회담을 하고 양국 관계를 포괄적 전략적 동반자 관계로 격상하는 공동성명을 채택했다. 2013년 전략적 동반자 관계 수립 이후 첫 격상이다.",
+        "points":  [
+                       "공동성명은 협력 범위를 방산을 넘어 첨단산업·과학기술·우주·에너지·인프라로 넓히는 내용을 담았다.",
+                       "두 정상은 한반도와 유럽의 안보가 긴밀히 연결돼 있다는 데 공감하고 전략적 소통을 강화하기로 했다.",
+                       "투스크 총리는 한국이 폴란드에 미국 다음으로 중요한 동맹국이라고 말했고, 이 대통령에게 폴란드 방문을 요청했다."
+                   ],
+        "why":  "동유럽 최대 협력국 폴란드와의 관계가 최상위급 틀로 올라서며 한국의 중유럽 외교·안보 협력의 중심축이 됐다.",
+        "published":  "2026-04-13",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "뉴시스 – 이 대통령 “폴란드 韓방산계약 안정적 이행…중동위기 공급망 협력”(종합)",
+                            "url":  "https://www.newsis.com/view/NISX20260413_0003588461",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Korea Herald – Seoul, Warsaw strengthen defense, supply chain ties amid Iran war",
+                            "url":  "https://www.koreaherald.com/article/10716025",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "ukraine-korea-high-speed-rail-feasibility-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나",
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "우크라이나 재건",
+                     "고속철도",
+                     "KOICA",
+                     "무상원조"
+                 ],
+        "title":  "한국, 800만 달러로 우크라이나 고속철도 타당성조사 착수",
+        "summary":  "우크라이나 개발부는 2026년 3월 18일 한국 대표단과 만나 키이우와 EU 국경(폴란드 방면)을 잇는 고속 여객철도 타당성조사 준비에 들어갔다고 밝혔다. 조사비 800만 달러는 한국 정부가 무상으로 지원한다.",
+        "points":  [
+                       "회의에는 박기창 주우크라이나 한국대사, KOICA 우크라이나 사무소, 한국 엔지니어링 업체, 우크라이나 국영철도(UZ)가 참석했다.",
+                       "조사는 노선 대안, 수요 예측, 기술 기준, 경제성, EU 범유럽교통망(TEN-T) 연계를 다룬다.",
+                       "2023년 한국 정부가 제시한 우크라이나 재건 6대 선도 프로젝트에 철도 고속화가 포함돼 있었다."
+                   ],
+        "why":  "한국이 우크라이나와 유럽을 잇는 핵심 교통축 설계에 초기부터 참여하는 사업이다. 향후 차량·시공 수주로 이어질 수 있다.",
+        "published":  "2026-03-18",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "Railway Gazette – South Korean support for Ukrainian high speed rail studies",
+                            "url":  "https://www.railwaygazette.com/infrastructure/south-korean-support-for-ukrainian-high-speed-rail-studies/70717.article",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Inventure – South Korea allocates $8 million for preparation of high-speed rail link from Kyiv to the EU border",
+                            "url":  "https://inventure.com.ua/en/news/ukraine/south-korea-allocates-dollar8-million-for-preparation-of-high-speed-rail-link-from-kyiv-to-the-eu-border",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "hyundai-mobis-kecskemet-chassis-module-plant-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리"
+                      ],
+        "tags":  [
+                     "한국",
+                     "자동차부품",
+                     "현대모비스",
+                     "메르세데스-벤츠",
+                     "전기차"
+                 ],
+        "title":  "현대모비스, 헝가리 케치케메트 공장 가동…벤츠에 섀시 모듈 공급",
+        "summary":  "현대모비스가 헝가리 중부 케치케메트에 메르세데스-벤츠 전용 생산거점을 세우고 2026년 3월 본격 가동에 들어갔다. 벤츠의 전기차·하이브리드 차종용 섀시 모듈을 직서열 방식으로 공급한다.",
+        "points":  [
+                       "공장 부지는 약 5만㎡이며, 내연기관차 부품도 함께 만들 수 있는 혼류 설비를 갖췄다.",
+                       "현대모비스는 2022년부터 미국 앨라배마 공장에서 벤츠에 섀시 모듈을 공급해 왔으며, 헝가리 공장으로 유럽에서도 공급하게 됐다.",
+                       "헝가리는 체코·슬로바키아·튀르키예에 이은 현대모비스의 유럽 네 번째 생산거점이자 첫 외부 고객사 전용 거점이다. 공급 금액과 차종은 공개되지 않았다."
+                   ],
+        "why":  "한국 부품사가 현대차그룹 밖의 유럽 완성차를 겨냥해 동유럽에 전용 공장을 세운 사례로, 배터리 외 자동차 부품 분야에서도 한국 투자가 넓어지고 있음을 보여준다.",
+        "published":  "2026-03-10",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "한국경제 – 벤츠에 섀시 모듈 공급…현대모비스, 헝가리 거점 본격 가동",
+                            "url":  "https://www.hankyung.com/article/202603100528g",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Hyundai Motor Group – Hyundai Mobis Now Operates Hungarian Plant to Supply Chassis Modules to a German Premium Carmaker",
+                            "url":  "https://www.hyundaimotorgroup.com/en/news/hyundai-mobis-now-operates-hungarian-plant-to-supply-chassis-modules-to-a-german-premium-carmaker",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "samsung-sdi-god-permit-ruling-toxic-exposure-scandal-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "헝가리"
+                      ],
+        "tags":  [
+                     "한국",
+                     "배터리",
+                     "삼성SDI",
+                     "환경",
+                     "총선"
+                 ],
+        "title":  "삼성SDI 괴드 공장, 인허가 소송 번복·유해물질 은폐 의혹에 총선 쟁점",
+        "summary":  "2025년 10월 하급심이 취소한 삼성SDI 괴드 공장의 환경 인허가가 2026년 2월 대법원(쿠리아) 판결로 다시 유효해졌다. 직후 현지 매체 텔렉스가 2023년 기밀 보고서를 근거로 근로자 발암물질 노출과 정부 은폐 의혹을 보도하며 공장이 4월 총선의 쟁점으로 떠올랐다.",
+        "points":  [
+                       "부다페스트 지방법원은 2025년 10월 시민단체 소송에서 괴드 공장의 환경 운영 인허가를 모두 취소했으나, 대법원이 2026년 2월 이를 파기했다.",
+                       "텔렉스는 2022~2023년 일부 근로자가 허용치의 최대 510배에 이르는 발암성 물질에 노출됐고 정부가 공장을 폐쇄하지 않았다고 보도했다.",
+                       "삼성SDI는 모든 환경·산업안전 규정을 준수한다고 밝혔고, 당시 오르반 정부는 의혹을 선거용 공세라고 반박했으며 야당 지도자 머저르는 배터리 공장 인허가 전면 재검토를 공약했다."
+                   ],
+        "why":  "약 7,500명이 일하는 한국 최대 헝가리 투자 공장이 정치 쟁점이 되면서, 정권 교체 이후 한국 배터리 기업 전반의 규제 환경이 바뀌는 계기가 됐다.",
+        "published":  "2026-02-14",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "미주헤럴드경제 – 헝가리서 삼성SDI 환경 인증 취소 판결 뒤집혀",
+                            "url":  "https://www.heraldk.com/article/2026021112461819519",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Telex – The Samsung factory in Göd is completely safe – Gulyás",
+                            "url":  "https://telex.hu/english/2026/02/15/the-samsung-factory-in-god-is-completely-safe-gulyas-4",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "eNCA(AFP) – Samsung battery plant turns toxic for Orban\u0027s re-election campaign",
+                            "url":  "https://www.enca.com/lifestyle/samsung-battery-plant-turns-toxic-orbans-re-election-campaign",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "romania-hanwha-k9-plant-groundbreaking",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "루마니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "K9 자주포",
+                     "한화에어로스페이스",
+                     "현지생산"
+                 ],
+        "title":  "한화에어로, 루마니아 K9 자주포 공장 착공…유럽 첫 생산기지",
+        "summary":  "한화에어로스페이스가 2026년 2월 루마니아 담보비차주 페트레슈티에서 K9 자주포·K10 탄약운반장갑차 생산공장 착공식을 열었다. 2024년 7월 맺은 K9 54문·K10 36대 수출계약의 후속 조치로, 이용철 방위사업청장이 참석했다.",
+        "points":  [
+                       "부지는 약 18만1천㎡로 조립라인, 성능시험장, 1,751m 주행시험로, 연구시설을 갖춘다.",
+                       "현지 산업 참여를 통해 최대 80% 현지화를 목표로 한다.",
+                       "향후 보병전투차량, 장거리 정밀타격체계, 무인지상차량 생산으로 확장할 수 있다고 한화는 밝혔다."
+                   ],
+        "why":  "한국 방산기업이 유럽에 세우는 첫 K9 생산공장으로, 흑해 지역 나토 국가에 생산·정비 거점을 마련했다는 의미가 있다.",
+        "published":  "2026-02-11",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "The Korea Times – DAPA chief attends K9 howitzer plant groundbreaking ceremony in Romania",
+                            "url":  "https://www.koreatimes.co.kr/amp/southkorea/defense/20260211/dapa-chief-attends-k9-howitzer-plant-groundbreaking-ceremony-in-romania",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Hanwha – Hanwha Aerospace breaks ground on K9 production facility in Romania",
+                            "url":  "https://www.hanwha.com/newsroom/news/press-releases/hanwha-aerospace-breaks-ground-on-k9-production-facility-in-romania.do",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "hyundai-nosovice-five-millionth-electrification-2026",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "체코"
+                      ],
+        "tags":  [
+                     "한국",
+                     "자동차",
+                     "현대차",
+                     "전기차",
+                     "전동화"
+                 ],
+        "title":  "현대차 체코 노쇼비체 공장 누적 500만 대…전동화 비중 절반",
+        "summary":  "현대차 체코 노쇼비체 공장(HMMC)이 2026년 1월 29일 누적 500만 번째 차량을 생산했다. 2020년 이후 만든 전동화 차량이 65만 대를 넘었고, 2026년에는 전체 생산의 약 50%를 전동화 모델로 채울 계획이다.",
+        "points":  [
+                       "2025년 생산량은 27만6,175대로 투싼 76%, 코나 일렉트릭 13%, i30 11%를 차지했다.",
+                       "2025년 생산 중 순수 전기차는 12.7%였고, 하이브리드·플러그인 하이브리드 투싼이 38%를 차지했다.",
+                       "회사는 2026년 약 26만5천 대 생산을 계획하고 있으며, 가을부터 새 모델 생산을 시작해 차종 교체에 들어간다고 밝혔다."
+                   ],
+        "why":  "체코 최대급 한국 제조업 투자인 노쇼비체 공장이 전동화 전환을 이어가며, 중동부유럽 자동차 산업에서 한국 기업의 역할을 유지하고 있다.",
+        "published":  "2026-01-30",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "Hyundai Newsroom – Hyundai in Nošovice produces five-millionth car and continues the modernisation and transformation of production",
+                            "url":  "https://www.hyundai.news/eu/articles/press-releases/hmmc-five-millionth-car.html",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-fa50pl-delivery-delay-2027",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "FA-50",
+                     "KAI",
+                     "납기 지연"
+                 ],
+        "title":  "폴란드 FA-50PL 첫 인도 2027년 중반으로 연기…수정계약 체결",
+        "summary":  "폴란드 군비청과 KAI가 2026년 1월 9일 2022년 9월 FA-50 원계약의 부속 합의서를 맺고 FA-50PL 36대 인도 일정을 늦췄다. 첫 인도는 2027년 중반, 전량 인도는 2029년 초로 조정됐다.",
+        "points":  [
+                       "폴란드는 FA-50 48대를 도입하며, 이 가운데 FA-50GF 12대는 2023년에 이미 인도됐다.",
+                       "원래 2025~2028년이던 FA-50PL 인도 일정이 미국산 장비·무장 통합과 공급망 문제로 밀렸다.",
+                       "방사청은 어느 한쪽의 귀책이 아니라고 밝혔고, 첫 9대는 AIM-120 암람 운용 능력을 갖춰 2027년 7월 인도될 예정이다."
+                   ],
+        "why":  "‘빠른 납기’가 강점이던 K방산의 신뢰도와 직결된 사안으로, 폴란드 잠수함 사업 등 후속 수주 경쟁에도 부담 요인으로 거론됐다.",
+        "published":  "2026-01-09",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "더위드카 – “미국 훼방 작전에 한국 전투기 빨간 불?” 폴란드 FA-50 수정계약",
+                            "url":  "https://car.withnews.kr/military/fa-50-amendment-agreement-entered",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Aviationist – Poland Moves to Arm FA-50PL With AIM-9X",
+                            "url":  "https://theaviationist.com/2026/01/21/poland-to-arm-fa-50pl-aim-9x/",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "AviationNews.eu – Poland Delays FA-50PL Deliveries to 2027 While Securing Critical Beyond-Visual-Range Missile Clearance",
+                            "url":  "https://aviationnews.eu/news/2026/10/poland-delays-fa-50pl-deliveries-to-2027-while-securing-critical-beyond-visual-range-missile-clearance/",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "kumho-tire-opole-poland-first-europe-plant",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "타이어",
+                     "금호타이어",
+                     "제조업 투자",
+                     "자동차"
+                 ],
+        "title":  "금호타이어, 폴란드 오폴레에 첫 유럽 공장…5억8700만 달러 투자",
+        "summary":  "금호타이어가 2025년 12월 폴란드 오폴레를 첫 유럽 생산기지 부지로 확정했다. 2026년 6월 폴란드 정부와 보조금 협약을 맺고 부지 정지 작업에 들어갔으며, 2028년 가동이 목표다.",
+        "points":  [
+                       "총투자액은 5억8700만 달러(약 8,606억 원)이며, 1단계 생산능력은 연 600만 본이다.",
+                       "회사는 2026년 6월 26일 폴란드 재정경제부와 최대 7,950만 즈워티의 보조금 협약을 맺고 일자리 400개를 5년 이상 유지하기로 했다.",
+                       "유럽은 금호타이어 매출의 27%를 차지하는 시장으로, 오폴레 공장은 회사의 첫 유럽 생산거점이 된다."
+                   ],
+        "why":  "폴란드가 배터리에 이어 타이어 등 자동차 부품 분야에서도 한국 제조업의 유럽 거점으로 자리잡고 있음을 보여준다.",
+        "published":  "2025-12-01",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "CEO스코어데일리 – 유럽 찍은 정일택 금호타이어 사장, ‘재무 체력’ 과제",
+                            "url":  "https://ceoscoredaily.com/page/view/2025120211491868460",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Notes from Poland – Korean tyre maker Kumho moves ahead with $587m Polish factory, its first in Europe",
+                            "url":  "https://notesfrompoland.com/2025/12/15/korean-tyre-maker-kumho-moves-ahead-with-587m-polish-factory-its-first-plant-in-europe/",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Interia – Ruszyła budowa fabryki Kumho w Opolu. Zatrudnienie dla 400 osób",
+                            "url":  "https://motoryzacja.interia.pl/wiadomosci/news-ruszyla-budowa-fabryki-kumho-w-opolu-zatrudnienie-dla-400-os,nId,23513637",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-orka-submarine-saab-hanwha-ocean",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "잠수함",
+                     "한화오션",
+                     "오르카"
+                 ],
+        "title":  "폴란드 오르카 잠수함, 사브 A26 선정…한화오션 탈락",
+        "summary":  "폴란드 국방부가 2025년 11월 26일 잠수함 3척을 도입하는 오르카 사업에 스웨덴 사브의 A26을 선정했다. 장보고Ⅲ 배치Ⅱ를 제안한 한화오션은 금융 지원 패키지까지 내걸었지만 고배를 마셨다.",
+        "points":  [
+                       "6개국 업체가 경쟁했으며 폴란드는 당초 약 100억 즈워티(약 27억 달러)를 예상했다.",
+                       "폴란드는 첫 잠수함을 2030년 인도받는 것을 목표로 하고 있다.",
+                       "발트해의 얕은 수심, 나토 호환성, EU SAFE 대출 활용 가능성 등이 선정 배경으로 거론됐다."
+                   ],
+        "why":  "지상무기 위주였던 한국의 대폴란드 수출이 해군 분야로 확장되는 데 실패한 사례로, 유럽의 역내 구매 기조와 SAFE 자금이 K방산의 새 변수임을 보여줬다.",
+        "published":  "2025-11-26",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "세계일보 – 폴란드는 왜 스웨덴 A26을 선택했나…한화오션 탈락이 드러낸 잠수함 시장 현실",
+                            "url":  "https://v.daum.net/v/20251128091648376",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Defense News – Poland picks Saab’s A26 submarine design, contract eyed by year’s end",
+                            "url":  "https://www.defensenews.com/global/europe/2025/11/27/poland-picks-saabs-a26-submarine-design-contract-eyed-by-years-end/",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-czech-lee-pavel-first-summit-2025",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "체코"
+                      ],
+        "tags":  [
+                     "한국",
+                     "체코",
+                     "정상회담",
+                     "이재명",
+                     "유엔총회"
+                 ],
+        "title":  "이재명 대통령-파벨 체코 대통령, 뉴욕서 첫 정상회담",
+        "summary":  "이재명 대통령은 2025년 9월 23일 유엔총회 참석 중 뉴욕 유엔본부에서 페트르 파벨 체코 대통령과 첫 정상회담을 했다. 새 정부 출범 뒤 처음 열린 한-체코 정상 간 회담이다.",
+        "points":  [
+                       "이 대통령은 양국 협력이 원전을 넘어 반도체·전기차·방산으로 확대되기를 바란다고 말했다.",
+                       "파벨 대통령은 민주국가 간 협력 강화를 강조하며 방한 의사를 밝혔고, 이 대통령은 이를 환영했다.",
+                       "두 정상은 민주주의라는 공통 가치를 바탕으로 관계를 발전시키자는 데 뜻을 모았다."
+                   ],
+        "why":  "정권 교체 뒤에도 한-체코 전략적 동반자 관계의 연속성을 확인하고 정상 교류의 문을 다시 연 회담이다.",
+        "published":  "2025-09-23",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "뉴시스 – 이 대통령, 美뉴욕서 우즈벡·체코 정상과 연쇄회담…“실질협력 확대”(종합)",
+                            "url":  "https://www.newsis.com/view/NISX20250924_0003341407",
+                            "lang":  "KR"
+                        }
+                    ]
+    },
+    {
+        "id":  "ukraine-kuleba-seoul-edcf-electric-trains",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "한국",
+                     "우크라이나 재건",
+                     "EDCF",
+                     "전동차",
+                     "건설기계"
+                 ],
+        "title":  "우크라 재건부총리 방한…한국산 전동차 20편성 EDCF 구매 추진",
+        "summary":  "올렉시 쿨레바 우크라이나 재건부총리가 2025년 9월 글로벌인프라협력콘퍼런스(GICC) 참석차 방한해 한국수출입은행·철도차량 제작사 등과 협력을 논의했다. 우크라이나 정부는 EDCF 차관으로 한국산 도시 간 전동차 20편성을 사는 서한 초안을 승인했지만, 구매는 공개 경쟁입찰로 하겠다고 밝혔다.",
+        "points":  [
+                       "우크라이나 내각은 2025년 9월 10일 전동차 구매 금융을 요청하는 대한국 서한 초안을 승인했다.",
+                       "사업비는 5년 유지보수를 포함해 약 4억5000만 달러로 추산되며, 차관 상환 기간은 최장 40년이다.",
+                       "같은 시기 우크라이나 재건청과 한국건설기계산업협회는 서울에서 중장비 운전자 교육센터 설립 등의 협력 양해각서를 맺었다."
+                   ],
+        "why":  "21억 달러 EDCF 기본약정이 실제 사업으로 이어지는 첫 단계다. 한국 철도차량·건설장비 업체의 재건 시장 진입 통로가 된다.",
+        "published":  "2025-09-17",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "연합뉴스(다음) – 우크라 재건부총리 “한국과 ‘드니프로강의 기적’ 만들고파”",
+                            "url":  "https://v.daum.net/v/20250923060256248",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Government of Ukraine – Cooperation with Korean companies will enhance the resilience of Ukrainian railways: Oleksii Kuleba",
+                            "url":  "https://www.kmu.gov.ua/en/news/spivpratsia-z-koreiskymy-kompaniiamy-posylyt-stiikist-ukrainskoi-zaliznytsi-oleksii-kuleba",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "Ukrinform – South Korean companies to join Ukraine’s reconstruction – memorandum signed in Seoul",
+                            "url":  "https://www.ukrinform.net/rubric-vidbudova/4036954-south-korean-companies-to-join-ukraines-reconstruction-memorandum-signed-in-seoul.html",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-patnow-khnp-withdrawal-2025",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드",
+                          "슬로베니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "원전",
+                     "한수원",
+                     "웨스팅하우스",
+                     "철수"
+                 ],
+        "title":  "한수원, 폴란드 퐁트누프 원전 철수…슬로베니아도 불참",
+        "summary":  "황주호 한수원 사장이 2025년 8월 19일 국회에서 폴란드 퐁트누프 원전 사업에서 “일단 철수한 상태”라고 밝혔다. 2022년부터 PGE·ZE PAK와 추진하던 APR1400 건설 계획이 사실상 멈췄다. 한수원은 앞서 2025년 1월 슬로베니아 JEK2 사업 입찰에도 참여하지 않기로 했다.",
+        "points":  [
+                       "한수원은 폴란드 새 정부의 정책 변화를 철수 이유로 들었지만, 폴란드 에너지부는 사업을 중단한 적이 없다고 반박했다.",
+                       "2025년 1월 한수원·한전과 웨스팅하우스의 지식재산권 분쟁 합의 이후 체코를 제외한 EU 등에서 웨스팅하우스만 수주 활동을 한다는 조건이 알려져 논란이 됐다.",
+                       "슬로베니아 GEN energija는 한수원이 “전략적 사업 우선순위 변화”로 JEK2 입찰을 포기했다고 밝혔고, 웨스팅하우스와 EDF가 경쟁을 이어간다."
+                   ],
+        "why":  "한국 원전의 동유럽 진출이 체코 한 곳에 집중되는 계기가 된 사건이다. 웨스팅하우스와의 합의가 한국의 유럽 원전 수출 범위를 제한했다는 논란으로 이어졌다.",
+        "published":  "2025-08-19",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "경향신문 – 한수원·한전, 웨스팅하우스와 북미·유럽 시장 ‘포기 계약’도 맺었다",
+                            "url":  "https://www.khan.co.kr/article/202508192106001",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Notes from Poland – South Korean firm withdraws from nuclear plant project in Poland",
+                            "url":  "https://notesfrompoland.com/2025/08/21/south-korean-firm-withdraws-from-nuclear-plant-project-in-poland/",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "World Nuclear News – Westinghouse and EDF in running for Slovenia unit, KHNP not bidding",
+                            "url":  "https://world-nuclear-news.org/articles/westinghouse-and-edf-to-carry-out-feasibility-study-for-slovenia-units",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-krna-cpk-high-speed-rail-mou",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "폴란드",
+                     "고속철도",
+                     "국가철도공단",
+                     "CPK"
+                 ],
+        "title":  "국가철도공단, 폴란드 CPK·PKP PLK와 고속철도 협력 MOU",
+        "summary":  "국가철도공단이 2025년 5월 19일 바르샤바에서 폴란드 신공항공사(CPK), 철도시설공사(PKP PLK)와 철도 협력 강화 양해각서를 맺었다. 고속철도 전 분야 기술교류와 함께 폴란드 신선 건설·기존선 고속화, 우크라이나 철도 재건 수주 협력을 담았다.",
+        "points":  [
+                       "CPK는 바르샤바 신공항과 고속철도·도로를 묶은 국가 사업으로, 신공항은 2032년 개항 목표다.",
+                       "협력 범위에는 터널·분기기 유지보수와 선로 진단 등 기술 교류, 정기 워킹그룹 회의가 포함된다.",
+                       "국가철도공단은 2023년 6월 도화엔지니어링과 함께 CPK의 430억 원 규모 카토비체-오스트라바 고속철도 설계용역을 수주한 바 있다."
+                   ],
+        "why":  "폴란드 고속철도망 구축에 한국이 설계에서 운영·유지보수까지 참여 폭을 넓히는 계기다. 폴란드를 거점으로 우크라이나 재건 철도 사업도 겨냥한다.",
+        "published":  "2025-05-19",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "쿠키뉴스 – ‘K-철도 동유럽 진출 확대’… 철도공단, 폴란드 신공항 연계 고속철도사업 참여",
+                            "url":  "https://www.kukinews.com/article/view/kuk202505200215",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Global Railway Review – CPK and Korea National Railway to share expertise on Poland’s high-speed rail development",
+                            "url":  "https://www.globalrailwayreview.com/cpk-and-korea-national-railway-to-share-expertise-on-polands-high-speed-rail-development/353264.article",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "ukraine-captures-north-korean-soldiers-2025",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "북한",
+                     "우크라이나",
+                     "포로",
+                     "쿠르스크",
+                     "국정원"
+                 ],
+        "title":  "우크라이나군, 쿠르스크서 북한군 2명 생포…국정원 확인",
+        "summary":  "젤렌스키 대통령은 2025년 1월 11일 우크라이나군이 러시아 쿠르스크 지역에서 북한군 2명을 생포해 키이우로 옮겼다고 밝혔다. 국정원은 이튿날 1월 9일 생포 사실을 확인했다.",
+        "points":  [
+                       "두 병사는 부상한 상태로 붙잡혔으나 생명에는 지장이 없었고, 우크라이나 보안국(SBU)이 조사했다.",
+                       "한 병사는 훈련을 받으러 가는 줄 알았다가 러시아에 도착한 뒤에야 파병 사실을 알았다고 진술했다고 국정원은 전했다.",
+                       "국정원은 SBU와 실시간 공조하며 현지 인력이 심문 통역을 지원했다고 밝혔다."
+                   ],
+        "why":  "북한군 참전을 입증하는 첫 생존 포로로, 이후 이들의 한국행 문제가 한-우크라이나 외교의 핵심 의제가 됐다.",
+        "published":  "2025-01-11",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "뉴시스 – 우크라이나, 생포 북한군 영상 공개…국정원도 확인",
+                            "url":  "https://www.newsis.com/view/NISX20250112_0003029199",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "NBC News – Ukraine captured two North Korean soldiers, Zelenskyy says",
+                            "url":  "https://www.nbcnews.com/news/world/ukraine-captured-two-north-korean-soldiers-zelenskyy-says-rcna187245",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "romania-cernavoda1-refurbishment-khnp",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "루마니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "원전",
+                     "한수원",
+                     "설비개선",
+                     "루마니아"
+                 ],
+        "title":  "한수원 컨소시엄, 루마니아 체르나보더 1호기 설비개선 수주",
+        "summary":  "한수원이 캐나다 캔두 에너지, 이탈리아 안살도 뉴클리어와 꾸린 컨소시엄이 2024년 12월 19일 루마니아원자력공사(SNN)와 체르나보더 1호기 설비개선 EPC 계약을 맺었다. 총사업비는 약 2조8000억 원(약 19억 유로)이고 한수원 몫은 약 1조2000억 원이다. 한수원이 해외 원전 설비개선 사업을 따낸 첫 사례다.",
+        "points":  [
+                       "월성 1호기와 같은 캔두형 중수로를 30년 더 운전하기 위한 사업으로, 연료관 480개와 급수관 960개를 교체한다.",
+                       "한수원은 주기기 교체 등 시공 총괄과 방사성폐기물 저장시설 건설을 맡고, 한전KPS·두산에너빌리티·현대건설·삼성물산이 참여한다.",
+                       "2025년 9월 두산에너빌리티가 한수원으로부터 1호기 습분분리기 교체공사를 수주했으며, 2027~2029년 원전을 세우고 본공사를 진행한다."
+                   ],
+        "why":  "한국 원전 산업이 신규 건설뿐 아니라 동유럽 노후 원전 수명연장 시장에도 진출한 첫 사례다. 루마니아에는 같은 노형의 2호기와 3·4호기 사업도 남아 있다.",
+        "published":  "2024-12-19",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "이투데이 – 한수원, 2.8조 루마니아 원전 설비개선사업 수주…주기기 교체 등 1.2조 담당",
+                            "url":  "https://www.etoday.co.kr/news/view/2430946",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "World Nuclear News – KHNP, Candu Energy and Ansaldo Nucleare sign Cernavoda 1 refurb deal",
+                            "url":  "https://world-nuclear-news.org/articles/khnp-candu-energy-and-ansaldo-nucleare-sign-cernavoda-1-refurb-deal",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "헤럴드경제(다음) – 두산에너빌, 루마니아 원전 기기교체 사업 수주",
+                            "url":  "https://v.daum.net/v/20250926083849736",
+                            "lang":  "KR"
+                        }
+                    ]
+    },
+    {
+        "id":  "bulgaria-kozloduy-7-8-hyundai-ec",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "불가리아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "원전",
+                     "현대건설",
+                     "웨스팅하우스",
+                     "불가리아"
+                 ],
+        "title":  "현대건설, 불가리아 코즐로두이 7·8호기 설계계약…2026년 연장",
+        "summary":  "현대건설이 웨스팅하우스와 컨소시엄을 이뤄 2024년 11월 4일 불가리아 원자력공사(KNPP NB)와 코즐로두이 7·8호기 설계계약(ESC)을 맺었다. 2009년 UAE 바라카 이후 15년 만의 해외 대형 원전 건설 참여다. 2026년 4월 불가리아 정부는 계약 연장에 합의하면서 고정가격 건설을 요구했다.",
+        "points":  [
+                       "7·8호기는 웨스팅하우스 AP1000 2기(합계 2300MWe)로 각각 2035년, 2037년 가동이 목표다.",
+                       "현대건설은 1단계로 발전소 지원설비(BOP)·부지 인프라 설계와 인허가 지원을 맡고, EPC 본계약은 이후 체결할 예정이다.",
+                       "2026년 4월 16일 에너지부 장관이 현대건설·주불가리아 한국대사와 만나 공사비 고정을 요구했고, 현대건설은 공사의 30%를 불가리아 기업에 맡기기로 했다."
+                   ],
+        "why":  "한국 건설사가 미국 노형 원전의 시공 파트너로 동유럽에 들어간 사례다. EPC 본계약이 체결되면 사업비가 큰 대형 수주로 이어질 수 있다.",
+        "published":  "2024-11-04",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "스마트투데이 – 현대건설, 불가리아 코즐로두이 대형원전 설계 계약 체결",
+                            "url":  "https://www.smarttoday.co.kr/ko-kr/articles/63580",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "World Nuclear News – Engineering contract for Bulgarian units signed with Hyundai E\u0026C and Westinghouse",
+                            "url":  "https://world-nuclear-news.org/articles/engineering-contract-for-bulgarian-units-signed-with-hyundai-and-westinghouse",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "World Nuclear News – Bulgarian minister wants fixed price for Kozloduy 7 and 8",
+                            "url":  "https://wnn.world-nuclear.org/articles/bulgarian-minister-wants-fixed-price-for-kozloduy-7-and-8",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "north-korea-troops-russia-kursk-2024",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "북한",
+                     "러시아",
+                     "파병",
+                     "쿠르스크",
+                     "안보"
+                 ],
+        "title":  "국정원 “북한군 러시아 파병” 공식 확인, 쿠르스크 전투 투입",
+        "summary":  "국가정보원은 2024년 10월 18일 북한 특수부대가 러시아로 이동하기 시작했다고 공식 확인했다. 11월 13일에는 북한군이 러시아 쿠르스크 지역에서 이미 전투에 참여하고 있다고 밝혔다.",
+        "points":  [
+                       "국정원에 따르면 10월 8~13일 러시아 해군 함정이 북한 특수부대 약 1,500명을 블라디보스토크로 실어 날랐고, 총 파병 규모는 약 1만2천 명으로 예상됐다.",
+                       "북한군에는 러시아 군복과 무기, 야쿠티야·부랴티야 주민 명의의 위조 신분증이 지급된 것으로 파악됐다.",
+                       "미국 국무부도 1만 명이 넘는 북한군이 러시아에 보내져 대부분 쿠르스크로 이동해 전투를 시작했다고 밝혔다."
+                   ],
+        "why":  "한반도 안보와 우크라이나 전쟁이 직접 연결되면서 한국의 대우크라이나·대러 정책과 동유럽 국가들과의 안보 협력이 새 국면을 맞았다.",
+        "published":  "2024-10-18",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "경향신문 – 북한, 러시아에 1만2000명 파병…특수부대 1500명 1차 이동",
+                            "url":  "https://www.khan.co.kr/article/202410181854001/",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Korea JoongAng Daily – South Korea and U.S. confirm North\u0027s troops engaged in combat in Russia\u0027s Kursk region",
+                            "url":  "https://www.koreajoongangdaily.com/korea/south-korea-and-us-confirm-norths-troops-engaged-in-combat-in-russias-kursk-region/11986075",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-czech-prague-summit-joint-statement-2024",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "체코"
+                      ],
+        "tags":  [
+                     "한국",
+                     "체코",
+                     "정상회담",
+                     "전략적 동반자",
+                     "항공"
+                 ],
+        "title":  "윤 대통령 프라하 방문, 한-체코 전략적 동반자 강화 공동성명",
+        "summary":  "윤석열 대통령이 2024년 9월 체코를 공식 방문해 프라하에서 피알라 총리와 정상회담을 하고 전략적 동반자 관계 강화 공동성명과 행동계획을 채택했다. 협력 범위를 첨단산업·교통·과학기술로 넓히기로 했다.",
+        "points":  [
+                       "양국은 6대 핵심 분야별 협력 방안을 담은 행동계획을 함께 채택했고, 방문 기간 체결된 양해각서는 모두 56건이었다.",
+                       "무역투자촉진프레임워크(TIPF)와 고속철도 협력 MOU를 맺고, 인천-프라하 항공편을 주 4회에서 7회로 늘리는 방안을 추진하기로 했다.",
+                       "한국 정부는 10년간 3,700만 달러를 들여 AI·합성신약 등 공동 연구개발을 지원할 계획을 밝혔다."
+                   ],
+        "why":  "원전 협력을 넘어 교통·과학기술·인적 교류까지 한-체코 관계를 넓히는 제도적 틀이 마련됐다.",
+        "published":  "2024-09-20",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "서울신문 – 尹, 체코 총리와 정상회담…전략적 동반자 관계 강화 공동성명 채택",
+                            "url":  "https://m.seoul.co.kr/news/2024/09/20/20240920500247",
+                            "lang":  "KR"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-romania-summit-strategic-partnership-2024",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "루마니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "루마니아",
+                     "정상회담",
+                     "전략적 동반자",
+                     "국방협력"
+                 ],
+        "title":  "한-루마니아 정상회담, 전략적 동반자 관계 강화 공동성명",
+        "summary":  "요하니스 루마니아 대통령이 2024년 4월 방한해 윤석열 대통령과 서울에서 정상회담을 했다. 양국은 정치·안보·경제·문화·교육 전반에 걸친 전략적 동반자 관계 강화 공동성명을 채택했다.",
+        "points":  [
+                       "두 정상의 회담은 2023년 7월 빌뉴스 나토 정상회의 계기 회담에 이은 두 번째였다.",
+                       "양국 국방장관은 군사 교육·훈련, 방산 기술, 장비 공동생산을 포괄하는 국방협력 협정에 서명했다.",
+                       "2023년에 전략적 동반자 관계 15주년을 맞은 데 이어 협력 방향을 공동성명으로 정리했다."
+                   ],
+        "why":  "흑해 연안의 나토 회원국 루마니아와 안보·국방 협력의 제도적 틀을 갖춰 한국의 동유럽 외교 범위를 남동부로 넓혔다.",
+        "published":  "2024-04-23",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "The Korea Times – Korea, Romania to bolster cooperation in defense, nuclear energy",
+                            "url":  "https://www.koreatimes.co.kr/www/nation/2024/04/113_373286.html",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-k9-second-executive-2023",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "K9 자주포",
+                     "한화에어로스페이스"
+                 ],
+        "title":  "한화에어로, 폴란드와 K9 자주포 152문 2차 수출계약",
+        "summary":  "한화에어로스페이스가 2023년 12월 4일 폴란드와 K9 자주포 152문과 155mm 탄약을 공급하는 2차 실행계약을 발표했다. 계약액은 약 3조4,474억 원(약 26억 달러)으로, 금융계약 등을 전제로 2027년까지 순차 공급한다.",
+        "points":  [
+                       "2022년 기본계약(K9 672문) 가운데 1차 212문에 이은 두 번째 실행계약이다.",
+                       "K9 유지 부품의 폴란드 현지 생산에 협력하고 종합군수지원(ILS) 패키지도 공급한다.",
+                       "공급은 금융계약 체결 등을 조건으로 2027년까지 이뤄진다."
+                   ],
+        "why":  "폴란드 K9 수출이 일회성이 아닌 단계적 대형 사업임을 확인했고, 정책금융이 한국 방산 수출의 변수로 떠오르는 계기가 됐다.",
+        "published":  "2023-12-04",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "보안뉴스 – 한화에어로스페이스, ‘K9 자주포’ 폴란드 2차 수출 계약 체결",
+                            "url":  "http://www.boannews.com/news/articleView.html?idxno=124388",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "The Korea Times – Hanwha Aerospace’s second K9 export contract with Poland (152 units)",
+                            "url":  "https://www.koreatimes.co.kr/www/tech/2023/12/419_364396.html",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "ukraine-boryspil-airport-hyundai-kac-mou",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "한국",
+                     "우크라이나 재건",
+                     "현대건설",
+                     "공항",
+                     "원팀코리아"
+                 ],
+        "title":  "현대건설·한국공항공사, 키이우 보리스필 공항 재건 협약",
+        "summary":  "현대건설과 한국공항공사가 2023년 11월 12일 바르샤바에서 우크라이나 보리스필 국제공항공사와 터미널·활주로 재건과 확장을 위한 양해각서를 맺었다. 사업 규모는 약 1조3000억 원(9억8300만 달러)으로 보도됐다. 두 달 전 원희룡 국토교통부 장관이 이끈 ‘원팀코리아’ 재건 대표단이 키이우를 방문해 이 공항 현대화를 6대 선도 프로젝트로 제시했다.",
+        "points":  [
+                       "현대건설은 설계·조달·시공을, 한국공항공사는 운영 컨설팅·교육·안전장비를 맡는 구조다.",
+                       "2023년 9월 13~14일 대표단에는 삼성물산·현대건설·현대로템·한화 등 민간 기업과 LH·코레일 등 공공기관이 참여했다.",
+                       "6대 선도 프로젝트는 키이우 교통 마스터플랜, 우만 스마트시티, 보리스필 공항 현대화, 부차 하수처리, 카호우카 댐 재건, 철도 고속화다."
+                   ],
+        "why":  "한국 정부와 기업이 우크라이나 재건에 함께 들어간 대표 사업이다. 다만 본계약이 아닌 양해각서 단계여서 전후 재원 확보가 관건이다.",
+        "published":  "2023-11-12",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "다음뉴스 – KAC, Hyundai E\u0026C ink $983M deal to revamp Kyiv Int\u0027l Airport",
+                            "url":  "https://v.daum.net/v/20231113175512339",
+                            "lang":  "EN"
+                        },
+                        {
+                            "name":  "인사이트(뉴스1) – 젤렌스키 만나 우크라이나 재건에 3조 지원 정식 협정 맺었다",
+                            "url":  "https://www.insight.co.kr/news/450201",
+                            "lang":  "KR"
+                        }
+                    ]
+    },
+    {
+        "id":  "korea-ukraine-yoon-kyiv-visit-2023",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "우크라이나"
+                      ],
+        "tags":  [
+                     "한국",
+                     "우크라이나",
+                     "정상회담",
+                     "전쟁",
+                     "인도적 지원"
+                 ],
+        "title":  "윤석열 대통령 키이우 전격 방문, “우크라이나 평화연대 이니셔티브” 발표",
+        "summary":  "윤석열 대통령이 2023년 7월 15일 폴란드 방문 직후 우크라이나 키이우를 전격 방문해 젤렌스키 대통령과 정상회담을 했다. 두 정상은 안보·인도적 지원·재건을 묶은 “우크라이나 평화연대 이니셔티브”에 합의했다.",
+        "points":  [
+                       "한국 대통령이 전쟁 중인 우크라이나를 찾은 것은 처음으로, 회담은 키이우 마린스키궁에서 열렸다.",
+                       "한국은 2022년 1억 달러에 이어 2023년 1억5천만 달러의 인도적 지원을 약속했고, 방탄조끼·헬멧 등 비살상 군수물자 지원도 확대하기로 했다.",
+                       "우크라이나 학생의 한국 유학을 돕는 “윤석열-젤렌스키 장학 프로그램”을 만들고, 재건 분야 정부·기업 협력을 넓히기로 했다."
+                   ],
+        "why":  "살상무기 비지원 원칙을 유지하면서도 한국이 우크라이나 지원과 전후 재건에 본격적으로 관여하겠다는 신호를 보낸 계기다.",
+        "published":  "2023-07-15",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "서울신문 – 尹 전격 우크라 방문, 젤렌스키와 회담…외신들은 어떻게 조명했나",
+                            "url":  "https://m.seoul.co.kr/news/2023/07/16/20230716500001",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Korea JoongAng Daily – Yoon pledges security, humanitarian and reconstruction aid to Ukraine",
+                            "url":  "https://www.koreajoongangdaily.com/korea/yoon-pledges-security-humanitarian-and-reconstruction-aid-to-ukraine/10811509",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "romania-cernavoda-tritium-removal-khnp",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "루마니아"
+                      ],
+        "tags":  [
+                     "한국",
+                     "원전",
+                     "한수원",
+                     "삼중수소",
+                     "루마니아"
+                 ],
+        "title":  "한수원, 루마니아 체르나보더 삼중수소제거설비 EPC 계약",
+        "summary":  "한수원이 2023년 6월 27일 서울에서 루마니아원자력공사(SNN)와 체르나보더 원전 삼중수소제거설비(CTRF) 건설 EPC 계약을 맺었다. 계약액은 약 2600억 원(약 2억 달러)으로, 공개 조달을 거쳐 한수원이 선정됐다.",
+        "points":  [
+                       "원자로 냉각·감속에 쓰는 중수에서 삼중수소를 분리해 저장하는 설비다.",
+                       "완공되면 캐나다 달링턴, 한국 월성에 이어 세계 세 번째이자 유럽 첫 삼중수소제거설비가 된다.",
+                       "공사 기간은 약 50개월로 잡혔고, 루마니아 ICSI 연구소가 개발한 기술을 쓴다."
+                   ],
+        "why":  "한국이 월성 중수로 운영 경험을 바탕으로 동유럽 원전 시장에 들어간 발판이 됐다. 이후 체르나보더 1호기 설비개선 수주로 이어졌다.",
+        "published":  "2023-06-27",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "World Nuclear News – Contract for Cernavoda tritium removal facility",
+                            "url":  "https://world-nuclear-news.org/articles/contract-for-cernavoda-tritium-removal-facility",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-chunmoo-first-executive-2022",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "천무",
+                     "한화에어로스페이스",
+                     "다연장로켓"
+                 ],
+        "title":  "폴란드, 천무 발사대 218대 1차 실행계약…약 35억 달러",
+        "summary":  "한화에어로스페이스가 2022년 11월 4일 바르샤바에서 폴란드 군비청과 K239 천무 1차 실행계약을 맺었다. 발사대 218대와 정밀유도탄 수천 발, 교육·군수지원을 포함하며 순계약액은 35억5천만 달러다.",
+        "points":  [
+                       "2022년 10월 19일 체결된 천무 기본계약의 첫 이행 계약이다.",
+                       "인도 기간은 2023~2027년이며, 첫 18대는 2023년 제18기계화사단에 배치될 계획이었다.",
+                       "폴란드형은 옐치 8x8 트럭과 폴란드 통신·전투관리체계를 쓰며, 향후 발사모듈·탄약 현지생산이 추진됐다."
+                   ],
+        "why":  "천무가 유럽 시장에 처음 진입한 계약으로, 이후 2·3차 계약과 폴란드 현지 유도탄 합작생산으로 이어지는 출발점이다.",
+        "published":  "2022-11-04",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "아시아경제 – 한화에어로스페이스 ‘5조원 잭팟’…폴란드와 천무 수출 계약",
+                            "url":  "https://view.asiae.co.kr/article/2022110418232209172",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Defence24 – Błaszczak: 218 Chunmoo launchers for Poland",
+                            "url":  "https://defence24.com/armed-forces/blaszczak-218-chunmoo-launchers-for-poland",
+                            "lang":  "EN"
+                        }
+                    ]
+    },
+    {
+        "id":  "poland-k2-k9-framework-first-executive-2022",
+        "status":  "published",
+        "featured":  false,
+        "review":  "ai",
+        "category":  "korea",
+        "sub":  "",
+        "countries":  [
+                          "폴란드"
+                      ],
+        "tags":  [
+                     "한국",
+                     "방산",
+                     "K2 전차",
+                     "K9 자주포",
+                     "현대로템",
+                     "한화"
+                 ],
+        "title":  "폴란드, K2 전차 180대·K9 자주포 212문 1차 실행계약",
+        "summary":  "현대로템과 한화디펜스가 2022년 8월 26일 폴란드 군비청과 K2 전차·K9 자주포 1차 실행계약을 맺었다. 한 달 전 체결한 K2·K9·FA-50 기본계약의 첫 이행 단계로, 한국 방산의 나토 회원국 대형 수출이 본격화했다.",
+        "points":  [
+                       "2022년 7월 현대로템·한화디펜스·KAI가 폴란드 군비청과 K2·K9·FA-50(48대) 기본계약을 맺었다.",
+                       "1차 실행계약은 K2 180대(2022~2025년 인도)와 K9A1 212문(2022~2026년 인도)으로, 교육·군수지원과 탄약이 포함됐다.",
+                       "방위사업청은 1차 실행계약 규모를 57억6천만 달러(약 7조6,780억 원)로 밝혔다."
+                   ],
+        "why":  "한국 지상무기가 나토 동부전선 핵심국의 주력 장비로 채택된 출발점으로, 이후 천무·FA-50 등 폴란드 후속 계약과 현지생산 협력의 토대가 됐다.",
+        "published":  "2022-08-26",
+        "added":  "2026-11-29",
+        "sources":  [
+                        {
+                            "name":  "서울신문 – 국산 ‘명품무기’ 폴란드 간다…K2전차·K-9자주포 1차 수출계약",
+                            "url":  "https://m.seoul.co.kr/news/2022/08/27/20220827500009",
+                            "lang":  "KR"
+                        },
+                        {
+                            "name":  "Polish Ministry of National Defence – Real strengthening of the Polish deterrence and defence potential",
+                            "url":  "https://www.gov.pl/web/national-defence/real-strengthening-of-the-polish-deterrence-and-defence-potential",
+                            "lang":  "EN"
+                        }
+                    ]
     }
   ]
 }
