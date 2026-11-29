@@ -489,6 +489,46 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
     return mdBlocks(head.lines) + `<div class="acc-list">${parts.map((p, i) =>
       `<details class="acc"${i === 0 ? ' open' : ''}><summary>${splitTitle(p.title)}</summary><div class="acc-body">${mdBlocks(p.lines)}</div></details>`).join('')}</div>`;
   }
+  /* 언어 페이지의 알파벳 표를 모음·자음으로 나눈 작은 글자 타일로. 글자를 누르면 아래에 발음 설명 */
+  const AB_VOWEL = /^[aeiouyаеиоуыэюяєіїъ]+$/;
+  function alphaGrid(lines) {
+    const at = lines.findIndex((l, k) => /^\|/.test(l) && /IPA/.test(l) && /^\|[\s:|`-]+$/.test(lines[k + 1] || ''));
+    if (at < 0) return mdBlocks(lines);
+    let end = at;
+    while (end < lines.length && /^\|/.test(lines[end])) end++;
+    const cells = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+    const plain = s => (s || '').replace(/[`*]/g, '').trim();
+    const head = cells(lines[at]);
+    const col = re => head.findIndex(h => re.test(h));
+    const cL = col(/^(철자|문자|글자|라틴문자|대문자)$/), cK = col(/키릴/), cI = col(/IPA/), cE = col(/^예시( 단어)?$/),
+      cM = col(/^뜻$/), cD = col(/설명|포인트/);
+    if (cL < 0) return mdBlocks(lines);
+    const tiles = lines.slice(at + 2, end).map(cells).map(r => {
+      let L = plain(r[cL]).replace(/\s+/g, '');
+      const ch = [...L.normalize('NFC')];
+      // 한 글자(또는 "А а"처럼 대·소문자 쌍)는 대문자 + 옅은 소문자, 이중자(Ch, Lj, Dzs)는 그대로
+      const one = ch.length === 1 || (ch.length === 2 && ch[0].toLowerCase() === ch[1]);
+      const LH = one ? `${esc(ch[0].toUpperCase())}<span class="lc">${esc(ch[0].toLowerCase())}</span>`
+        : esc(ch[0].toUpperCase() + ch.slice(1).join('').toLowerCase());
+      L = one ? ch[0].toUpperCase() + ch[0].toLowerCase() : ch[0].toUpperCase() + ch.slice(1).join('').toLowerCase();
+      const base = plain(r[cL]).split(/\s+/).pop().toLowerCase();
+      const vowel = !/[йўj]/.test(base) && AB_VOWEL.test(base.normalize('NFD').replace(/[̀-ͯ]/g, ''));
+      const ipa = plain(r[cI]), ex = plain(r[cE]), mean = plain(r[cM]), d = plain(r[cD]), k = cK >= 0 ? plain(r[cK]) : '';
+      const info = [ex && `${ex}${mean ? ` (${mean})` : ''}`, d].filter(Boolean).join(' — ');
+      return { vowel, html: `<li><button type="button" class="ab-t" data-ab="${esc(`${L}${k ? ' ' + k : ''} ${ipa}${info ? ' · ' + info : ''}`)}"><b lang="und">${LH}</b>${k ? `<small lang="und">${esc(k)}</small>` : ''}<code>${esc(ipa)}</code>${ex ? `<i lang="und">${esc(ex.replace(/\s*\(.*\)$/, ''))}</i>` : ''}</button></li>` };
+    });
+    const group = (ko, list) => list.length ? `<div class="ab-g"><p class="ab-h">${ko} <small>${list.length}</small></p><ul class="ab-grid">${list.map(t => t.html).join('')}</ul></div>` : '';
+    return mdBlocks(lines.slice(0, at)) + `<div class="ab" data-ab-root>${group('모음', tiles.filter(t => t.vowel))}${group('자음', tiles.filter(t => !t.vowel))}
+<p class="ab-cap" aria-live="polite">글자를 누르면 예시 단어와 발음 설명을 볼 수 있어요.</p></div>` + mdBlocks(lines.slice(end));
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.ab-t');
+    if (!b) return;
+    const root = b.closest('[data-ab-root]');
+    root.querySelectorAll('.ab-t[aria-pressed="true"]').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    root.querySelector('.ab-cap').textContent = b.dataset.ab;
+  });
   /* 원고의 "문제 6개" 목록과 정답 줄을 펼쳐 보는 퀴즈로 */
   function quiz(lines) {
     const qs = lines.filter(l => /^\d+\.\s+/.test(l)).map(l => l.replace(/^\d+\.\s+/, ''));
@@ -770,6 +810,14 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
   function deepSections(slug, id) {
     const deep = DEEP[slug];
     const doc = mdParse(deep.md[id]);
+    // 언어 페이지: IPA 표기 한계를 설명하는 인용 주의문은 싣지 않는다
+    if (id === 'language') {
+      const caveat = l => (/^>/.test(l) && /IPA|대표값|대표적인 음가|검수|한국어 뜻만/.test(l))
+        || /^(\*\*검수 주의|IPA 표기는 학습용)/.test(l);
+      const trim = ls => ls.filter(l => !caveat(l)).map(l => l.replace(/\s*아래 표는 [^|]*학습용 간략표.*$/, ''));
+      doc.intro = trim(doc.intro);
+      doc.sections.forEach(s => { s.lines = trim(s.lines); });
+    }
     const secs = doc.sections.map((s, i) => {
       const hasH3 = s.lines.filter(l => /^###\s/.test(l)).length;
       let html;
@@ -777,6 +825,7 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
       else if (id === 'food' && /대표 음식/.test(s.raw)) html = placeCards(deep.foods, 'food', slug, deep.sources);
       else if (id === 'culture' && deep.culture_items && /명장면|TOP/.test(s.raw)) html = placeCards(deep.culture_items, 'culture', slug, deep.sources);
       else if (id === 'language' && /문제/.test(s.raw)) html = quiz(s.lines);
+      else if (id === 'language' && /알파벳/.test(s.raw) && s.lines.some(l => /^\|.*IPA/.test(l))) html = alphaGrid(s.lines);
       else if (id === 'industry' && /^한눈에/.test(s.raw)) html = glance(s.lines);
       else if (id === 'industry' && hasH3 >= 3) html = accordion(s.lines);
       else if (hasH3 >= 3) html = topicCards(s.lines);
