@@ -775,7 +775,7 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
       let html;
       if (id === 'travel' && /관광 명소/.test(s.raw)) html = placeCards(deep.places, 'travel', slug, deep.sources);
       else if (id === 'food' && /대표 음식/.test(s.raw)) html = placeCards(deep.foods, 'food', slug, deep.sources);
-      else if (id === 'culture' && deep.culture_items && /명장면/.test(s.raw)) html = placeCards(deep.culture_items, 'culture', slug, deep.sources);
+      else if (id === 'culture' && deep.culture_items && /명장면|TOP/.test(s.raw)) html = placeCards(deep.culture_items, 'culture', slug, deep.sources);
       else if (id === 'language' && /문제/.test(s.raw)) html = quiz(s.lines);
       else if (id === 'industry' && /^한눈에/.test(s.raw)) html = glance(s.lines);
       else if (id === 'industry' && hasH3 >= 3) html = accordion(s.lines);
