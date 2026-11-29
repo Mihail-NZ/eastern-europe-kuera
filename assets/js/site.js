@@ -475,6 +475,15 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
     return mdBlocks(head.lines) + `<div class="topic-grid">${parts.map(p =>
       `<article class="topic"><h3>${splitTitle(p.title)}</h3>${mdBlocks(p.lines)}</article>`).join('')}</div>`;
   }
+  /* 산업 페이지 맨 위 '한눈에 보는' 블록: 큰 숫자 타일("- 숫자 | 라벨 | 설명")과 매력 카드(### 제목 + 본문) */
+  function glance(lines) {
+    const [head, ...parts] = splitH3(lines);
+    const tiles = head.lines.filter(l => /^-\s.*\|.*\|/.test(l)).map(l => l.replace(/^-\s+/, '').split('|').map(x => x.trim()));
+    const intro = head.lines.filter(l => !/^-\s.*\|/.test(l));
+    return `<div class="glance">${mdBlocks(intro)}<ul class="glance-stats">${tiles.map(([n, label, note]) =>
+      `<li><span class="glance-n">${inline(n)}</span><span class="glance-l">${inline(label)}</span>${note ? `<span class="glance-d">${inline(note)}</span>` : ''}</li>`).join('')}</ul></div>`
+      + (parts.length ? `<ol class="glance-why">${parts.map(p => `<li><h3>${inline(p.title)}</h3>${mdBlocks(p.lines)}</li>`).join('')}</ol>` : '');
+  }
   function accordion(lines) {
     const [head, ...parts] = splitH3(lines);
     return mdBlocks(head.lines) + `<div class="acc-list">${parts.map((p, i) =>
@@ -765,6 +774,7 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
       if (id === 'travel' && /관광 명소/.test(s.raw)) html = placeCards(deep.places, 'travel', slug, deep.sources);
       else if (id === 'food' && /대표 음식/.test(s.raw)) html = placeCards(deep.foods, 'food', slug, deep.sources);
       else if (id === 'language' && /문제/.test(s.raw)) html = quiz(s.lines);
+      else if (id === 'industry' && /^한눈에/.test(s.raw)) html = glance(s.lines);
       else if (id === 'industry' && hasH3 >= 3) html = accordion(s.lines);
       else if (hasH3 >= 3) html = topicCards(s.lines);
       else html = mdBlocks(s.lines);

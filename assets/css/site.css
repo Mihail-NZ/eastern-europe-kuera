@@ -415,6 +415,24 @@ a.cc .cc-state { color: #fff; background: var(--rc); padding: 3px 10px; border-r
 .topic h3 { margin: 0 0 10px; font-size: 18px; }
 .topic p, .topic li { font-size: 15px; line-height: 1.75; }
 
+/* 산업 페이지 '한눈에 보는' 블록 */
+.glance { position: relative; overflow: hidden; margin: 6px 0 18px; padding: 26px 28px 28px; border-radius: 18px; color: #fff;
+  background: radial-gradient(120% 90% at 100% 0%, rgba(90, 169, 255, .28), transparent 60%), linear-gradient(160deg, var(--land) 0%, var(--night) 55%, var(--space) 100%); box-shadow: var(--shadow); }
+.md-sec .glance > p { margin: 0 0 20px; max-width: 46em; font: 500 18px/1.65 var(--serif); color: #e6f0ff; }
+.glance-stats { list-style: none; margin: 0; padding: 0 !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.glance-stats li { margin: 0 !important; padding: 16px 18px 15px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(168, 212, 255, .2); display: flex; flex-direction: column; gap: 3px; }
+.glance-n { font: 400 clamp(28px, 3.4vw, 38px)/1.1 var(--display); color: #fff; letter-spacing: -.01em; }
+.glance-n strong { font-weight: 400; color: var(--sky); }
+.glance-l { font-size: 14px; font-weight: 600; color: var(--sky); }
+.glance-d { font-size: 13.5px; line-height: 1.5; color: #c4d3ec; }
+.glance-why { list-style: none; counter-reset: why; margin: 0 0 8px; padding: 0 !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.glance-why > li { counter-increment: why; margin: 0 !important; background: var(--card); border-radius: 14px; padding: 20px 20px 6px; box-shadow: var(--shadow); border-top: 3px solid var(--glow); }
+.glance-why > li::before { content: "0" counter(why); display: block; font: 400 15px/1 var(--display); color: var(--blue); margin-bottom: 10px; letter-spacing: .06em; }
+.glance-why h3 { margin: 0 0 8px; font-size: 18px; }
+.glance-why p { font-size: 15px; line-height: 1.7; }
+@media (max-width: 960px) { .glance-why { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .glance { padding: 20px 16px; } .glance-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .glance-stats li { padding: 12px 12px; } .md-sec .glance > p { font-size: 16px; } }
+
 .acc-list { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
 .acc { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); }
 .acc > summary { list-style: none; cursor: pointer; padding: 18px 54px 18px 22px; position: relative; font: 600 18px/1.4 var(--serif); }
