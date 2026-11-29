@@ -1168,6 +1168,7 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
         if (id === 'travel' && TRAVEL[slug]) return `직항·추천 시기·축제·물가·교통 정보와 명소 ${deep.places.length}곳`;
         if (id === 'travel') return deep.places.map(p => p.title).slice(0, 5).join(', ') + ` 등 ${deep.places.length}곳`;
         if (id === 'food') return deep.foods.map(p => p.title).slice(0, 5).join(', ') + ` 등 ${deep.foods.length}가지`;
+        if (id === 'culture' && deep.culture_items) return deep.culture_items.map(p => p.title).slice(0, 3).join(', ') + ` 등 TOP ${deep.culture_items.length}`;
         return mdParse(deep.md[id]).sections.filter(s => !/출처/.test(s.title)).slice(0, 4).map(s => s.title).join(', ');
       }
       return { overview: '기본 정보와 소개', culture: c.culture.map(x => x.title).join(', '), food: c.food.map(x => x.title).join(', '),
