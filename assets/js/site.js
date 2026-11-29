@@ -530,13 +530,15 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
   function placeCards(items, kind, slug, sources) {
     const fields = kind === 'travel'
       ? [['추천 체험', 'experience'], ['시기', 'season'], ['방문 유의사항', 'caution']]
+      : kind === 'culture'
+      ? [['왜 인상적인가', 'why'], ['한국과의 연결', 'korea'], ['어디서 보나', 'where'], ['알아둘 점', 'caution']]
       : [['주재료', 'ingredients'], ['맛과 식감', 'taste'], ['현지 식문화', 'context'], ['어디서 먹나', 'where'], ['알레르기 정보', 'allergens'], ['참고', 'notes']];
     const lang = { czechia: 'cs', hungary: 'hu', slovakia: 'sk', slovenia: 'sl', croatia: 'hr', serbia: 'sr', estonia: 'et', moldova: 'ro', bulgaria: 'bg',
       romania: 'ro', latvia: 'lv', lithuania: 'lt', ukraine: 'uk', belarus: 'be', 'north-macedonia': 'mk', albania: 'sq', 'bosnia-herzegovina': 'bs', montenegro: 'sr', kosovo: 'sq' }[slug] || 'pl';
     const noPhoto = items.filter(p => !photoUrls(p, slug)[0]).length;
-    return `<p class="img-note">사진은 Wikimedia Commons에 공개된 실제 촬영본이며, 저작자와 라이선스를 각 사진 아래에 적었습니다. 촬영한 ${kind === 'travel' ? '날씨·시기·구도' : '식당·지역·조리법'}에 따라 실제 모습은 다를 수 있습니다.${noPhoto ? ` 맞는 사진을 아직 찾지 못한 ${noPhoto}곳은 비워 두었습니다.` : ''}</p>
+    return `<p class="img-note">사진은 Wikimedia Commons에 공개된 실제 촬영본이며, 저작자와 라이선스를 각 사진 아래에 적었습니다. 촬영한 ${kind === 'travel' ? '날씨·시기·구도' : kind === 'culture' ? '시기·장소' : '식당·지역·조리법'}에 따라 실제 모습은 다를 수 있습니다.${noPhoto ? ` 맞는 사진을 아직 찾지 못한 ${noPhoto}곳은 비워 두었습니다.` : ''}</p>
 <ul class="place-grid">${items.map(p => {
-      const tags = kind === 'travel' ? [p.type, p.region] : [p.category];
+      const tags = kind === 'travel' ? [p.type, p.region] : kind === 'culture' ? [p.category, p.region] : [p.category];
       const src = (p.sources || []).map(k => sources[k]).filter(Boolean);
       if (p.source_url) src.push({ url: p.source_url, title: host(p.source_url) });
       return `<li class="place" id="${esc(p.slug)}">
@@ -773,6 +775,7 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
       let html;
       if (id === 'travel' && /관광 명소/.test(s.raw)) html = placeCards(deep.places, 'travel', slug, deep.sources);
       else if (id === 'food' && /대표 음식/.test(s.raw)) html = placeCards(deep.foods, 'food', slug, deep.sources);
+      else if (id === 'culture' && deep.culture_items && /명장면/.test(s.raw)) html = placeCards(deep.culture_items, 'culture', slug, deep.sources);
       else if (id === 'language' && /문제/.test(s.raw)) html = quiz(s.lines);
       else if (id === 'industry' && /^한눈에/.test(s.raw)) html = glance(s.lines);
       else if (id === 'industry' && hasH3 >= 3) html = accordion(s.lines);
