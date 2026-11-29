@@ -1730,7 +1730,7 @@ ${countryTabs(c, id)}
     main.innerHTML = `
 <section class="page-head night">
   <div class="wrap"><p class="kicker">Careers</p><h1>취업·인턴</h1>
-  <p>채용·인턴 공고를 매주 월요일 모아 확인합니다.</p>
+  <p>매주 월요일 업데이트</p>
   <p class="jobs-edition">${JOBS.updated ? `${fmtLong(JOBS.updated)} 기준 · 공고 ${jobs.length}건` : '아직 발행된 공고가 없습니다'}</p></div>
 </section>
 <div class="wrap jobs-wrap">
