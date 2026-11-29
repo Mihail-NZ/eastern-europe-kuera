@@ -349,6 +349,77 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "poland-baltic-power-offshore-wind-first-power",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "energy",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "해상풍력",
+                                   "발틱파워",
+                                   "오를렌",
+                                   "재생에너지",
+                                   "석탄 전환"
+                               ],
+                      "title":  "폴란드 첫 해상풍력단지 발틱파워, 전력망에 첫 전기 공급",
+                      "summary":  "폴란드 첫 해상풍력단지 발틱파워가 2026년 7월 10일 전력망에 첫 전기를 보냈다. 국영 오를렌과 캐나다 노스랜드파워의 합작 사업으로, 2026년 가을 완공을 목표로 했다.",
+                      "points":  [
+                                     "완공 시 설비용량은 약 1.2GW, 연간 발전량은 약 4TWh다.",
+                                     "첫 송전 당시 전체 76기 가운데 54기의 터빈이 설치돼 있었다.",
+                                     "폴란드 전력 수요의 약 3%, 약 150만 가구분을 공급하게 된다."
+                                 ],
+                      "why":  "석탄 발전 비중이 EU에서 가장 높은 폴란드가 해상풍력 시대를 연 첫 사례다. 폴란드는 2040년까지 전력의 약 5분의 1을 해상풍력으로 채우는 목표를 세웠다.",
+                      "published":  "2026-07-10",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Notes from Poland – Poland’s first offshore wind farm begins generating power",
+                                          "url":  "https://notesfrompoland.com/2026/07/10/polands-first-offshore-wind-farm-begins-generating-power/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "kasa-space-day-romania-poland-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "other",
+                      "sub":  "",
+                      "countries":  [
+                                        "루마니아",
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "우주항공청",
+                                   "스페이스 데이",
+                                   "우주 협력",
+                                   "외교부",
+                                   "우주산업"
+                               ],
+                      "title":  "외교부·우주항공청, 루마니아·폴란드서 첫 “스페이스 데이”",
+                      "summary":  "외교부와 우주항공청이 2026년 7월 1일 부쿠레슈티, 7월 3일 바르샤바에서 한-루마니아·한-폴란드 스페이스 데이를 열었다. 방산 협력을 발판으로 동유럽 우주시장 진출을 모색하는 행사였다.",
+                      "points":  [
+                                     "양국 우주정책 방향과 국제협력 방향을 공유했다.",
+                                     "한국 기업의 기술과 협력 관심 분야를 소개했다.",
+                                     "한국과 현지 기업 간 네트워킹이 함께 진행됐다."
+                                 ],
+                      "why":  "방산으로 쌓은 동유럽 관계를 우주산업으로 넓히려는 정부 차원의 첫 시도다.",
+                      "published":  "2026-07-03",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "뉴스1 – 외교부·우주청, 동유럽서 \u0027스페이스 데이\u0027…K-우주산업 협력 모색",
+                                          "url":  "https://www.news1.kr/diplomacy/defense-diplomacy/6217550",
+                                          "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "ukraine-fm-sybiha-seoul-visit-2026",
                       "status":  "published",
                       "featured":  false,
@@ -464,6 +535,116 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "World Nuclear News – KHNP says EC has dropped foreign subsidy probe into Czech project",
                                           "url":  "https://world-nuclear-news.org/articles/eu-drops-probe-into-korean-subsidies-for-czech-project",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "korea-serbia-epa-signed-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "세르비아"
+                                    ],
+                      "tags":  [
+                                   "경제동반자협정",
+                                   "EPA",
+                                   "세르비아",
+                                   "FTA",
+                                   "핵심광물"
+                               ],
+                      "title":  "한-세르비아 경제동반자협정 서명…발칸 첫 무역협정",
+                      "summary":  "여한구 통상교섭본부장과 세르비아 통상장관이 2026년 6월 5일 베오그라드에서 한-세르비아 경제동반자협정(EPA)에 서명했다. 2024년 9월 협상 개시 이후 약 2년 만이며, 한국이 발칸 국가와 맺은 첫 무역협정이다.",
+                      "points":  [
+                                     "양국은 교역 품목의 90%에 대한 관세를 없앤다.",
+                                     "세르비아는 반도체·전기차·자동차 부품 관세를, 한국은 리튬·코발트·니켈 관세를 철폐한다.",
+                                     "법률 검토와 번역을 거쳐 국회 비준이 남아 있다."
+                                 ],
+                      "why":  "EU 비회원 발칸 국가와의 첫 FTA로, 자동차 생산과 배터리 광물 공급망을 함께 겨냥했다.",
+                      "published":  "2026-06-05",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "코리아중앙데일리 – Korea, Serbia sign economic partnership agreement, first such trade deal with a Balkan nation",
+                                          "url":  "https://www.koreajoongangdaily.com/business/korea-serbia-sign-economic-partnership-agreement-first-such-trade-deal-with-a-balkan-nation/12511329",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "slovenia-jansa-returns-pm-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "슬로베니아"
+                                    ],
+                      "tags":  [
+                                   "정권 교체",
+                                   "얀샤",
+                                   "총선",
+                                   "우파 연정",
+                                   "슬로베니아 의회"
+                               ],
+                      "title":  "슬로베니아 얀샤 네 번째 총리 복귀, 우파 연정 출범",
+                      "summary":  "2026년 3월 22일 총선에서 골로브 총리의 자유운동이 근소한 1위를 했지만 과반 확보에 실패했다. 6월 4일 의회가 49대 30으로 야네즈 얀샤의 우파 연립정부를 승인해 정권이 바뀌었다.",
+                      "points":  [
+                                     "얀샤의 슬로베니아민주당(SDS)이 우파 정당들과 연정을 꾸리고 진실당의 지지를 받았다.",
+                                     "얀샤는 감세와 관료제 축소를 공약했다.",
+                                     "새 정부는 골로브 정부의 팔레스타인 국가 승인을 비판해 온 만큼 이스라엘과의 관계 개선이 예상된다."
+                                 ],
+                      "why":  "자유주의 정부에서 우파 포퓰리즘 정부로 바뀌면서 슬로베니아의 대외 노선과 언론·제도 운영을 둘러싼 논쟁이 다시 커졌다.",
+                      "published":  "2026-06-04",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "AP(WTOP) – Slovenia’s parliament approves right-leaning government as Jansa returns as PM for a fourth time",
+                                          "url":  "https://wtop.com/europe/2026/06/slovenias-parliament-approves-right-leaning-government-as-jansa-returns-as-pm-for-a-fourth-time/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "hungary-magyar-eu-funds-16bn-unlocked-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "EU 기금",
+                                   "동결 해제",
+                                   "복구기금",
+                                   "유럽검찰청",
+                                   "법치"
+                               ],
+                      "title":  "머저르 정부, EU와 합의로 동결 기금 164억 유로 해제 길 열어",
+                      "summary":  "헝가리 머저르 총리와 폰데어라이엔 집행위원장이 2026년 5월 29일 오르반 정부 시절 부패·법치 문제로 묶였던 EU 기금 164억 유로를 풀기로 합의했다. 10월에는 2022년 도입된 조건부 제재도 종료됐다.",
+                      "points":  [
+                                     "복구기금 100억 유로와 결속기금 42억 유로, 별도 22억 유로로 구성되며 헝가리 GDP의 약 13%에 해당한다.",
+                                     "유럽검찰청(EPPO) 가입, 공공조달 규정 개정, 공익재단 체제 정리 등 27개 ‘핵심 이정표’ 이행이 조건이다.",
+                                     "10월 EU는 조건부 메커니즘을 끝내 42억 유로를 풀고 에라스무스+·호라이즌 유럽 참여를 복원했으며, 복구기금 100억 유로는 심사가 이어졌다."
+                                 ],
+                      "why":  "헝가리 정권 교체가 EU와의 관계와 대규모 투자 자금 흐름을 바로 바꾼 사례로, 헝가리 경제 회복의 핵심 변수다.",
+                      "published":  "2026-05-29",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronews – Hungary unlocks €16.4bn in EU funds after Magyar secures deal with Brussels",
+                                          "url":  "https://www.euronews.com/my-europe/2026/05/29/hungary-unlocks-164bn-in-eu-funds-after-magyar-secures-deal-with-brussels",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Euronews – EU ends anti-corruption funding curbs on Hungary, freeing €4.2bn",
+                                          "url":  "https://www.euronews.com/2026/10/13/eu-ends-anti-corruption-funding-curbs-on-hungary-freeing-42bn",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -685,6 +866,46 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "bulgaria-radev-progressive-bulgaria-landslide-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "불가리아"
+                                    ],
+                      "tags":  [
+                                   "조기 총선",
+                                   "라데프",
+                                   "진보 불가리아",
+                                   "내각 사퇴",
+                                   "정치 불안"
+                               ],
+                      "title":  "불가리아 조기 총선, 라데프 전 대통령 신당 과반 압승",
+                      "summary":  "2025년 12월 대규모 시위로 젤랴즈코프 내각이 사퇴한 뒤 2026년 4월 19일 치러진 조기 총선에서 루멘 라데프 전 대통령의 진보 불가리아가 약 44.7%로 압승했다. 라데프는 1월 대통령직에서 물러나 총리직에 도전했다.",
+                      "points":  [
+                                     "2025년 12월 11일 젤랴즈코프 총리는 증세 예산 반발 시위 속에 불신임 표결 직전 사퇴했다.",
+                                     "진보 불가리아는 240석 중 약 130석으로 과반 확보가 예상됐다.",
+                                     "5년 사이 8번째 총선이었으며, 라데프는 우크라이나 군사지원에 반대하고 러시아와의 실용적 관계를 주장한다."
+                                 ],
+                      "why":  "잇단 선거로 이어진 연정 불안이 단일정당 다수 체제로 바뀌었지만, 유로 도입 직후 대러·대우크라이나 노선 변화 가능성을 낳았다.",
+                      "published":  "2026-04-20",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Bulgaria’s former President Radev wins election: All you need to know",
+                                          "url":  "https://www.aljazeera.com/amp/news/2026/4/20/bulgarias-former-president-radev-wins-election-all-you-need-to-know",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Al Jazeera – Bulgarian government resigns after mass protests",
+                                          "url":  "https://www.aljazeera.com/news/2025/12/11/bulgarian-government-resigns-after-mass-protests",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "hu-tisza-wins-election",
                       "status":  "published",
                       "featured":  true,
@@ -758,6 +979,41 @@ window.MAJOR_NEWS={
                                           "name":  "The Korea Herald – Seoul, Warsaw strengthen defense, supply chain ties amid Iran war",
                                           "url":  "https://www.koreaherald.com/article/10716025",
                                           "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ksure-romania-900m-defense-finance-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "루마니아"
+                                    ],
+                      "tags":  [
+                                   "무역보험공사",
+                                   "루마니아",
+                                   "방산 금융",
+                                   "선금융",
+                                   "K9"
+                               ],
+                      "title":  "무역보험공사, 루마니아 재무부에 9억 유로 선금융…방산 첫 사례",
+                      "summary":  "한국무역보험공사가 2026년 4월 1일 루마니아 재무부에 9억 유로(약 1.5조 원) 규모 금융을 제공한다고 밝혔다. 루마니아는 이 자금을 한국 기업 참여를 전제로 방산물자 조달 등 국책 사업에 쓴다.",
+                      "points":  [
+                                     "무보는 방산 분야 첫 선(先)금융이자 EU 회원국 대상 첫 선금융이라고 설명했다.",
+                                     "한국 제품을 추가로 사면 금융 규모를 늘릴 수 있는 구조다.",
+                                     "루마니아는 2024년 한화에어로스페이스와 K9 자주포 54문 등 공급 계약을 맺은 바 있다."
+                                 ],
+                      "why":  "수주 이후가 아니라 수주 전에 금융을 먼저 약속하는 방식으로, 동유럽 방산·인프라 수출 경쟁의 도구가 바뀌었음을 보여 준다.",
+                      "published":  "2026-04-01",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "한국무역보험공사 – 루마니아 재무부에 9억 유로 규모 금융 제공",
+                                          "url":  "https://ksure.or.kr/rh-kr/bbs/i-414/detail.do?ntt_sn=38400",
+                                          "lang":  "KR"
                                       }
                                   ]
                   },
@@ -843,6 +1099,45 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "trencin-european-capital-of-culture-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "슬로바키아"
+                                    ],
+                      "tags":  [
+                                   "유럽문화수도",
+                                   "트렌친",
+                                   "문화정책",
+                                   "지역 재생"
+                               ],
+                      "title":  "슬로바키아 트렌친, 2026 유럽문화수도 공식 개막",
+                      "summary":  "인구 약 5만5천 명의 슬로바키아 트렌친이 2026년 2월 13~15일 개막 주간을 열고 유럽문화수도의 해를 시작했다. 2월 14일 트렌친 성에서 공식 개막식이 열렸으며, 문화계와 갈등 중인 총리와 문화부 장관은 불참했다.",
+                      "points":  [
+                                     "개막 주간에는 3개 메인 무대와 도시 곳곳에서 100건 넘는 문화·공동체·예술 행사가 열렸다.",
+                                     "표어는 ‘호기심을 깨우다’이며 예산은 2500만 유로에 인프라용 EU 자금이 더해졌다.",
+                                     "피초 총리와 시모비초바 문화부 장관은 개막식에 참석하지 않았고, 트렌친 시장은 자유와 민주주의를 지키겠다고 밝혔다."
+                                 ],
+                      "why":  "슬로바키아의 두 번째 유럽문화수도로 지방 도시 문화 투자 효과와 함께, 정부와 문화계의 긴장이 드러난 무대가 됐다.",
+                      "published":  "2026-02-14",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Trenčín 2026 – Trenčín kicks off its year as European Capital of Culture 2026 with the biggest cultural event in its history",
+                                          "url":  "https://www.trencin2026.eu/en/trencin-kicks-off-its-year-as-european-capital-of-culture-2026-with-the-biggest-cultural-event-in-its-history/",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "AEJ – Opening of the EU Capital of Culture Trenčín",
+                                          "url":  "https://aej.org/opening-of-the-eu-capital-of-culture-trencin-slovakian-top-politicians-absent-focus-on-national-and-local-artists-and-cultural-initiatives-rather-than-international-stars/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "samsung-sdi-god-permit-ruling-toxic-exposure-scandal-2026",
                       "status":  "published",
                       "featured":  false,
@@ -883,6 +1178,41 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "eNCA(AFP) – Samsung battery plant turns toxic for Orban\u0027s re-election campaign",
                                           "url":  "https://www.enca.com/lifestyle/samsung-battery-plant-turns-toxic-orbans-re-election-campaign",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "romania-doicesti-smr-fid-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "energy",
+                      "countries":  [
+                                        "루마니아"
+                                    ],
+                      "tags":  [
+                                   "SMR",
+                                   "소형모듈원전",
+                                   "뉴스케일",
+                                   "원자력",
+                                   "석탄 전환"
+                               ],
+                      "title":  "루마니아, 옛 석탄발전소 부지 SMR 사업 최종투자결정",
+                      "summary":  "루마니아 국영 원전사 누클레아렐렉트리카 주주총회가 2026년 2월 13일 도이체슈티 소형모듈원전(SMR) 사업의 최종투자결정을 승인했다. 미국 뉴스케일 모듈 6기를 옛 석탄발전소 자리에 짓는 계획이지만 자금 조달 방식은 아직 정해지지 않았다.",
+                      "points":  [
+                                     "뉴스케일 모듈(약 77MWe) 6기로 총 462MWe 규모다.",
+                                     "총리는 사업비를 60억~70억 달러로 제시했고, 첫 모듈 상업운전 목표는 2033년이다.",
+                                     "약 15개월의 사전 EPC 단계를 거치며, 투자는 자금 조달 구조가 마련된 뒤 이뤄진다."
+                                 ],
+                      "why":  "유럽에서 석탄발전소를 SMR로 바꾸는 선도 사업이 계획 단계에서 실행 단계로 넘어갔다. 다만 재원 확보가 남아 있어 실제 건설 여부는 지켜봐야 한다.",
+                      "published":  "2026-02-13",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "World Nuclear News – Final Investment Decision taken for Romanian SMR project",
+                                          "url":  "https://world-nuclear-news.org/articles/final-investment-decision-taken-for-romanias-smrs",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -958,6 +1288,41 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "Hyundai Newsroom – Hyundai in Nošovice produces five-millionth car and continues the modernisation and transformation of production",
                                           "url":  "https://www.hyundai.news/eu/articles/press-releases/hmmc-five-millionth-car.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "czech-csg-amsterdam-ipo-2026",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "defense",
+                      "countries":  [
+                                        "체코"
+                                    ],
+                      "tags":  [
+                                   "CSG",
+                                   "체코슬로바크그룹",
+                                   "방산",
+                                   "IPO",
+                                   "탄약"
+                               ],
+                      "title":  "체코 방산기업 CSG, 암스테르담 상장…세계 최대 방산 IPO",
+                      "summary":  "프라하에 본사를 둔 방산기업 체코슬로바크그룹(CSG)이 2026년 1월 23일 유로넥스트 암스테르담에 상장했다. 공모 규모 38억 유로, 시가총액 250억 유로로 방산 분야 사상 최대 IPO가 됐다.",
+                      "points":  [
+                                     "공모가는 주당 25유로였고, 초과배정 옵션을 모두 행사하면 조달액은 38억 유로다.",
+                                     "CSG는 39개 생산시설에 1만 4천여 명을 고용하며 2024년 매출은 40억 유로였다.",
+                                     "유럽 2위 중·대구경 탄약 생산업체이자 세계 최대 소구경 탄약 생산업체다."
+                                 ],
+                      "why":  "우크라이나 전쟁 뒤 커진 탄약 수요로 동유럽 방산기업이 유럽 대표 기업으로 성장했음을 보여준다. 동유럽이 유럽 재무장의 생산 거점이 되고 있다는 신호다.",
+                      "published":  "2026-01-23",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronext – Czechoslovak Group lists on Euronext",
+                                          "url":  "https://www.euronext.com/en/about/media/euronext-press-releases/czechoslovak-group-lists-euronext-0",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -1039,6 +1404,78 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "European Union Learning Corner – Bulgaria joins the euro",
                                           "url":  "https://learning-corner.learning.europa.eu/news-and-competitions/bulgaria-joins-euro-new-chapter-begins-2026-01-01_en",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "eu-90bn-ukraine-support-loan-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "우크라이나 지원 대출",
+                                   "EU 공동차입",
+                                   "러시아 동결자산",
+                                   "전쟁배상",
+                                   "2026~2027"
+                               ],
+                      "title":  "EU 정상회의, 우크라이나에 2026~27년 900억 유로 대출 합의",
+                      "summary":  "EU 정상들이 2025년 12월 18일 EU 공동차입으로 마련한 900억 유로를 2026~2027년 우크라이나에 빌려주기로 합의했다. 우크라이나는 러시아에서 전쟁배상을 받은 뒤에야 갚는다.",
+                      "points":  [
+                                     "자금은 EU 예산 여유분을 담보로 한 자본시장 차입으로 마련하며, 2026년 2분기부터 제공된다.",
+                                     "러시아 동결자산은 계속 묶어 두고, EU는 이를 대출 상환에 쓸 권리를 유보했다.",
+                                     "EU 예산 보증 사용이 체코·헝가리·슬로바키아의 재정 의무에는 영향을 주지 않는다고 명시됐다."
+                                 ],
+                      "why":  "EU가 우크라이나의 향후 2년 재정·방위 수요를 떠받치는 핵심 자금원이 됐고, 회원국 간 이견을 우회한 방식도 주목된다.",
+                      "published":  "2025-12-18",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "EEAS – European Council, 18 December 2025, Ukraine",
+                                          "url":  "https://www.eeas.europa.eu/delegations/ukraine/european-council-18-december-2025-ukraine_en",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "rail-baltica-baltic-pms-2030-pledge",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "infra",
+                      "countries":  [
+                                        "에스토니아",
+                                        "라트비아",
+                                        "리투아니아"
+                                    ],
+                      "tags":  [
+                                   "레일발티카",
+                                   "고속철도",
+                                   "EU 연결기금",
+                                   "발트 3국",
+                                   "표준궤"
+                               ],
+                      "title":  "발트 3국 총리, 레일발티카 2030년 완공 재확인…라트비아는 비용 절감 진통",
+                      "summary":  "에스토니아·라트비아·리투아니아 총리가 2025년 12월 12일 유럽 표준궤 철도 레일발티카를 일정대로 완공하겠다고 밝혔다. 에스토니아 구간은 공사가 빠르게 진행되지만 라트비아는 비용 문제로 설계 수정과 민관협력을 검토하고 있다.",
+                      "points":  [
+                                     "에스토니아 총리는 2030년 완공을 거듭 강조하며 155km 구간 중 3분의 1을 지었다고 밝혔다.",
+                                     "리투아니아는 약 16억 유로를 확보했고 요나바 지역에서 궤도 부설이 진행 중이다.",
+                                     "사업비는 최대 85%를 EU 연결유럽기금(CEF)이 대고 나머지는 각국 예산이 맡는다."
+                                 ],
+                      "why":  "러시아 궤간 철도에 묶였던 발트 3국을 유럽 철도망에 직접 잇는 안보·물류 사업이다. 다만 재원 부족과 나라별 공정 차이로 완공 시점이 여전히 불확실하다.",
+                      "published":  "2025-12-12",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "LRT – Baltic PMs say Rail Baltica will be completed on time",
+                                          "url":  "https://www.lrt.lt/en/news-in-english/19/2773333/baltic-pms-say-rail-baltica-will-be-completed-on-time",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -1160,6 +1597,230 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "ibk-poland-bank-license-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "IBK기업은행",
+                                   "폴란드 법인",
+                                   "KNF",
+                                   "금융 진출",
+                                   "EU 단일 여권"
+                               ],
+                      "title":  "IBK기업은행, 폴란드 법인 영업인가…한국 은행 첫 현지법인",
+                      "summary":  "폴란드 금융감독청(KNF)이 2025년 11월 19일 IBK기업은행 폴란드 법인에 은행 영업인가를 내줬다. 이 법인은 EU 단일 여권으로 체코·헝가리·슬로바키아 등에서도 영업하며 그룹의 EU 업무를 총괄한다.",
+                      "points":  [
+                                     "2023년 5월 브로츠와프 사무소, 2024년 3월 법인 설립 신청, 2024년 11월 예비인가를 거쳤다.",
+                                     "초기에는 동유럽에 진출한 한국 중소기업 금융에 집중하고, 장기적으로 방산·에너지 협력을 지원한다.",
+                                     "금융위는 비유럽 은행이 EU 본부를 폴란드에 둔 첫 사례라고 밝혔다."
+                                 ],
+                      "why":  "한국 제조업의 동유럽 집적에 맞춰 금융사가 현지 법인 형태로 따라 들어간 첫 사례다.",
+                      "published":  "2025-11-20",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "금융위원회 – Industrial Bank of Korea Gains Banking License from Polish Financial Supervision Authority (KNF)",
+                                          "url":  "https://fsc.go.kr/eng/pr010101/85712?curPage=5",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "latvia-istanbul-convention-withdrawal-vote-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "라트비아"
+                                    ],
+                      "tags":  [
+                                   "이스탄불 협약",
+                                   "여성폭력",
+                                   "인권",
+                                   "의회",
+                                   "대통령 재의"
+                               ],
+                      "title":  "라트비아 의회, 이스탄불 협약 탈퇴 가결…대통령 재심의 요구",
+                      "summary":  "라트비아 의회가 2025년 10월 30일 여성폭력·가정폭력 방지를 위한 유럽평의회 이스탄불 협약 탈퇴안을 56대 32로 가결했다. 린케비치 대통령은 11월 3일 법안을 의회로 돌려보냈고, 사안은 외교위원회 재검토로 넘어가 사실상 보류됐다.",
+                      "points":  [
+                                     "탈퇴안은 찬성 56, 반대 32, 기권 2로 통과됐다.",
+                                     "대통령은 같은 의회 임기 안에 비준과 탈퇴를 번복하는 것은 모순된 신호이며, EU 회원국 최초의 인권조약 탈퇴가 될 것이라고 지적했다.",
+                                     "재검토 이후에도 탈퇴 논란은 해소되지 않아 2026년 총선 이후 새 의회의 판단 대상으로 남았다."
+                                 ],
+                      "why":  "EU 회원국이 인권 조약에서 탈퇴하려 한 첫 시도로, 발트 지역에서도 젠더 의제를 둘러싼 정치적 갈등이 커지고 있음을 보여준다.",
+                      "published":  "2025-10-30",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronews – Latvia\u0027s president sends law withdrawing from Istanbul Convention back to Saeima",
+                                          "url":  "https://www.euronews.com/2025/11/03/latvias-president-sends-law-withdrawing-from-istanbul-convention-back-to-saeima",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Equality Now – What\u0027s happening in Latvia with the Istanbul Convention",
+                                          "url":  "https://equalitynow.org/news/news-and-insights/whats-happening-in-latvia-with-the-istanbul-convention/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "lithuania-closes-belarus-border-balloons-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "리투아니아",
+                                        "벨라루스"
+                                    ],
+                      "tags":  [
+                                   "국경 폐쇄",
+                                   "밀수 풍선",
+                                   "하이브리드 공격",
+                                   "빌뉴스 공항",
+                                   "벨라루스"
+                               ],
+                      "title":  "리투아니아, 밀수 풍선에 공항 마비되자 벨라루스 국경 전면 폐쇄",
+                      "summary":  "벨라루스에서 담배 밀수 풍선이 잇따라 날아와 빌뉴스·카우나스 공항이 여러 차례 멈추자 리투아니아가 2025년 10월 마지막 남은 국경검문소 2곳을 닫았다. 정부는 이를 민스크 정권의 하이브리드 공격으로 규정했다.",
+                      "points":  [
+                                     "공항 폐쇄로 항공편 140여 편이 차질을 빚고 승객 2만 명 이상이 영향을 받았다.",
+                                     "10월 29일 정부는 메디닌카이·샬치닌카이 검문소를 11월 30일까지 닫기로 결정했다.",
+                                     "2025년 1~9월 밀수 풍선 사건은 500건으로 전년 전체를 크게 넘었다."
+                                 ],
+                      "why":  "벨라루스 국경이 사실상 모두 막히면서 2021년 난민 압박 이후 이어진 하이브리드 위협 대응이 새 단계로 넘어갔다.",
+                      "published":  "2025-10-27",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "LRT – Lithuania closes border with Belarus over hybrid attack",
+                                          "url":  "https://www.lrt.lt/en/news-in-english/19/2727131/lithuania-closes-border-with-belarus-over-hybrid-attack",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "OSW – Lithuania closes its border with Belarus for a month",
+                                          "url":  "https://www.osw.waw.pl/en/publikacje/analyses/2025-10-30/lithuania-closes-its-border-belarus-a-month",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "croatia-reintroduces-conscription-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "크로아티아"
+                                    ],
+                      "tags":  [
+                                   "징병제",
+                                   "국방",
+                                   "크로아티아 의회",
+                                   "안보",
+                                   "기초 군사훈련"
+                               ],
+                      "title":  "크로아티아, 17년 만에 의무 군복무 부활 법안 통과",
+                      "summary":  "크로아티아 의회가 2025년 10월 24일 국방법 개정안을 통과시켜 2008년 중단한 징병제를 되살렸다. 18세 남성은 2개월 기초 군사훈련을 받으며 2026년부터 시행된다.",
+                      "points":  [
+                                     "국방법 개정안은 151석 의회에서 84명 찬성으로 통과됐다.",
+                                     "훈련병에게는 월 1,100유로가 지급되며 양심적 병역거부자는 3~4개월 민간 복무를 한다.",
+                                     "국방장관은 커지는 위협과 우크라이나 전쟁, 역내 안보 우려를 이유로 들었다."
+                                 ],
+                      "why":  "발칸 국가 가운데서도 안보 환경 악화에 대응해 징병제로 돌아선 사례로, 유럽의 재무장 흐름을 보여 준다.",
+                      "published":  "2025-10-24",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Croatia reintroduces mandatory military conscription after 17 years",
+                                          "url":  "https://www.aljazeera.com/news/2025/10/24/croatia-reintroduces-mandatory-military-conscription-after-17-years",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "eurohpc-ai-factories-czechia-lithuania-romania-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "tech",
+                      "countries":  [
+                                        "체코",
+                                        "리투아니아",
+                                        "루마니아",
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "AI 팩토리",
+                                   "EuroHPC",
+                                   "슈퍼컴퓨터",
+                                   "인공지능",
+                                   "데이터센터"
+                               ],
+                      "title":  "EU AI 팩토리에 체코·리투아니아·루마니아·폴란드 거점 선정",
+                      "summary":  "EU 고성능컴퓨팅 공동사업(EuroHPC JU)이 2025년 10월 10일 AI 팩토리 6곳을 추가 선정하며 체코·리투아니아·루마니아·폴란드 거점을 포함했다. 이로써 유럽 AI 팩토리 거점은 19곳이 됐다.",
+                      "points":  [
+                                     "체코는 오스트라바공대 주도의 CZAI, 리투아니아는 빌뉴스대 주도의 LitAI를 맡는다.",
+                                     "루마니아는 부쿠레슈티의 ICI가 RO AI Factory를 운영한다.",
+                                     "폴란드는 3월 PIAST에 이어 크라쿠프 Cyfronet의 Gaia로 두 번째 거점을 얻었다."
+                                 ],
+                      "why":  "동유럽 국가들이 EU의 공공 AI 연산 인프라 망에 본격 편입돼, 스타트업과 연구기관이 대규모 AI 연산 자원을 쓸 길이 열렸다.",
+                      "published":  "2025-10-10",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "EuroHPC JU – EuroHPC JU selects six additional AI Factories to expand Europe’s AI capabilities",
+                                          "url":  "https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-six-additional-ai-factories-expand-europes-ai-capabilities-2025-10-10_en",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "serbia-nis-us-sanctions-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "energy",
+                      "countries":  [
+                                        "세르비아"
+                                    ],
+                      "tags":  [
+                                   "NIS",
+                                   "가스프롬네프트",
+                                   "미국 제재",
+                                   "정유",
+                                   "에너지 안보"
+                               ],
+                      "title":  "러시아 지배 세르비아 정유사 NIS에 미국 제재 발효",
+                      "summary":  "미국이 1월 부과한 세르비아 유일의 정유사 NIS 제재가 수차례 유예 끝에 2025년 10월 9일 발효됐다. NIS는 러시아 가스프롬네프트가 최대주주로, 세르비아 정부는 러시아 지분 매각 협상에 나섰다.",
+                      "points":  [
+                                     "가스프롬네프트가 약 45%, 가스프롬 계열사가 약 11%, 세르비아 정부가 약 30%를 갖고 있다.",
+                                     "NIS는 미 재무부 특별 허가 연장을 받지 못했다고 밝혔다.",
+                                     "크로아티아 송유관 운영사 야나프는 올해 1,800만 유로 손실을 볼 수 있다고 했다."
+                                 ],
+                      "why":  "러시아 에너지에 크게 기대 온 세르비아가 제재 압박으로 핵심 정유 자산의 소유 구조를 바꿔야 하는 처지가 됐다. 발칸 에너지 지형과 세르비아의 대러 관계에 큰 변화를 예고한다.",
+                      "published":  "2025-10-09",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – US sanctions Serbia’s main oil supplier controlled by Russia",
+                                          "url":  "https://www.aljazeera.com/news/2025/10/9/us-sanctions-serbias-main-oil-supplier-controlled-by-russia",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "cz-ano-wins-election",
                       "status":  "published",
                       "featured":  false,
@@ -1196,6 +1857,122 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "poland-ukrainian-refugee-benefits-tied-to-work-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드",
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "우크라이나 난민",
+                                   "임시보호",
+                                   "800플러스",
+                                   "사회복지",
+                                   "나브로츠키"
+                               ],
+                      "title":  "폴란드, 우크라이나 난민 복지수당을 취업·등교와 연계",
+                      "summary":  "나브로츠키 폴란드 대통령이 8월 난민 지원법 연장안을 거부한 뒤, 9월 26일 아동수당 등 3대 복지 지급을 취업과 자녀의 폴란드 내 등교에 연동하는 새 법에 서명했다. 전쟁 초기 무조건적이던 난민 지원이 조건부로 바뀐 전환점이다.",
+                      "points":  [
+                                     "2025년 6월 말 기준 폴란드에 임시보호로 등록된 우크라이나인은 99만2505명으로 EU 전체의 23%였다.",
+                                     "새 법은 800플러스 아동수당, 굿스타트 학용품 수당, 액티브 페어런트 수당을 취업과 자녀의 폴란드 내 등교 여부에 연동한다.",
+                                     "사회보험공단(ZUS)이 매달 취업 여부를, 국경수비대 기록으로 체류 여부를 확인하며 노동시장·학교·대학 접근권은 유지된다."
+                                 ],
+                      "why":  "우크라이나 난민 최대 수용국인 폴란드가 긴급 보호에서 일반 외국인 통합 정책으로 옮겨가기 시작했다는 신호이며, 다른 수용국 정책에도 영향을 줄 수 있다.",
+                      "published":  "2025-09-26",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Polskie Radio – Polish president signs bill to tie benefits for foreigners to work",
+                                          "url":  "https://www.polskieradio.pl/395/7786/Artykul/3585206,polish-president-signs-bill-to-tie-benefits-for-foreigners-to-work",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Interfax-Ukraine – 폴란드 대통령 거부권과 우크라이나인 임시보호 현황",
+                                          "url":  "https://en.interfax.com.ua/news/general/1099253.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "hungary-bmw-debrecen-plant-opening-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "auto",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "BMW",
+                                   "데브레첸",
+                                   "노이에 클라세",
+                                   "iX3",
+                                   "전기차"
+                               ],
+                      "title":  "BMW 헝가리 데브레첸 공장 개장…차세대 전기차 iX3 첫 생산기지",
+                      "summary":  "BMW가 2025년 9월 26일 헝가리 데브레첸 신공장을 공식 개장했다. 차세대 전기차 플랫폼 노이에 클라세의 첫 모델 iX3를 생산하는 첫 공장으로, 10월 말부터 양산에 들어갔다.",
+                      "points":  [
+                                     "투자액은 배터리 조립 설비를 포함해 20억 유로, 연간 생산능력은 최대 15만 대다.",
+                                     "2,000명 넘게 직접 고용하며 6세대 고전압 배터리도 현지에서 조립한다.",
+                                     "정상 가동 시 재생에너지 전력만 쓰고, 50헥타르 태양광 설비가 연간 전력의 약 4분의 1을 맡는다."
+                                 ],
+                      "why":  "독일 완성차의 차세대 전기차 생산이 헝가리에서 먼저 시작돼, 헝가리가 유럽 전기차·배터리 공급망의 핵심 거점으로 자리 잡았음을 보여준다.",
+                      "published":  "2025-09-26",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Portfolio – Historic moment: BMW plant in Debrecen officially opened",
+                                          "url":  "https://www.portfolio.hu/en/economy/20250926/historic-moment-bmw-plant-in-debrecen-officially-opened-789106",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "BMW Group – Series production of the BMW iX3",
+                                          "url":  "https://www.bmwgroup.com/en/news/general/2025/series-production-of-the-BMW-iX3.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "slovakia-constitution-two-sexes-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "슬로바키아"
+                                    ],
+                      "tags":  [
+                                   "헌법 개정",
+                                   "성소수자",
+                                   "입양",
+                                   "국가 정체성",
+                                   "인권"
+                               ],
+                      "title":  "슬로바키아, 헌법에 “성별은 남녀 둘뿐” 명시",
+                      "summary":  "슬로바키아 의회가 2025년 9월 26일 성별을 남성과 여성 둘로만 인정하고 입양을 사실상 기혼 부부로 제한하는 헌법 개정안을 통과시켰다. 문화·윤리 문제에서 국가 정체성에 대한 주권을 주장하는 조항도 담겨 국제 의무 충돌 우려가 나왔다.",
+                      "points":  [
+                                     "개정안은 150석 국민의회에서 개헌 정족수인 90표를 얻어 통과됐다.",
+                                     "성교육에 부모 동의를 요구하고, 남녀 동일임금 보장 조항도 포함됐다.",
+                                     "유럽평의회 인권최고대표는 트랜스·인터섹스인의 현실을 부정하고 국제 의무와 양립하기 어렵다고 경고했다."
+                                 ],
+                      "why":  "EU 회원국이 헌법으로 성별 이분법과 국가 정체성 우위를 명문화한 사례로, EU 법질서와 인권 기준을 둘러싼 갈등의 새 쟁점이 됐다.",
+                      "published":  "2025-09-26",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronews – Slovakia\u0027s parliament changes constitution to recognise only two sexes, sparking anger",
+                                          "url":  "https://www.euronews.com/2025/09/26/slovakias-parliament-changes-constitution-to-recognise-only-two-sexes-sparking-anger",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "korea-czech-lee-pavel-first-summit-2025",
                       "status":  "published",
                       "featured":  false,
@@ -1227,6 +2004,41 @@ window.MAJOR_NEWS={
                                           "name":  "뉴시스 – 이 대통령, 美뉴욕서 우즈벡·체코 정상과 연쇄회담…“실질협력 확대”(종합)",
                                           "url":  "https://www.newsis.com/view/NISX20250924_0003341407",
                                           "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "estonia-mig31-airspace-article4-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "에스토니아"
+                                    ],
+                      "tags":  [
+                                   "영공 침범",
+                                   "MiG-31",
+                                   "NATO 4조",
+                                   "발트해",
+                                   "핀란드만"
+                               ],
+                      "title":  "러시아 MiG-31 3대 에스토니아 영공 12분 침범, NATO 4조 협의 요청",
+                      "summary":  "2025년 9월 19일 러시아 MiG-31 전투기 3대가 핀란드만 바인들루섬 인근 에스토니아 영공에 허가 없이 약 12분간 들어왔다. NATO 전투기가 대응해 퇴거시켰고, 에스토니아 정부는 NATO 조약 4조 협의를 요청했다.",
+                      "points":  [
+                                     "전투기 3대는 비행계획 없이 약 12분간 머물렀다.",
+                                     "NATO 전투기가 출격하자 러시아기는 철수했다고 미할 총리가 밝혔다.",
+                                     "NATO는 다음 주 초 회원국 협의를 열기로 했다."
+                                 ],
+                      "why":  "폴란드 드론 사태 열흘 만에 발트 상공에서도 유인 전투기 침범이 벌어져 NATO 동부 방공 태세 강화를 재촉했다.",
+                      "published":  "2025-09-19",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "ERR News – Estonia requests NATO Article 4 discussions following Russian airspace violations",
+                                          "url":  "https://news.err.ee/1609806488/estonia-requests-nato-article-4-discussions-following-russian-airspace-violations",
+                                          "lang":  "EN"
                                       }
                                   ]
                   },
@@ -1271,6 +2083,78 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "Ukrinform – South Korean companies to join Ukraine’s reconstruction – memorandum signed in Seoul",
                                           "url":  "https://www.ukrinform.net/rubric-vidbudova/4036954-south-korean-companies-to-join-ukraines-reconstruction-memorandum-signed-in-seoul.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "belarus-frees-52-prisoners-belavia-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "벨라루스",
+                                        "리투아니아"
+                                    ],
+                      "tags":  [
+                                   "정치범 석방",
+                                   "벨라비아",
+                                   "미국 제재",
+                                   "루카셴코",
+                                   "리투아니아"
+                               ],
+                      "title":  "벨라루스 정치범 52명 석방, 미국은 벨라비아 항공 제재 완화",
+                      "summary":  "2025년 9월 11일 벨라루스가 미국 특사 방문 뒤 정치범 52명을 석방해 리투아니아로 보냈다. 미국은 그 대가로 국영 항공사 벨라비아의 정비·부품 구매를 허용하는 제재 완화에 나섰다.",
+                      "points":  [
+                                     "석방자 52명 가운데 14명은 리투아니아·라트비아·폴란드 등 외국인이었다.",
+                                     "미국 특사 존 콜은 민스크 주재 미 대사관 재개 의향도 밝혔다.",
+                                     "티하놉스카야는 이번 석방이 정치범의 약 4%에 불과하다고 지적했다."
+                                 ],
+                      "why":  "고립됐던 루카셴코 정권과 미국의 거래형 접촉이 시작돼, 대벨라루스 제재를 이어 온 EU·발트 국가와 미국 사이 온도차를 드러냈다.",
+                      "published":  "2025-09-11",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Belarus frees 52 political prisoners after US mediation",
+                                          "url":  "https://www.aljazeera.com/news/2025/9/11/belarus-frees-52-political-prisoners-after-us-mediation",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "poland-russian-drones-article4-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드",
+                                        "벨라루스"
+                                    ],
+                      "tags":  [
+                                   "드론",
+                                   "영공 침범",
+                                   "NATO 4조",
+                                   "격추",
+                                   "벨라루스"
+                               ],
+                      "title":  "러시아 드론 폴란드 영공 대거 침범, 첫 격추·NATO 4조 협의 요청",
+                      "summary":  "2025년 9월 10일 밤사이 러시아 드론이 19차례 폴란드 영공을 침범했고 일부는 벨라루스 쪽에서 들어왔다. 폴란드는 드론을 격추하고 NATO 조약 4조 협의를 요청했으며, 바르샤바 공항 등 4곳이 일시 폐쇄됐다.",
+                      "points":  [
+                                     "투스크 총리는 영공 침범 19건 중 약 4대를 격추했다고 밝혔다.",
+                                     "러시아의 우크라이나 전면 침공 이후 NATO 회원국이 표적에 사격한 첫 사례였다.",
+                                     "투스크는 “2차대전 이후 공개 충돌에 가장 가까운 상황”이라고 말했다."
+                                 ],
+                      "why":  "전쟁이 NATO 영토로 번질 수 있다는 위기감을 키워 동부 전선 방공 강화의 전환점이 됐다.",
+                      "published":  "2025-09-10",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "RFE/RL – Poland shoots down Russian drones, invokes NATO Article 4",
+                                          "url":  "https://www.rferl.org/a/poland-ukraine-russia-airspace-drones-border-tusk/33526405.html",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -1395,6 +2279,46 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "bosnia-dodik-stripped-of-mandate-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "보스니아 헤르체고비나"
+                                    ],
+                      "tags":  [
+                                   "도디크",
+                                   "스릅스카 공화국",
+                                   "고위대표",
+                                   "헌정 위기",
+                                   "조기 선거"
+                               ],
+                      "title":  "보스니아 선관위, 도디크 스릅스카 공화국 대통령직 박탈",
+                      "summary":  "고위대표 결정 불복 혐의로 징역 1년과 6년 정치활동 금지형이 확정되자 보스니아 중앙선관위가 2025년 8월 밀로라드 도디크의 스릅스카 공화국 대통령직을 박탈했다. 11월 23일 조기 선거에서는 도디크 측 후보 카란이 근소하게 이겼다.",
+                      "points":  [
+                                     "항소심은 징역 1년과 6년간 정치활동 금지를 확정했다.",
+                                     "선관위는 6개월 넘는 형을 받은 선출직의 자동 해임 규정을 적용했다.",
+                                     "11월 23일 조기 선거에서 SNSD의 시니샤 카란이 50.89%로 블라누샤(47.81%)를 앞섰다(잠정 집계)."
+                                 ],
+                      "why":  "분리주의를 내세워 온 세르비아계 실력자를 사법 절차로 퇴진시킨 첫 사례로, 데이턴 체제와 보스니아 국가 통합의 시험대가 됐다.",
+                      "published":  "2025-08-06",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Separatist Bosnian Serb leader Dodik removed from office",
+                                          "url":  "https://www.aljazeera.com/news/2025/8/6/separatist-bosnian-serb-leader-dodik-sacked-from-office-by-bosnia-officials",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Al Jazeera – Barred Bosnian Serb leader Dodik’s ally wins snap presidential election",
+                                          "url":  "https://www.aljazeera.com/news/2025/11/23/barred-bosnian-serb-leader-dodiks-party-wins-presidential-election",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "pl-k2-second-contract",
                       "status":  "published",
                       "featured":  true,
@@ -1463,6 +2387,117 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "Notes from Poland – Intel to no longer move forward with planned new plant in Poland",
                                           "url":  "https://notesfrompoland.com/2025/07/25/intel-to-no-longer-move-forward-with-planned-new-plant-in-poland",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "romania-bolojan-fiscal-package-vat-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "루마니아"
+                                    ],
+                      "tags":  [
+                                   "재정적자",
+                                   "부가가치세",
+                                   "긴축",
+                                   "신용등급",
+                                   "볼로잔"
+                               ],
+                      "title":  "루마니아 볼로잔 정부, 부가세 21% 인상 등 첫 긴축 패키지",
+                      "summary":  "EU 최대 재정적자에 시달리던 루마니아의 볼로잔 정부가 2025년 7월 2일 부가가치세 인상과 공공부문 임금·연금 동결을 담은 첫 재정 패키지를 발표했다. 신용등급이 투기등급으로 떨어질 위험을 막기 위한 조치다.",
+                      "points":  [
+                                     "8월 1일부터 부가세가 11%(식품·의약품·수도 등)와 21%(그 밖의 상품) 두 단계로 재편됐다.",
+                                     "알코올·연료·담배 소비세가 10% 올랐고, 공공부문 임금과 연금은 이듬해 말까지 동결됐다.",
+                                     "월 3000레이를 넘는 연금에 건강보험료 10%를 부과하고, 교원 수업시수를 늘리는 내용도 담겼다."
+                                 ],
+                      "why":  "루마니아 재정 위기가 실제 대규모 증세·긴축으로 이어진 전환점으로, 국가신용등급과 EU 재정규율 이행의 시험대가 됐다.",
+                      "published":  "2025-07-02",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Radio Romania International – The first package of fiscal measures",
+                                          "url":  "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/the-first-package-of-fiscal-measures-id905617.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "budapest-pride-defies-ban-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "부다페스트 프라이드",
+                                   "성소수자",
+                                   "집회 자유",
+                                   "오르반",
+                                   "얼굴인식"
+                               ],
+                      "title":  "헝가리 정부의 금지에도 부다페스트 프라이드 역대 최대 인파",
+                      "summary":  "헝가리 집권당이 2025년 3월 미성년자 대상 동성애 묘사·홍보 행사를 금지하는 법을 통과시켜 프라이드 행진을 겨냥했지만, 6월 28일 행진에는 주최 측 추산 역대 최대 인파가 모였다. 부다페스트 시장은 행사를 시 주최 행사로 지정해 금지를 우회했다.",
+                      "points":  [
+                                     "AP 보도에 따르면 약 10만 명이 참가했고 주최 측은 헝가리 사상 최대 프라이드 행사라고 밝혔다.",
+                                     "금지법 위반 참가자는 최대 20만 포린트(약 586달러) 벌금 대상이었고 당국은 도심에 카메라를 늘려 얼굴인식 활용을 예고했다.",
+                                     "카라초니 게르게이 시장은 행진을 경찰 승인이 필요 없는 시 행사로 선언했으며, 법무장관은 주최 시 최대 1년 징역을 경고했다."
+                                 ],
+                      "why":  "성소수자 권리와 집회 자유를 둘러싼 헝가리 정부와 시민사회의 충돌이 정점에 이른 사건으로, 이듬해 총선을 앞둔 정치 지형 변화의 신호로도 읽혔다.",
+                      "published":  "2025-06-28",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "PBS NewsHour(AP) – Around 100,000 march at Budapest Pride in defiance of Hungary\u0027s ban on the event",
+                                          "url":  "https://www.pbs.org/newshour/world/around-100000-march-at-budapest-pride-in-defiance-of-hungarys-ban-on-the-event",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ax4-polish-hungarian-astronauts-iss-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "other",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드",
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "우주",
+                                   "국제우주정거장",
+                                   "Ax-4",
+                                   "HUNOR",
+                                   "이그니스"
+                               ],
+                      "title":  "폴란드·헝가리 우주인, 수십 년 만에 국제우주정거장 비행",
+                      "summary":  "폴란드의 스와보시 우즈난스키-비시니에프스키와 헝가리의 티보르 커푸가 2025년 6월 25일 액시엄 미션4(Ax-4)로 발사돼 국제우주정거장에 머문 뒤 7월 15일 귀환했다. 두 사람은 각각 자국의 두 번째 우주인이다.",
+                      "points":  [
+                                     "폴란드 정부가 후원하고 유럽우주국(ESA)·폴란드 우주청이 지원한 이그니스 임무로, 우즈난스키는 폴란드인으로는 두 번째 우주인이다.",
+                                     "커푸는 1980년 소유스-36을 탄 파르커시 베르털런 이후 두 번째 헝가리 우주인으로, 정거장에 18일간 머물렀다.",
+                                     "승무원은 31개국의 실험 60건을 수행했으며, 헝가리 HUNOR 우주산업 개발 프로그램 비용은 약 9900만 달러(약 300억 포린트)다."
+                                 ],
+                      "why":  "민간 상업 우주비행을 활용해 중부유럽 국가들이 우주산업 생태계 육성에 나섰음을 보여주는 상징적 사건이다.",
+                      "published":  "2025-06-25",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "ESA – Ignis mission",
+                                          "url":  "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/ignis",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Telex – Hungarian astronaut Tibor Kapu returns to Earth",
+                                          "url":  "https://telex.hu/english/2025/07/15/hungarian-astronaut-tibor-kapu-returns-to-earth",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -1649,6 +2684,41 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "RFE/RL – Ukraine, US sign minerals deal creating reconstruction investment fund",
                                           "url":  "https://www.rferl.org/amp/ukraine-minerals-zelenskyy-trump-russia/33401501.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "hungary-food-margin-cap-2025",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "consumer",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "유통",
+                                   "마진 상한",
+                                   "물가",
+                                   "식료품",
+                                   "소매업"
+                               ],
+                      "title":  "헝가리, 생필품 30개 품목 유통 마진 10% 상한제 시행",
+                      "summary":  "헝가리 정부가 2025년 3월 17일부터 대형 소매업체의 기초 식료품 이윤율을 10%로 묶는 마진 상한제를 시행했다. 2월 식품 물가 상승률이 7%를 넘자 내놓은 조치로, 이후 연장과 확대가 이어졌다.",
+                      "points":  [
+                                     "우유·육류·달걀·식용유·밀가루·설탕 등 30개 품목이 대상이다.",
+                                     "2023년 매출 10억 포린트(약 250만 유로)를 넘는 소매업체에 적용됐다.",
+                                     "위반 시 벌금부터 영업 정지까지 가능하며, 처음에는 5월 31일까지 시한을 뒀다."
+                                 ],
+                      "why":  "외국계 대형 유통사가 많은 헝가리 소매시장에 정부가 직접 가격 개입을 강화한 사례다. 이후 EU 집행위가 문제를 제기하며 단일시장 규범과의 충돌로도 번졌다.",
+                      "published":  "2025-03-17",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "ESM Magazine – Hungary Introduces 10% Cap On Profit Margins Of Basic Food Products",
+                                          "url":  "https://www.esmmagazine.com/supply-chain/hungary-introduces-10-cap-on-profit-margins-of-basic-food-products-284536",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -1846,6 +2916,44 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "ro-bg-schengen-full",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "루마니아",
+                                        "불가리아"
+                                    ],
+                      "tags":  [
+                                   "솅겐",
+                                   "물류",
+                                   "국경"
+                               ],
+                      "title":  "루마니아·불가리아, 솅겐 완전 가입으로 육로 국경 검문 폐지",
+                      "summary":  "루마니아와 불가리아가 2025년 1월 1일 육로 국경 검문까지 없애고 솅겐 지역의 완전한 회원이 됐습니다. 2024년 3월 항공·해상 검문을 먼저 없앤 뒤, 오스트리아가 거부권을 거두면서 13년 만에 이뤄졌습니다.",
+                      "points":  [
+                                     "EU 내무장관들이 2024년 12월 12일 육로 검문 폐지를 결정했습니다.",
+                                     "전환 기간에는 국경 지역에서 일부 표적 검사가 이어졌습니다."
+                                 ],
+                      "why":  "트럭이 국경에서 오래 기다리던 문제가 줄어 흑해 항구와 중부유럽을 잇는 육상 물류의 비용과 시간이 달라졌습니다.",
+                      "published":  "2025-01-01",
+                      "added":  "2026-11-11",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Romania, Bulgaria join borderless Schengen zone after 13-year wait",
+                                          "url":  "https://www.aljazeera.com/news/2025/1/1/romania-bulgaria-join-borderless-schengen-zone-after-13-year-wait",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "European Commission – Bulgaria and Romania join the Schengen area",
+                                          "url":  "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "ua-russian-gas-transit-ends",
                       "status":  "published",
                       "featured":  false,
@@ -1885,39 +2993,41 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
-                      "id":  "ro-bg-schengen-full",
+                      "id":  "estlink2-cable-damage-eagle-s-2024",
                       "status":  "published",
                       "featured":  false,
                       "group":  "east",
-                      "category":  "economy",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
-                                        "루마니아",
-                                        "불가리아"
+                                        "에스토니아"
                                     ],
                       "tags":  [
-                                   "솅겐",
-                                   "물류",
-                                   "국경"
+                                   "해저 케이블",
+                                   "에스트링크2",
+                                   "그림자 선단",
+                                   "발트해",
+                                   "하이브리드 위협"
                                ],
-                      "title":  "루마니아·불가리아, 솅겐 완전 가입으로 육로 국경 검문 폐지",
-                      "summary":  "루마니아와 불가리아가 2025년 1월 1일 육로 국경 검문까지 없애고 솅겐 지역의 완전한 회원이 됐습니다. 2024년 3월 항공·해상 검문을 먼저 없앤 뒤, 오스트리아가 거부권을 거두면서 13년 만에 이뤄졌습니다.",
+                      "title":  "핀란드-에스토니아 해저 전력망 에스트링크2 손상, 러 그림자 선단 의심",
+                      "summary":  "2024년 12월 25일 에스토니아와 핀란드를 잇는 650MW 해저 전력선 에스트링크2가 끊겼다. 핀란드 경찰은 러시아산 석유를 실은 그림자 선단 유조선 이글S가 닻을 끌어 케이블을 손상했다고 보고 선박을 억류했다.",
                       "points":  [
-                                     "EU 내무장관들이 2024년 12월 12일 육로 검문 폐지를 결정했습니다.",
-                                     "전환 기간에는 국경 지역에서 일부 표적 검사가 이어졌습니다."
+                                     "에스트링크2의 송전 용량은 650MW이며 복구에는 수개월이 걸릴 것으로 예상됐다.",
+                                     "이글S는 쿡제도 선적으로 러시아 제재 회피용 그림자 선단으로 지목됐다.",
+                                     "2024년 10~11월에도 발트해 가스관·통신 케이블 손상이 잇따랐다."
                                  ],
-                      "why":  "트럭이 국경에서 오래 기다리던 문제가 줄어 흑해 항구와 중부유럽을 잇는 육상 물류의 비용과 시간이 달라졌습니다.",
-                      "published":  "2025-01-01",
-                      "added":  "2026-11-11",
+                      "why":  "발트해 해저 기반시설이 하이브리드 공격의 표적이 될 수 있음을 보여 주며, 에스토니아 해군의 순찰 강화와 NATO의 발트해 감시 확대로 이어졌다.",
+                      "published":  "2024-12-26",
+                      "added":  "2026-11-29",
                       "sources":  [
                                       {
-                                          "name":  "Al Jazeera – Romania, Bulgaria join borderless Schengen zone after 13-year wait",
-                                          "url":  "https://www.aljazeera.com/news/2025/1/1/romania-bulgaria-join-borderless-schengen-zone-after-13-year-wait",
+                                          "name":  "Euronews – Undersea power cable linking Finland and Estonia suffers damage",
+                                          "url":  "https://www.euronews.com/my-europe/2024/12/26/undersea-power-cable-linking-finland-and-estonia-suffers-damage-in-latest-baltic-sea-incid",
                                           "lang":  "EN"
                                       },
                                       {
-                                          "name":  "European Commission – Bulgaria and Romania join the Schengen area",
-                                          "url":  "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en",
+                                          "name":  "Fingrid – Fault in the EstLink 2 connection located in the submarine cable",
+                                          "url":  "https://www.fingrid.fi/en/news/news/2024/fault-in-the-estlink-2-electricity-transmission-connection-between-finland-and-estonia-located-in-the-submarine-cable/",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -1968,6 +3078,41 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "poland-cpk-airport-2032-schedule",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "infra",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "CPK",
+                                   "신공항",
+                                   "고속철도",
+                                   "바라누프",
+                                   "교통 허브"
+                               ],
+                      "title":  "폴란드 CPK 신공항, 2032년 가을 첫 비행 목표…1317억 즐로티 투입",
+                      "summary":  "폴란드 정부의 CPK 전권대표는 바르샤바 서쪽 바라누프에 짓는 신공항에 2032년 가을 첫 항공기가 착륙할 것이라고 밝혔다. 투스크 정부가 사업을 재검토한 끝에 공항과 고속철도 첫 구간을 함께 짓는 새 일정이 굳어졌다.",
+                      "points":  [
+                                     "2032년까지 예상 투자비는 1317억 즐로티(약 309억 유로)다.",
+                                     "신공항은 처음에 연간 최소 3,400만 명을 처리하며 바르샤바 쇼팽공항을 대신해 주 허브가 된다.",
+                                     "2032년까지 공항과 고속철도 첫 구간을 함께 완공하는 것이 목표로, 아직 계획 단계다."
+                                 ],
+                      "why":  "정권 교체 뒤 존폐 논란이 있던 폴란드 최대 인프라 사업이 규모를 조정해 이어지게 됐다. 중동부유럽 항공·철도 허브 경쟁의 핵심 사업이다.",
+                      "published":  "2024-12-13",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Polskie Radio – First plane to land at Poland’s new CPK airport in 2032",
+                                          "url":  "https://www.polskieradio.pl/395/7786/artykul/3458825,first-plane-to-land-at-poland’s-new-cpk-airport-in-2032",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "ro-election-annulled",
                       "status":  "published",
                       "featured":  true,
@@ -2000,6 +3145,81 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "Romania Insider – Constitutional Court annuls presidential election, orders complete restart",
                                           "url":  "https://www.romania-insider.com/ccr-annuls-presidential-elections-romania-december-2024",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cj-hungary-bibigo-plant-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "consumer",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "CJ제일제당",
+                                   "비비고",
+                                   "K푸드",
+                                   "두나버르사니",
+                                   "식품공장"
+                               ],
+                      "title":  "CJ제일제당, 헝가리에 첫 유럽 식품공장…비비고 만두 생산",
+                      "summary":  "CJ제일제당이 2024년 11월 헝가리 부다페스트 근교 두나버르사니에 약 1천억 원을 들여 유럽 첫 식품 생산기지를 짓겠다고 발표했다. 2026년 하반기부터 비비고 만두를 생산해 유럽에 공급할 계획이다.",
+                      "points":  [
+                                     "부지는 11만 5천㎡로 축구장 16개 크기다.",
+                                     "같은 날 미국 사우스다코타 공장과 합쳐 약 8천억 원 규모 해외 투자를 발표했다.",
+                                     "이후 비비고 치킨 생산라인 증설도 계획했다."
+                                 ],
+                      "why":  "한국의 동유럽 투자가 배터리·자동차 중심에서 K푸드 같은 소비재 생산으로 넓어진 사례다.",
+                      "published":  "2024-11-21",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "CJ뉴스룸 – CJ제일제당, 유럽(헝가리)·미국 식품 신규 생산기지 구축",
+                                          "url":  "https://cjnews.cj.net/?p=55950",
+                                          "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "czech-pension-reform-retirement-age-67-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "체코"
+                                    ],
+                      "tags":  [
+                                   "연금개혁",
+                                   "정년",
+                                   "재정 지속성",
+                                   "고령화",
+                                   "하원"
+                               ],
+                      "title":  "체코 하원, 연금 수급 연령 67세로 올리는 개혁안 통과",
+                      "summary":  "체코 하원이 2024년 11월 8일 연금 수급 연령을 단계적으로 67세까지 올리는 피알라 정부의 연금 개혁안을 통과시켰다. 야당 ANO는 집권하면 되돌리겠다고 했다.",
+                      "points":  [
+                                     "1965년 이후 출생자부터 출생연도마다 한 달씩 늦어져, 1989년 이후 출생자는 67세에 수급하며 상한 도달은 2056년이다.",
+                                     "표결에서 188명 중 103명이 찬성했고, 해적당은 고강도 직종 조기퇴직 제한에 항의해 퇴장했다.",
+                                     "신규 연금 산정 방식 변경, 최저연금을 평균임금의 20%로 올리는 내용 등이 함께 담겼다."
+                                 ],
+                      "why":  "고령화로 커지는 재정 부담에 대응한 중동부유럽의 대표적 연금 개혁이지만, 2025년 총선에서 ANO가 이기면서 되돌리기 논쟁의 대상이 됐다.",
+                      "published":  "2024-11-08",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Radio Prague International – MPs approve controversial pension reform",
+                                          "url":  "https://english.radio.cz/node/8834071",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Expats.cz – Pension reform passes: What does it mean for your retirement age and payments?",
+                                          "url":  "https://www.expats.cz/czech-news/article/pension-reform-passed-when-might-you-be-able-to-retire-in-czechia",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -2160,6 +3380,41 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "poland-zabka-warsaw-ipo-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "consumer",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "자브카",
+                                   "편의점",
+                                   "IPO",
+                                   "바르샤바증권거래소",
+                                   "유통"
+                               ],
+                      "title":  "폴란드 편의점 자브카, 바르샤바 증시 상장…기업가치 약 50억 유로",
+                      "summary":  "폴란드 최대 편의점 체인 자브카가 2024년 10월 17일 바르샤바증권거래소에 상장했다. 공모 규모는 64억5천만 즐로티로, 신주 없이 최대주주 CVC 등 기존 주주가 지분을 팔았다.",
+                      "points":  [
+                                     "공모가 21.5즐로티 기준 기업가치는 약 215억 즐로티(약 50억 유로)였다.",
+                                     "바르샤바 증시 역사상 알레그로·PZU·PKO BP에 이은 네 번째 규모 IPO다.",
+                                     "자브카는 약 8,600명의 가맹점주가 운영하는 약 1만 500개 점포를 두고 있다."
+                                 ],
+                      "why":  "폴란드 소비시장 성장이 낳은 토종 유통 기업이 대형 상장에 성공해, 한동안 침체됐던 바르샤바 자본시장에 활력을 줬다.",
+                      "published":  "2024-10-17",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Notes from Poland – Polish convenience store giant Żabka makes stock market debut valuing firm at €5 billion",
+                                          "url":  "https://notesfrompoland.com/2024/10/18/polish-convenience-store-giant-zabka-makes-stock-market-debut-valuing-firm-at-e5-billion/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "kr-sk-mobis-novaky-investment",
                       "status":  "published",
                       "featured":  false,
@@ -2188,6 +3443,41 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "AP – Slovak government and South Korea’s Hyundai Mobis sign a deal to build an electric car parts plant",
                                           "url":  "https://apnews.com/article/7935a67ef9ed5e2c20f6e78e1babb08c",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "serbia-sp-investment-grade-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "세르비아"
+                                    ],
+                      "tags":  [
+                                   "국가신용등급",
+                                   "투자등급",
+                                   "S\u0026P",
+                                   "자본시장",
+                                   "서발칸"
+                               ],
+                      "title":  "S\u0026P, 세르비아 신용등급 사상 첫 투자등급으로 상향",
+                      "summary":  "S\u0026P가 2024년 10월 세르비아의 장기 신용등급을 투자등급인 BBB-로 올렸다. 세르비아 역사상 처음이다.",
+                      "points":  [
+                                     "장기 등급은 BBB-, 전망은 ‘안정적’이며 단기 등급은 B에서 A-3로 올랐다.",
+                                     "S\u0026P는 양호한 거시경제 전망과 외부 충격에 대한 회복력을 근거로 들었다.",
+                                     "재무장관은 외국인 투자 확대와 자본시장 차입 비용 하락을 기대했다."
+                                 ],
+                      "why":  "서발칸 국가가 투자등급에 들어선 상징적 사건으로, 세르비아의 국채 조달 비용과 해외 투자 유치 여건을 바꾸는 계기다.",
+                      "published":  "2024-10-05",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "세르비아 정부 – S\u0026P improves Serbia\u0027s credit rating to investment grade",
+                                          "url":  "https://www.srbija.gov.rs/vest/en/232849/sp-improves-serbias-credit-rating-to-investment-grade.php",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -2305,6 +3595,145 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "ukraine-eurobond-restructuring-approved-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "국가채무",
+                                   "유로본드",
+                                   "채무조정",
+                                   "IMF",
+                                   "재정"
+                               ],
+                      "title":  "우크라이나, 200억 달러 유로본드 채무조정 채권단 승인",
+                      "summary":  "우크라이나 국제 채권 보유자들이 2024년 8월 28일 200억 달러 이상 규모의 유로본드 채무조정안을 승인했다. 액면 감액과 상환 일정 조정으로 전쟁 중 재정 부담을 덜었다.",
+                      "points":  [
+                                     "채권 종목별 참여율은 95~98.87%로, 필요한 3분의 2 기준을 크게 넘었다.",
+                                     "채권자들은 액면 37% 감액을 받아들여 85억 달러 규모의 청구권을 포기했다.",
+                                     "재무부는 향후 3년간 114억 달러, 2033년까지 227억5000만 달러를 아낄 것으로 추산했다."
+                                 ],
+                      "why":  "전쟁 중인 나라가 민간 채권단과 대규모 채무조정을 마친 드문 사례로, 우크라이나 재정과 이후 재건 자금 조달의 바탕이 됐다.",
+                      "published":  "2024-08-28",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Kyiv Independent – Bondholders approve Ukraine\u0027s $20 billion debt restructuring",
+                                          "url":  "https://kyivindependent.com/bondholders-approve-ukraines-20-billion-debt-restructuring",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "djokovic-olympic-gold-paris-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "other",
+                      "sub":  "",
+                      "countries":  [
+                                        "세르비아"
+                                    ],
+                      "tags":  [
+                                   "조코비치",
+                                   "파리 올림픽",
+                                   "테니스",
+                                   "금메달"
+                               ],
+                      "title":  "세르비아 조코비치, 파리 올림픽 테니스 첫 금메달",
+                      "summary":  "세르비아의 노바크 조코비치가 2024년 8월 4일 파리 올림픽 남자 단식 결승에서 카를로스 알카라스를 7-6(3), 7-6(2)로 꺾고 생애 첫 올림픽 금메달을 땄다. 그랜드슬램 남자 최다 24회 우승자에게 유일하게 빠져 있던 타이틀이다.",
+                      "points":  [
+                                     "결승은 2시간 50분 걸렸고, 3주 전 윔블던 결승에서 진 알카라스에게 설욕했다.",
+                                     "당시 조코비치는 37세, 알카라스는 21세였다.",
+                                     "조코비치는 2008년 베이징 올림픽 동메달 이후 16년 만에 금메달을 얻었다."
+                                 ],
+                      "why":  "세르비아 스포츠 사상 최대 상징 인물의 경력이 완성된 순간으로, 국가 정체성과 스포츠 외교에서 큰 의미를 가졌다.",
+                      "published":  "2024-08-04",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronews – Djokovic wins his first Olympic gold medal after beating Alcaraz in men\u0027s tennis final",
+                                          "url":  "https://www.euronews.com/2024/08/04/djokovic-wins-his-first-olympic-gold-medal-after-beating-alcaraz-in-mens-tennis-final",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "korea-latvia-working-holiday-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "라트비아"
+                                    ],
+                      "tags":  [
+                                   "워킹홀리데이",
+                                   "청년 교류",
+                                   "라트비아",
+                                   "발트",
+                                   "외교부"
+                               ],
+                      "title":  "한-라트비아 워킹홀리데이 협정 서명…연간 각 100명",
+                      "summary":  "한국과 라트비아가 2024년 7월 31일 워킹홀리데이(취업관광) 협정에 서명했다. 양국 18~34세 청년이 연간 최대 100명씩 최장 12개월 상대국에 머물며 단기 취업과 어학연수를 병행할 수 있다.",
+                      "points":  [
+                                     "주라트비아 한국대사와 라트비아 내무부장관이 서명했다.",
+                                     "정식 명칭은 취업관광 프로그램에 관한 협정이다.",
+                                     "양국이 국내 절차 완료를 통보한 날 중 늦은 날부터 90일째 되는 날 발효된다."
+                                 ],
+                      "why":  "발트 지역 국가와의 첫 청년 교류 제도로, 인적 교류 기반을 동유럽 북부로 넓혔다.",
+                      "published":  "2024-07-31",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "외교부 – 한-라트비아 워킹홀리데이 협정 서명",
+                                          "url":  "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=375268",
+                                          "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "samsung-ct-romania-smr-feed-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
+                      "countries":  [
+                                        "루마니아"
+                                    ],
+                      "tags":  [
+                                   "삼성물산",
+                                   "SMR",
+                                   "도이체슈티",
+                                   "뉴스케일",
+                                   "FEED"
+                               ],
+                      "title":  "삼성물산, 루마니아 도이체슈티 SMR 기본설계(FEED) 참여",
+                      "summary":  "삼성물산이 2024년 7월 루마니아 도이체슈티 석탄발전소를 462MW급 소형모듈원전(SMR)으로 바꾸는 사업의 기본설계에 플루어·뉴스케일·사전트앤드런디와 함께 착수했다. 2023년 6월 루마니아 원자력공사 등과 맺은 협약의 후속 단계다.",
+                      "points":  [
+                                     "FEED는 인허가·건설비·공정 계획을 확정하는 사전 설계 단계다.",
+                                     "EPC 최종계약은 FEED 착수 약 1년 뒤로 예상됐고, 상업운전 목표는 2030년으로 보도됐다.",
+                                     "미국 뉴스케일 기술을 쓰는 유럽 첫 SMR 사업 중 하나다."
+                                 ],
+                      "why":  "한국 기업이 대형 원전 외에 SMR로 동유럽 원전 시장에 들어가는 통로를 열었다.",
+                      "published":  "2024-07-25",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "한국경제 KED Global – Samsung C\u0026T to participate in basic design of Romania SMR",
+                                          "url":  "http://www.kedglobal.com/newsAmp/ked202407250007",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "rs-eu-critical-materials-partnership",
                       "status":  "published",
                       "featured":  false,
@@ -2409,6 +3838,76 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "slovakia-rtvs-replaced-by-stvr-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "슬로바키아"
+                                    ],
+                      "tags":  [
+                                   "공영방송",
+                                   "언론 자유",
+                                   "RTVS",
+                                   "STVR",
+                                   "피초 정부"
+                               ],
+                      "title":  "슬로바키아 의회, 공영방송 RTVS 폐지하고 STVR로 개편",
+                      "summary":  "슬로바키아 의회가 2024년 6월 20일 공영방송 RTVS를 폐지하고 새 기관 STVR을 세우는 법을 통과시켰다. 이사회 구성에 정부·의회 영향력이 커져 언론 독립성 훼손 비판이 쏟아졌다.",
+                      "points":  [
+                                     "야당이 항의 퇴장한 가운데 출석 의원 78명이 찬성했다.",
+                                     "STVR 이사회 9명 중 5명은 의회가, 4명은 문화부가 임명하며 이사회가 사장을 뽑는다.",
+                                     "유럽방송연맹(EBU)·국경없는기자회(RSF) 등은 정부의 정치화로 독립성이 치명적으로 약화될 수 있다고 지적했다."
+                                 ],
+                      "why":  "헝가리에 이어 중부유럽에서 공영방송 장악 논란이 확산된 사례로, EU 미디어자유법 이행과 법치 논쟁의 핵심 사안이 됐다.",
+                      "published":  "2024-06-20",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Eunews – Slovakia\u0027s parliament shuts down public television, in its place a new pro-government broadcaster",
+                                          "url":  "https://www.eunews.it/en/2024/06/21/slovakias-parliament-shuts-down-public-television-in-its-place-a-new-pro-government-broadcaster/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tway-incheon-zagreb-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "크로아티아"
+                                    ],
+                      "tags":  [
+                                   "티웨이항공",
+                                   "자그레브",
+                                   "직항",
+                                   "LCC",
+                                   "관광"
+                               ],
+                      "title":  "티웨이항공 인천-자그레브 취항, 한국 저비용항공 첫 유럽 노선",
+                      "summary":  "티웨이항공이 2024년 5월 16일 인천-자그레브 노선을 열어 첫 유럽 정기노선을 시작했다. 첫 편 탑승률은 97%였다.",
+                      "points":  [
+                                     "기종은 A330-300이며, 러시아·우크라이나 영공 우회로 가는 편은 키르기스스탄 비슈케크에서 급유한다.",
+                                     "비행시간은 가는 편 15시간 50분, 오는 편 11시간이었다.",
+                                     "대한항공·아시아나 합병에 따라 넘겨받는 파리·로마 등 유럽 노선 확대의 첫걸음이었다."
+                                 ],
+                      "why":  "한국인 관광 수요가 큰 크로아티아가 한국 LCC의 유럽 진출 첫 목적지가 되며 동유럽 관광 교류의 접근성이 달라졌다.",
+                      "published":  "2024-05-16",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "뉴시스 – 인천~자그레브 노선 운항 시작…탑승률 97%",
+                                          "url":  "https://mobile.newsis.com/view/NISX20240516_0002737097",
+                                          "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "sk-fico-shooting",
                       "status":  "published",
                       "featured":  false,
@@ -2435,6 +3934,82 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "TASR – Prime Minister Fico shot and injured after cabinet meeting in Handlová",
                                           "url":  "https://newsnow.tasr.sk/prime-minister-fico-shot-and-injured-after-cabinet-meeting-in-handlova",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "north-macedonia-vmro-dpmne-2024-elections",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "북마케도니아"
+                                    ],
+                      "tags":  [
+                                   "총선",
+                                   "대선",
+                                   "VMRO-DPMNE",
+                                   "첫 여성 대통령",
+                                   "EU 가입",
+                                   "불가리아"
+                               ],
+                      "title":  "북마케도니아 총선·대선 동시 압승한 VMRO-DPMNE, 첫 여성 대통령 선출",
+                      "summary":  "2024년 5월 8일 북마케도니아 대선 결선에서 VMRO-DPMNE가 지지한 실랴노프스카-다프코바가 65.1%로 첫 여성 대통령이 됐다. 같은 날 총선에서도 VMRO-DPMNE가 120석 중 58석을 얻어 사민당(SDSM) 정부가 물러났다.",
+                      "points":  [
+                                     "대선 결선에서 실랴노프스카-다프코바 65.1%, 현직 펜다로프스키 29.2%였다.",
+                                     "총선에서 VMRO-DPMNE는 43.2%·58석, SDSM은 18석에 그쳤다.",
+                                     "새 대통령은 국명 변경을 존중하되 “북마케도니아”라는 이름은 쓰지 않겠다고 말했고, 불가리아계 소수민족 헌법 명시에도 비판적이다."
+                                 ],
+                      "why":  "불가리아 거부권과 얽힌 헌법 개정에 반대해 온 세력이 집권하면서 북마케도니아의 EU 가입 협상이 장기 정체로 접어들었다.",
+                      "published":  "2024-05-09",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "RFE/RL – North Macedonia elects nationalist president, VMRO-DPMNE wins parliamentary vote",
+                                          "url":  "https://www.rferl.org/a/macedonia-elections-nationalist-president-siljanovska-davkova-vmro-dpmne/32939285.html",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "eu-western-balkans-reform-growth-facility-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "세르비아",
+                                        "알바니아",
+                                        "보스니아 헤르체고비나",
+                                        "코소보",
+                                        "몬테네그로",
+                                        "북마케도니아"
+                                    ],
+                      "tags":  [
+                                   "서발칸 성장계획",
+                                   "개혁·성장 퍼실리티",
+                                   "EU 가입",
+                                   "인프라",
+                                   "조건부 지원"
+                               ],
+                      "title":  "EU, 서발칸 6개국에 60억 유로 ‘개혁·성장 퍼실리티’ 확정",
+                      "summary":  "EU 이사회가 2024년 5월 7일 서발칸 6개국을 위한 60억 유로 규모 개혁·성장 퍼실리티를 최종 채택했다. 가입 전에도 개혁 이행에 따라 단일시장 접근과 자금을 앞당겨 주는 방식이다.",
+                      "points":  [
+                                     "보조금 최대 20억 유로와 대출 40억 유로로, 기간은 2024~2027년이다.",
+                                     "30억 유로는 서발칸 투자기금(WBIF)을 통한 인프라 투자, 30억 유로는 개혁 지원용 재정 대출에 쓰이며 지급은 연 2회다.",
+                                     "각국은 개혁 의제를 내야 하고, 세르비아와 코소보는 관계 정상화에 건설적으로 참여해야 한다는 조건이 붙었다."
+                                 ],
+                      "why":  "EU 가입 과정을 경제 통합과 돈으로 앞당기려는 새 방식으로, 서발칸 국가들의 개혁 속도와 투자 흐름을 좌우하는 장치다.",
+                      "published":  "2024-05-07",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "N1 – EU Council adopts facility for Western Balkans",
+                                          "url":  "https://n1info.rs/english/news/eu-council-adopts-facility-for-western-balkans/",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -2590,6 +4165,116 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "poland-eu-funds-137bn-unblocked-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "EU 기금",
+                                   "복구기금",
+                                   "결속기금",
+                                   "법치",
+                                   "동결 해제"
+                               ],
+                      "title":  "EU 집행위, 폴란드 동결 기금 최대 1370억 유로 해제",
+                      "summary":  "EU 집행위가 2024년 2월 29일 법치 문제로 묶여 있던 폴란드의 복구기금과 결속기금 접근을 풀었다. 투스크 정부의 사법 개혁 조치를 근거로 했다.",
+                      "points":  [
+                                     "복구기금 598억 유로(대출 345억·보조금 253억)와 2021~2027년 결속기금 765억 유로가 대상이다.",
+                                     "첫 지급은 63억 유로 규모의 복구기금으로, 회원국 승인을 거쳐야 했다.",
+                                     "집행위는 법치가 완전히 회복된 것은 아니며 약속이 뒤집히면 다시 막을 수 있다고 밝혔다."
+                                 ],
+                      "why":  "폴란드 경제에 대규모 투자 자금이 다시 흐르게 된 전환점이며, 법치와 EU 예산을 묶는 조건부 방식이 실제로 작동한 사례다.",
+                      "published":  "2024-02-29",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronews – Breaking down the €137 billion in EU funds that Brussels has unfrozen for Poland",
+                                          "url":  "https://www.euronews.com/2024/02/29/breaking-down-the-137-billion-in-eu-funds-that-brussels-has-unfrozen-for-poland",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "koreaexim-capital-25tn-law-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "수출입은행",
+                                   "법정자본금",
+                                   "방산 수출금융",
+                                   "수은법",
+                                   "K방산"
+                               ],
+                      "title":  "수은법 개정 국회 통과…법정자본금 15조→25조, 폴란드 방산 금융 숨통",
+                      "summary":  "국회가 2024년 2월 29일 수출입은행의 법정자본금 한도를 15조 원에서 25조 원으로 늘리는 수출입은행법 개정안을 가결했다. 폴란드 1차 방산 수출 계약 금융으로 한도가 거의 소진된 상황에서 2차 계약 지원 여력을 넓히려는 조치였다.",
+                      "points":  [
+                                     "표결은 재석 211명 중 찬성 148, 반대 29, 기권 34였다.",
+                                     "법정자본금은 2014년 이후 10년간 15조 원에 묶여 있었고, 2023년 말 한도 소진율이 98.5%에 달했다.",
+                                     "약 123억 달러 규모 1차 계약으로 금융지원 한도가 거의 찬 상태에서 2차 계약을 앞두고 있었다."
+                                 ],
+                      "why":  "동유럽 대형 방산 수출이 한국 정책금융 제도를 바꾼 사례로, 이후 폴란드·루마니아 계약 금융의 기반이 됐다.",
+                      "published":  "2024-02-29",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "아시아경제 – Mercury\u0027s Legal Capital Increased from 15 Trillion to 25 Trillion Won",
+                                          "url":  "https://www.asiae.co.kr/en/article/2024022915561065179",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "SBS Biz – 방산 수출 힘받나…수은 자본금 25조원으로 증액",
+                                          "url":  "https://biz.sbs.co.kr/amp/article/20000159234",
+                                          "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "eu-ukraine-facility-50bn-adopted-2024",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "우크라이나 퍼실리티",
+                                   "재건",
+                                   "EU 예산",
+                                   "재정지원",
+                                   "2024~2027"
+                               ],
+                      "title":  "EU, 500억 유로 ‘우크라이나 퍼실리티’ 최종 승인",
+                      "summary":  "EU 이사회가 2024년 2월 28일 2024~2027년 우크라이나를 지원하는 500억 유로 규모 ‘우크라이나 퍼실리티’를 최종 승인했다. 해마다 따로 협상하던 지원을 4년 단위의 예측 가능한 재정 틀로 바꿨다.",
+                      "points":  [
+                                     "전체 500억 유로 가운데 330억 유로는 대출, 170억 유로는 보조금이다.",
+                                     "첫 지급액 45억 유로는 3월 집행이 예정됐다.",
+                                     "규정은 공포와 함께 효력이 생기고 2024년 1월 1일로 소급 적용된다."
+                                 ],
+                      "why":  "전쟁 중 우크라이나 국가 운영과 재건을 떠받치는 EU의 중기 재정 장치로, 이후 지원과 개혁 조건의 기본 틀이 됐다.",
+                      "published":  "2024-02-28",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Kyiv Independent – EU Council approves 50 billion aid package for Ukraine",
+                                          "url":  "https://kyivindependent.com/eu-council-approves-50-billion-aid-package-for-ukraine",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "hu-byd-szeged",
                       "status":  "published",
                       "featured":  false,
@@ -2622,6 +4307,46 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "electrive – BYD plans to open its Hungarian EV factory within three years",
                                           "url":  "https://www.electrive.com/2024/02/06/byd-plans-to-open-its-hungarian-ev-factory-within-three-years/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "prague-charles-university-shooting-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "체코"
+                                    ],
+                      "tags":  [
+                                   "총기 난사",
+                                   "카렐대학교",
+                                   "프라하",
+                                   "국가 애도",
+                                   "총기 규제"
+                               ],
+                      "title":  "프라하 카렐대 총격으로 14명 사망…체코 사상 최악",
+                      "summary":  "2023년 12월 21일 프라하 카렐대학교 문과대학 건물에서 이 학교 학생이 총기를 난사해 14명이 숨지고 25명이 다쳤다. 체코 역사상 최악의 총기 난사로 정부는 국가 애도일을 선포했다.",
+                      "points":  [
+                                     "범인은 24세 재학생으로 합법적으로 소유한 총기 여러 정을 사용했고, 범행 전 아버지를 살해한 것으로 경찰은 판단했다.",
+                                     "부상자 25명 중 10명이 중상이었고, 외국인 3명도 다쳤다.",
+                                     "파벨 대통령은 12월 23일을 애도일로 선포하고 체코 역사상 가장 비극적인 사건이라고 말했다."
+                                 ],
+                      "why":  "총기 범죄가 드문 체코에서 합법 총기 관리와 캠퍼스 안전 체계를 다시 점검하게 만든 사건이다.",
+                      "published":  "2023-12-21",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "PBS NewsHour(AP) – People grapple with the worst mass shooting in Czech history in which 14 died",
+                                          "url":  "https://www.pbs.org/newshour/world/people-grapple-with-the-worst-mass-shooting-in-czech-history-in-which-14-died",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Al Jazeera – Day of mourning declared after 14 killed in Prague mass shooting",
+                                          "url":  "https://www.aljazeera.com/news/2023/12/22/day-of-mourning-after-14-killed-in-prague-mass-shooting",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -2660,6 +4385,46 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "PAP – Tusk elected PM by parliament",
                                           "url":  "https://www.pap.pl/en/news/tusk-elected-pm-parliament",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "romania-national-measles-epidemic-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "other",
+                      "sub":  "",
+                      "countries":  [
+                                        "루마니아"
+                                    ],
+                      "tags":  [
+                                   "홍역",
+                                   "백신",
+                                   "공중보건",
+                                   "감염병",
+                                   "예방접종률"
+                               ],
+                      "title":  "루마니아, 전국 홍역 유행 선포…EU 최저 예방접종률 경고",
+                      "summary":  "루마니아 보건부가 2023년 12월 5일 41개 주 가운데 29개 주에서 2000명 가까운 환자가 나오자 전국 홍역 유행을 선포했다. 이듬해 환자가 3만 명을 넘으면서 낮은 예방접종률이 유럽 공중보건 문제로 떠올랐다.",
+                      "points":  [
+                                     "선포 목적은 생후 9~11개월 영아와 미접종 아동의 예방접종을 쉽게 하는 것이었다.",
+                                     "2024년 한 해 환자는 3만692명, 사망자는 23명이었다.",
+                                     "홍역 백신 접종률은 2023년 62%까지 떨어졌고, 체제 전환 이후 불신·백신 반대 운동·의료 인력 부족이 원인으로 꼽힌다."
+                                 ],
+                      "why":  "유럽에서 가장 큰 홍역 유행 중 하나로, 동유럽 보건 체계의 취약성과 백신 불신 문제를 드러냈다.",
+                      "published":  "2023-12-05",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "RFE/RL – Romania Declares Measles Epidemic Amid Rapid Increase In Cases",
+                                          "url":  "https://www.rferl.org/a/romania-measles-epidemic-/32716699.html",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "NPR(KJZZ) – Are there lessons for the U.S. in this European country\u0027s struggle with measles?",
+                                          "url":  "https://www.kjzz.org/npr-top-stories/2025-11-21/are-there-lessons-for-the-u-s-in-this-european-countrys-struggle-with-measles",
                                           "lang":  "EN"
                                       }
                                   ]
@@ -2740,6 +4505,154 @@ window.MAJOR_NEWS={
                                           "name":  "인사이트(뉴스1) – 젤렌스키 만나 우크라이나 재건에 3조 지원 정식 협정 맺었다",
                                           "url":  "https://www.insight.co.kr/news/450201",
                                           "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "kosovo-banjska-attack-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "코소보",
+                                        "세르비아"
+                                    ],
+                      "tags":  [
+                                   "반스카",
+                                   "무장 공격",
+                                   "코소보 북부",
+                                   "라도이치치",
+                                   "세르비아"
+                               ],
+                      "title":  "코소보 북부 반스카 무장 공격, 경찰관 사망·세르비아계 정치인 연루",
+                      "summary":  "2023년 9월 24일 코소보 북부 즈베찬 인근 반스카에서 세르비아계 무장 세력이 코소보 경찰을 공격해 경찰관 1명이 숨지고 공격자 3명이 사살됐다. 세르비아 리스트 부대표였던 밀란 라도이치치가 책임을 인정했고, 코소보 검찰은 2024년 9월 그를 포함한 45명을 기소했다.",
+                      "points":  [
+                                     "코소보 경찰관 아프림 분야쿠 경사가 숨지고 공격자 3명이 사살, 6명이 체포됐다.",
+                                     "쿠르티 총리는 37개 지점 동시 공격으로 북부를 병합하려는 계획의 일부였다고 주장했다.",
+                                     "2024년 9월 11일 코소보 검찰은 라도이치치 등 45명을 테러 조직·자금 지원 등 혐의로 기소했다."
+                                 ],
+                      "why":  "오흐리드 합의 이후에도 코소보 북부가 무력 충돌의 화약고임을 드러냈고 세르비아·코소보 관계 정상화를 크게 후퇴시켰다.",
+                      "published":  "2023-10-02",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "N1 – Kurti: Attack in Banjska part of larger plan to annex northern Kosovo",
+                                          "url":  "https://n1info.rs/english/news/kurti-attack-in-banjska-part-of-larger-plan-to-annex-northern-kosovo/",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "N1(RFE) – Kosovo indicts 45 over alleged role in 2023 Banjska attack",
+                                          "url":  "https://n1info.rs/english/news/kosovo-indicts-45-over-alleged-role-in-2023-banjska-attack/",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "slovakia-fico-smer-election-win-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "politics",
+                      "sub":  "",
+                      "countries":  [
+                                        "슬로바키아"
+                                    ],
+                      "tags":  [
+                                   "총선",
+                                   "피초",
+                                   "스메르",
+                                   "우크라이나 지원",
+                                   "정권 교체"
+                               ],
+                      "title":  "슬로바키아 총선에서 피초의 스메르 1위, 우크라이나 군사지원 중단 공약",
+                      "summary":  "2023년 9월 30일 슬로바키아 조기 총선에서 로베르트 피초 전 총리의 스메르가 23.3%로 1위를 차지했다. 피초는 우크라이나에 탄약 한 발도 보내지 않겠다고 공약했으며, 정부 구성에는 연정 파트너가 필요한 상황이었다.",
+                      "points":  [
+                                     "스메르 23.3%, 진보 슬로바키아 17%, 흘라스 14.7%를 얻었다.",
+                                     "피초는 우크라이나에 “탄약 한 발도” 보내지 않겠다고 약속했다.",
+                                     "피초는 러시아와의 관계 개선도 주장해 왔다."
+                                 ],
+                      "why":  "NATO·EU 회원국 가운데 헝가리에 이어 우크라이나 지원에 반대하는 정부가 들어서는 계기가 되어 중유럽의 대러 공조에 균열을 냈다.",
+                      "published":  "2023-10-01",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Slovakia’s populist party opposed to Ukraine aid wins vote",
+                                          "url":  "https://www.aljazeera.com/news/2023/10/1/pro-russia-party-claims-victory-in-slovakia-election",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "poland-hungary-slovakia-unilateral-ukraine-grain-ban-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "폴란드",
+                                        "헝가리",
+                                        "슬로바키아",
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "곡물",
+                                   "수입금지",
+                                   "농민 보호",
+                                   "EU 단일시장",
+                                   "통상분쟁"
+                               ],
+                      "title":  "EU 곡물 수입 제한 종료에도 폴란드·헝가리·슬로바키아 독자 금지",
+                      "summary":  "EU 집행위가 2023년 9월 15일 우크라이나산 곡물에 대한 접경 5개국 한정 수입 제한을 연장하지 않자, 폴란드·헝가리·슬로바키아가 곧바로 각자 수입 금지를 선언했다. 우크라이나 지원과 자국 농민 보호가 정면으로 부딪힌 사건이다.",
+                      "points":  [
+                                     "집행위는 접경 5개국의 시장 왜곡이 사라졌다며 5월에 도입한 밀·옥수수·유채·해바라기씨 제한을 예정대로 끝냈다.",
+                                     "폴란드 정부는 집행위 반대에도 금지를 연장하겠다고 했고, 헝가리는 곡물·채소·육류·꿀 등 24개 품목 수입을 막았다.",
+                                     "각국 금지는 국내 반입만 막고 다른 시장으로 가는 통과 운송은 허용했다."
+                                 ],
+                      "why":  "EU 공동 통상정책 아래에서 회원국이 독자 무역 조치를 취한 이례적 사례로, 이후 우크라이나 농산물 무역 특혜 축소 논의의 출발점이 됐다.",
+                      "published":  "2023-09-15",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – Hungary, Poland, Slovakia to continue own bans on Ukraine grains",
+                                          "url":  "https://www.aljazeera.com/news/2023/9/15/poland-hungary-to-continue-ban-on-ukrainian-grain-after-eu-lifts-embargo",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "budapest-world-athletics-championships-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "other",
+                      "sub":  "",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "세계육상선수권",
+                                   "부다페스트",
+                                   "스포츠 이벤트",
+                                   "국립육상센터"
+                               ],
+                      "title":  "부다페스트 세계육상선수권, 194개국 역대 최다 참가로 폐막",
+                      "summary":  "헝가리에서 처음 열린 세계육상선수권대회가 2023년 8월 27일 9일 일정을 마치고 폐막했다. 194개국과 난민팀 선수 1994명이 참가해 역대 최다였고, 유료 관중은 40만 명을 넘었다.",
+                      "points":  [
+                                     "120개국에서 온 유료 관중이 40만 명을 넘었다.",
+                                     "세계신기록 1개, 대회신기록 7개, 국가신기록 73개가 나왔고 46개국이 메달을 땄다.",
+                                     "대회를 위해 지은 국립육상센터는 향후 세계육상 코칭센터의 거점으로도 계획돼 있다."
+                                 ],
+                      "why":  "헝가리가 대형 국제 스포츠 행사 유치를 국가 브랜드 전략으로 삼아온 흐름의 정점으로, 중동부유럽의 국제 대회 개최 역량을 보여줬다.",
+                      "published":  "2023-08-27",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "World Athletics – Engaging World Championships Budapest 23",
+                                          "url":  "https://worldathletics.org/competitions/world-athletics-championships/world-athletics-championships-budapest-2023-7138987/news/press-releases/engaging-world-championships-budapest-23",
+                                          "lang":  "EN"
                                       }
                                   ]
                   },
@@ -3154,6 +5067,41 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "odesa-unesco-world-heritage-in-danger-2023",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "유네스코",
+                                   "세계유산",
+                                   "오데사",
+                                   "문화유산 보호",
+                                   "전쟁"
+                               ],
+                      "title":  "오데사 역사지구, 유네스코 세계유산·위험유산 동시 등재",
+                      "summary":  "유네스코 세계유산위원회가 2023년 1월 25일 긴급 절차로 우크라이나 오데사 역사지구를 세계유산 목록과 위험에 처한 세계유산 목록에 함께 올렸다. 러시아 전면 침공 11개월 만의 결정이다.",
+                      "points":  [
+                                     "위험유산 등재로 강화된 국제 기술·재정 지원을 받을 수 있게 됐다.",
+                                     "러시아를 포함한 협약 당사국 194개국은 이 유산을 직·간접적으로 훼손하는 행위를 피할 의무를 진다.",
+                                     "유네스코는 오데사 미술관 수리와 작품·문서 디지털화를 지원했고, 우크라이나 지원 행동계획에 1800만 달러 이상을 모았다."
+                                 ],
+                      "why":  "전쟁 중 문화유산 보호를 국제 규범으로 묶은 상징적 결정으로, 우크라이나 문화 정체성 보호와 재건 논의의 기준점이 됐다.",
+                      "published":  "2023-01-25",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "UN News – Odesa added to UNESCO\u0027s World Heritage List amid threats of destruction",
+                                          "url":  "https://news.un.org/en/story/2023/01/1132807",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "hr-euro-schengen-entry",
                       "status":  "published",
                       "featured":  true,
@@ -3308,6 +5256,81 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "hungary-mnb-base-rate-13-percent-2022",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "헝가리"
+                                    ],
+                      "tags":  [
+                                   "기준금리",
+                                   "인플레이션",
+                                   "헝가리 중앙은행",
+                                   "포린트",
+                                   "통화정책"
+                               ],
+                      "title":  "헝가리 중앙은행, 기준금리 13%로 올리고 인상 사이클 종료",
+                      "summary":  "헝가리 중앙은행(MNB)이 2022년 9월 27일 기준금리를 125bp 올려 13%로 만들고 1년 넘게 이어진 금리 인상을 마무리한다고 밝혔다. 물가 급등과 포린트 약세 속에 EU 회원국 가운데 가장 높은 수준의 금리가 됐다.",
+                      "points":  [
+                                     "인상 폭 125bp는 시장 예상보다 컸고, 기준금리는 13.00%가 됐다.",
+                                     "중앙은행은 2022년 물가상승률 전망을 13.5~14.5%로 올렸고, 목표 범위 복귀 시점을 2024년 상반기로 봤다.",
+                                     "금리 인상은 끝내되 10월 1일부터 유동성 조치로 긴축을 이어가겠다고 밝혔다."
+                                 ],
+                      "why":  "전쟁 뒤 에너지·식료품 물가 충격이 중동부유럽 통화정책을 얼마나 극단으로 몰았는지 보여 주는 대표 사례다.",
+                      "published":  "2022-09-27",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "ING Think – National Bank of Hungary Review: 13 is the lucky number",
+                                          "url":  "https://think.ing.com/snaps/national-bank-of-hungary-review-13-is-the-lucky-number",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "czech-avast-nortonlifelock-merger-2022",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "industry",
+                      "sub":  "tech",
+                      "countries":  [
+                                        "체코"
+                                    ],
+                      "tags":  [
+                                   "아바스트",
+                                   "노턴라이프락",
+                                   "사이버보안",
+                                   "인수합병",
+                                   "프라하"
+                               ],
+                      "title":  "체코 보안기업 아바스트, 노턴라이프락에 86억 달러 규모 합병 완료",
+                      "summary":  "미국 노턴라이프락이 체코 프라하의 백신·보안 소프트웨어 기업 아바스트 인수를 2022년 9월 12일 마무리했다. 영국 경쟁당국 승인을 끝으로 거래가 성사돼 프라하와 미국 애리조나 두 곳을 본사로 둔 소비자 보안 회사가 탄생했다.",
+                      "points":  [
+                                     "거래 규모는 약 86억 달러로 평가됐다.",
+                                     "합병 회사는 직접 고객 4천만 명, 전체 이용자 5억 명 규모다.",
+                                     "아바스트 CEO 온드제이 블첵이 합병 회사 사장을 맡았다."
+                                 ],
+                      "why":  "동유럽에서 자란 IT 기업이 세계 시장의 주요 인수 대상으로 평가받은 대표 사례다. 프라하가 본사 한 축으로 남아 체코 IT 생태계의 위상을 보여준다.",
+                      "published":  "2022-09-12",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Gen Digital – NortonLifeLock Completes Merger with Avast",
+                                          "url":  "https://newsroom.gendigital.com/2022-09-12-NortonLifeLock-Completes-Merger-with-Avast",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "BankInfoSecurity – NortonLifeLock-Avast Deal Done, Forming $3.5B Consumer Titan",
+                                          "url":  "https://www.bankinfosecurity.com/nortonlifelock-avast-deal-done-forming-35b-consumer-titan-a-20046",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "al-iran-cyberattack-diplomatic-break",
                       "status":  "published",
                       "featured":  false,
@@ -3420,6 +5443,46 @@ window.MAJOR_NEWS={
                                   ]
                   },
                   {
+                      "id":  "bohemian-switzerland-wildfire-2022",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "other",
+                      "sub":  "",
+                      "countries":  [
+                                        "체코"
+                                    ],
+                      "tags":  [
+                                   "산불",
+                                   "보헤미안 스위스",
+                                   "국립공원",
+                                   "기후변화",
+                                   "재난 대응"
+                               ],
+                      "title":  "체코 보헤미안 스위스 국립공원 산불, 사상 최대 규모",
+                      "summary":  "2022년 7월 말 체코 보헤미안 스위스 국립공원에서 시작된 산불이 약 3주간 이어지며 1000헥타르 넘는 숲을 태웠다. 체코 역사상 최대 산불로 독일 쪽 작센 스위스 국립공원까지 번졌다.",
+                      "points":  [
+                                     "진화 일주일 만에 피해 면적이 약 1100헥타르에 달했고, 약 700명의 대원이 투입됐다.",
+                                     "스웨덴이 소방기를 보냈고 슬로바키아·폴란드·이탈리아도 지원했으며, 약 500명의 주민이 대피했다가 귀가했다.",
+                                     "경찰은 2023년 5월 방화 혐의로 36세 남성을 체포·기소했다."
+                                 ],
+                      "why":  "중부유럽 숲의 대형 산불 위험을 드러내 국립공원 관리와 국경을 넘는 재난 대응 체계 논의를 촉발했다.",
+                      "published":  "2022-07-31",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Euronews – Wildfires in Bohemia Switzerland national park rage on",
+                                          "url":  "https://www.euronews.com/2022/07/31/wildfires-in-bohemia-switzerland-national-park-rage-on",
+                                          "lang":  "EN"
+                                      },
+                                      {
+                                          "name":  "Radio Prague International – Police arrest man suspected of starting forest fire that devastated Bohemian Switzerland",
+                                          "url":  "https://english.radio.cz/node/8784233",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
                       "id":  "ua-black-sea-grain-initiative",
                       "status":  "published",
                       "featured":  false,
@@ -3492,6 +5555,41 @@ window.MAJOR_NEWS={
                                           "name":  "EU Council – Albania: accession process",
                                           "url":  "https://www.consilium.europa.eu/en/policies/albania/",
                                           "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "sk-nexilis-poland-copper-foil-groundbreaking-2022",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
+                      "countries":  [
+                                        "폴란드"
+                                    ],
+                      "tags":  [
+                                   "SK넥실리스",
+                                   "동박",
+                                   "배터리 소재",
+                                   "스탈로바볼라",
+                                   "노스볼트"
+                               ],
+                      "title":  "SK넥실리스, 폴란드 스탈로바볼라에 9천억 원 동박 공장 착공",
+                      "summary":  "SK넥실리스가 2022년 7월 7일 폴란드 스탈로바볼라 E-모빌리티 산업단지에서 이차전지용 동박 공장 착공식을 열었다. 약 9천억 원을 들여 연산 5만 톤 규모로 짓고 2024년 하반기 본격 양산을 계획했다.",
+                      "points":  [
+                                     "부지는 17만 평으로, 최대 15만 톤까지 증설할 수 있다.",
+                                     "착공식에 폴란드 부총리와 국토개발부 장관이 참석하고 두다 대통령이 영상 메시지를 보냈다.",
+                                     "회사는 2025년까지 한국·말레이시아·폴란드·북미 합산 연산 25만 톤 체제를 목표로 제시했다."
+                                 ],
+                      "why":  "한국 배터리 공급망 투자가 셀 공장에서 소재 단계로 넓어지며 폴란드 남동부까지 확장된 사례다.",
+                      "published":  "2022-07-08",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "아이뉴스24 – SK넥실리스, 폴란드 동박 공장 착공",
+                                          "url":  "https://www.inews24.com/view/1498436",
+                                          "lang":  "KR"
                                       }
                                   ]
                   },
@@ -3595,6 +5693,76 @@ window.MAJOR_NEWS={
                                       {
                                           "name":  "UN Sustainable Development Group – General Assembly resolution demands end to Russian offensive in Ukraine",
                                           "url":  "https://unsdg.un.org/latest/announcements/general-assembly-resolution-demands-end-russian-offensive-ukraine",
+                                          "lang":  "EN"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "korea-ukraine-travel-ban-2022",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "korea",
+                      "category":  "society",
+                      "sub":  "",
+                      "countries":  [
+                                        "우크라이나"
+                                    ],
+                      "tags":  [
+                                   "여행금지",
+                                   "교민 안전",
+                                   "여행경보 4단계",
+                                   "외교부",
+                                   "철수"
+                               ],
+                      "title":  "정부, 침공 직전 우크라이나 전역에 여행금지 긴급 발령",
+                      "summary":  "외교부는 2022년 2월 11일 우크라이나 전 지역에 여행경보 4단계(여행금지)를 긴급 발령해 한국시간 2월 13일 0시부터 시행했다. 현지 체류 국민에게 제3국이나 한국으로 긴급 철수하라고 요청했다.",
+                      "points":  [
+                                     "발령 시점 현지 체류 국민은 공관원을 포함해 341명이었다.",
+                                     "시행 시각은 한국시간 2월 13일 0시, 현지시간 2월 12일 17시였다.",
+                                     "방문 예정자는 여행을 취소하고, 체류자는 출국 계획을 대사관에 알리도록 했다."
+                                 ],
+                      "why":  "전쟁 발발 전 정부가 동유럽 국가 전체에 법적 강제력이 있는 여행금지를 건 사례로, 이후 대사관 임시 이전과 교민 보호 체계의 출발점이 됐다.",
+                      "published":  "2022-02-11",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "외교부 – 우크라이나 전 지역 여행경보 4단계(여행금지) 긴급 발령",
+                                          "url":  "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=372075",
+                                          "lang":  "KR"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "eu-wto-china-lithuania-coercion-2022",
+                      "status":  "published",
+                      "featured":  false,
+                      "group":  "east",
+                      "category":  "economy",
+                      "sub":  "",
+                      "countries":  [
+                                        "리투아니아"
+                                    ],
+                      "tags":  [
+                                   "중국",
+                                   "대만대표처",
+                                   "경제적 강압",
+                                   "WTO",
+                                   "통상분쟁"
+                               ],
+                      "title":  "EU, 리투아니아 겨냥한 중국 무역 보복을 WTO에 제소",
+                      "summary":  "리투아니아가 빌뉴스에 ‘대만’ 명칭 대표처 개설을 허용한 뒤 중국이 리투아니아산 제품의 통관을 막자, EU가 2022년 1월 27일 WTO 분쟁해결 협의를 요청했다. 한 회원국에 대한 압박을 EU 전체의 통상 문제로 다룬 사례다.",
+                      "points":  [
+                                     "리투아니아는 2021년 7월 대만 대표처 개설을 허용했고, 중국은 11월 외교관계를 격하하고 비자 발급을 중단했다.",
+                                     "EU는 중국이 리투아니아산 상품 통관과 수입 신청을 거부하고, 다른 회원국 기업에 리투아니아산 부품을 빼라고 압박했다고 밝혔다.",
+                                     "중국은 이 주장이 근거 없으며 사안은 경제가 아니라 정치 문제라고 반박했다."
+                                 ],
+                      "why":  "중국의 경제적 강압에 EU가 공동 대응한 첫 대형 사례로, 이후 EU 반강압 수단 논의와 중동부유럽의 대중국 경제관계 재검토에 영향을 줬다.",
+                      "published":  "2022-01-27",
+                      "added":  "2026-11-29",
+                      "sources":  [
+                                      {
+                                          "name":  "Al Jazeera – EU files a WTO case against China for targeting Lithuania",
+                                          "url":  "https://www.aljazeera.com/news/2022/1/27/eu-launches-wto-action-against-chinese-curbs-on-lithuanian-import",
                                           "lang":  "EN"
                                       }
                                   ]
