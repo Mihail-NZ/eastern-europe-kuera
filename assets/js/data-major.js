@@ -1,6 +1,18 @@
 /* 원본: _major-data/major.json (_tools/build-major.ps1 또는 _tools/news-admin.html로 생성). 직접 고치지 마세요. */
 window.MAJOR_NEWS={
     "updated":  "2026-11-29",
+    "groups":  [
+                   {
+                       "id":  "korea",
+                       "ko":  "한국-동유럽",
+                       "en":  "Korea \u0026 Eastern Europe"
+                   },
+                   {
+                       "id":  "east",
+                       "ko":  "동유럽 뉴스",
+                       "en":  "Eastern Europe"
+                   }
+               ],
     "categories":  [
                        {
                            "id":  "industry",
@@ -69,9 +81,9 @@ window.MAJOR_NEWS={
                                     ]
                        },
                        {
-                           "id":  "korea",
-                           "ko":  "한국-동유럽",
-                           "en":  "Korea \u0026 Eastern Europe",
+                           "id":  "other",
+                           "ko":  "기타",
+                           "en":  "Other",
                            "subs":  [
 
                                     ]
@@ -82,8 +94,9 @@ window.MAJOR_NEWS={
                       "id":  "hungary-new-gov-battery-regulation-korean-firms-fined-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "헝가리"
                                     ],
@@ -122,7 +135,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-trade-chief-hungary-battery-esg-declaration-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "economy",
                       "sub":  "",
                       "countries":  [
                                         "헝가리"
@@ -166,8 +180,9 @@ window.MAJOR_NEWS={
                       "id":  "samsung-sdi-hungary-bmw-gen6-46-series-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "헝가리"
                                     ],
@@ -205,8 +220,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-chunmoo-cgr080-third-executive-local-plant",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -250,7 +266,8 @@ window.MAJOR_NEWS={
                       "id":  "north-korean-pows-transferred-to-south-korea-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "우크라이나"
@@ -289,7 +306,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-central-europe-air-routes-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "society",
                       "sub":  "",
                       "countries":  [
                                         "헝가리",
@@ -334,7 +352,8 @@ window.MAJOR_NEWS={
                       "id":  "ukraine-fm-sybiha-seoul-visit-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "우크라이나"
@@ -373,8 +392,9 @@ window.MAJOR_NEWS={
                       "id":  "ecopro-debrecen-cathode-mass-production-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "헝가리"
                                     ],
@@ -412,8 +432,9 @@ window.MAJOR_NEWS={
                       "id":  "czechia-dukovany-eu-fsr-review-closed",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "체코"
                                     ],
@@ -451,8 +472,9 @@ window.MAJOR_NEWS={
                       "id":  "estonia-chunmoo-contracts-2025-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "에스토니아"
                                     ],
@@ -495,8 +517,9 @@ window.MAJOR_NEWS={
                       "id":  "romania-ifv-lynx-over-redback",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "루마니아"
                                     ],
@@ -535,8 +558,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-k2pl-local-production-agreements",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -579,8 +603,9 @@ window.MAJOR_NEWS={
                       "id":  "lges-wroclaw-ess-first-shipment-46-series-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -623,8 +648,9 @@ window.MAJOR_NEWS={
                       "id":  "czechia-dukovany-concept-design-temelin",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "체코"
                                     ],
@@ -662,6 +688,7 @@ window.MAJOR_NEWS={
                       "id":  "hu-tisza-wins-election",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -698,7 +725,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-poland-comprehensive-strategic-partnership-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "폴란드"
@@ -737,8 +765,9 @@ window.MAJOR_NEWS={
                       "id":  "ukraine-korea-high-speed-rail-feasibility-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "infra",
                       "countries":  [
                                         "우크라이나",
                                         "폴란드"
@@ -777,8 +806,9 @@ window.MAJOR_NEWS={
                       "id":  "hyundai-mobis-kecskemet-chassis-module-plant-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "헝가리"
                                     ],
@@ -816,8 +846,9 @@ window.MAJOR_NEWS={
                       "id":  "samsung-sdi-god-permit-ruling-toxic-exposure-scandal-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "헝가리"
                                     ],
@@ -860,8 +891,9 @@ window.MAJOR_NEWS={
                       "id":  "romania-hanwha-k9-plant-groundbreaking",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "루마니아"
                                     ],
@@ -899,8 +931,9 @@ window.MAJOR_NEWS={
                       "id":  "hyundai-nosovice-five-millionth-electrification-2026",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "체코"
                                     ],
@@ -933,8 +966,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-fa50pl-delivery-delay-2027",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -977,6 +1011,7 @@ window.MAJOR_NEWS={
                       "id":  "bg-joins-euro",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "economy",
                       "sub":  "",
                       "countries":  [
@@ -1012,6 +1047,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-nuclear-state-aid",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "energy",
                       "countries":  [
@@ -1042,8 +1078,9 @@ window.MAJOR_NEWS={
                       "id":  "kumho-tire-opole-poland-first-europe-plant",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -1086,8 +1123,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-orka-submarine-saab-hanwha-ocean",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -1125,6 +1163,7 @@ window.MAJOR_NEWS={
                       "id":  "cz-ano-wins-election",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -1160,7 +1199,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-czech-lee-pavel-first-summit-2025",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "체코"
@@ -1194,8 +1234,9 @@ window.MAJOR_NEWS={
                       "id":  "ukraine-kuleba-seoul-edcf-electric-trains",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "infra",
                       "countries":  [
                                         "우크라이나"
                                     ],
@@ -1238,6 +1279,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-safe-defence-loans",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "defense",
                       "countries":  [
@@ -1276,8 +1318,9 @@ window.MAJOR_NEWS={
                       "id":  "kr-sk-kia-ev4-production",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "슬로바키아"
                                     ],
@@ -1309,8 +1352,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-patnow-khnp-withdrawal-2025",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "폴란드",
                                         "슬로베니아"
@@ -1354,8 +1398,9 @@ window.MAJOR_NEWS={
                       "id":  "pl-k2-second-contract",
                       "status":  "published",
                       "featured":  true,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -1394,6 +1439,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-intel-cancels-plant",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "tech",
                       "countries":  [
@@ -1425,8 +1471,9 @@ window.MAJOR_NEWS={
                       "id":  "cz-dukovany-khnp-contract",
                       "status":  "published",
                       "featured":  true,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "체코"
                                     ],
@@ -1464,6 +1511,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-nawrocki-president",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -1494,6 +1542,7 @@ window.MAJOR_NEWS={
                       "id":  "lt-german-permanent-brigade",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -1531,8 +1580,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-krna-cpk-high-speed-rail-mou",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "infra",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -1570,6 +1620,7 @@ window.MAJOR_NEWS={
                       "id":  "ua-us-minerals-fund",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "economy",
                       "sub":  "",
                       "countries":  [
@@ -1606,6 +1657,7 @@ window.MAJOR_NEWS={
                       "id":  "mk-kocani-nightclub-fire",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -1643,6 +1695,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-microsoft-cloud-ai",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "tech",
                       "countries":  [
@@ -1680,6 +1733,7 @@ window.MAJOR_NEWS={
                       "id":  "baltic-grid-synchronisation",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "energy",
                       "countries":  [
@@ -1718,6 +1772,7 @@ window.MAJOR_NEWS={
                       "id":  "si-go2025-capital-of-culture",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -1754,7 +1809,8 @@ window.MAJOR_NEWS={
                       "id":  "ukraine-captures-north-korean-soldiers-2025",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "우크라이나"
@@ -1793,6 +1849,7 @@ window.MAJOR_NEWS={
                       "id":  "ua-russian-gas-transit-ends",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "energy",
                       "countries":  [
@@ -1831,6 +1888,7 @@ window.MAJOR_NEWS={
                       "id":  "ro-bg-schengen-full",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "economy",
                       "sub":  "",
                       "countries":  [
@@ -1868,8 +1926,9 @@ window.MAJOR_NEWS={
                       "id":  "romania-cernavoda1-refurbishment-khnp",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "루마니아"
                                     ],
@@ -1912,6 +1971,7 @@ window.MAJOR_NEWS={
                       "id":  "ro-election-annulled",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -1948,6 +2008,7 @@ window.MAJOR_NEWS={
                       "id":  "rs-novi-sad-canopy-protests",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -1985,8 +2046,9 @@ window.MAJOR_NEWS={
                       "id":  "bulgaria-kozloduy-7-8-hyundai-ec",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "불가리아"
                                     ],
@@ -2029,6 +2091,7 @@ window.MAJOR_NEWS={
                       "id":  "md-eu-constitutional-referendum",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -2060,7 +2123,8 @@ window.MAJOR_NEWS={
                       "id":  "north-korea-troops-russia-kursk-2024",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "우크라이나"
@@ -2099,8 +2163,9 @@ window.MAJOR_NEWS={
                       "id":  "kr-sk-mobis-novaky-investment",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "auto",
                       "countries":  [
                                         "슬로바키아"
                                     ],
@@ -2131,7 +2196,8 @@ window.MAJOR_NEWS={
                       "id":  "kr-sk-strategic-partnership",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "슬로바키아"
@@ -2168,7 +2234,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-czech-prague-summit-joint-statement-2024",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "체코"
@@ -2202,6 +2269,7 @@ window.MAJOR_NEWS={
                       "id":  "storm-boris-floods",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -2240,6 +2308,7 @@ window.MAJOR_NEWS={
                       "id":  "rs-eu-critical-materials-partnership",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "economy",
                       "sub":  "",
                       "countries":  [
@@ -2272,8 +2341,9 @@ window.MAJOR_NEWS={
                       "id":  "ro-k9-howitzer",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "루마니아"
                                     ],
@@ -2310,6 +2380,7 @@ window.MAJOR_NEWS={
                       "id":  "ua-md-eu-accession-talks",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -2341,6 +2412,7 @@ window.MAJOR_NEWS={
                       "id":  "sk-fico-shooting",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -2371,8 +2443,9 @@ window.MAJOR_NEWS={
                       "id":  "pl-chunmoo-second-contract",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -2409,7 +2482,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-romania-summit-strategic-partnership-2024",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "루마니아"
@@ -2443,7 +2517,8 @@ window.MAJOR_NEWS={
                       "id":  "kr-ua-edcf-framework",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "economy",
                       "sub":  "",
                       "countries":  [
                                         "우크라이나"
@@ -2481,6 +2556,7 @@ window.MAJOR_NEWS={
                       "id":  "ba-eu-negotiations-greenlight",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -2517,6 +2593,7 @@ window.MAJOR_NEWS={
                       "id":  "hu-byd-szeged",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "auto",
                       "countries":  [
@@ -2553,6 +2630,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-tusk-government-change",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -2590,8 +2668,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-k9-second-executive-2023",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -2628,8 +2707,9 @@ window.MAJOR_NEWS={
                       "id":  "ukraine-boryspil-airport-hyundai-kac-mou",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "infra",
                       "countries":  [
                                         "우크라이나"
                                     ],
@@ -2667,6 +2747,7 @@ window.MAJOR_NEWS={
                       "id":  "ua-kakhovka-dam-disaster",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -2699,6 +2780,7 @@ window.MAJOR_NEWS={
                       "id":  "si-2023-flood-disaster",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -2730,7 +2812,8 @@ window.MAJOR_NEWS={
                       "id":  "korea-ukraine-yoon-kyiv-visit-2023",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "우크라이나"
@@ -2769,7 +2852,8 @@ window.MAJOR_NEWS={
                       "id":  "kr-si-seoul-embassy-opening",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
+                      "group":  "korea",
+                      "category":  "politics",
                       "sub":  "",
                       "countries":  [
                                         "슬로베니아"
@@ -2801,8 +2885,9 @@ window.MAJOR_NEWS={
                       "id":  "romania-cernavoda-tritium-removal-khnp",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "energy",
                       "countries":  [
                                         "루마니아"
                                     ],
@@ -2835,6 +2920,7 @@ window.MAJOR_NEWS={
                       "id":  "ro-neptun-deep-investment",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "energy",
                       "countries":  [
@@ -2867,6 +2953,7 @@ window.MAJOR_NEWS={
                       "id":  "ee-marriage-equality",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -2902,6 +2989,7 @@ window.MAJOR_NEWS={
                       "id":  "xk-schengen-visa-waiver",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -2939,6 +3027,7 @@ window.MAJOR_NEWS={
                       "id":  "lv-state-defence-service",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -2970,6 +3059,7 @@ window.MAJOR_NEWS={
                       "id":  "me-milatovic-presidential-election",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -3001,6 +3091,7 @@ window.MAJOR_NEWS={
                       "id":  "rs-xk-ohrid-normalisation",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -3033,6 +3124,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-oder-river-ecological-disaster",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -3065,6 +3157,7 @@ window.MAJOR_NEWS={
                       "id":  "hr-euro-schengen-entry",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "economy",
                       "sub":  "",
                       "countries":  [
@@ -3102,8 +3195,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-chunmoo-first-executive-2022",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -3141,6 +3235,7 @@ window.MAJOR_NEWS={
                       "id":  "by-ua-nobel-peace-civil-society",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "society",
                       "sub":  "",
                       "countries":  [
@@ -3178,6 +3273,7 @@ window.MAJOR_NEWS={
                       "id":  "pl-baltic-pipe-opening",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "energy",
                       "countries":  [
@@ -3215,6 +3311,7 @@ window.MAJOR_NEWS={
                       "id":  "al-iran-cyberattack-diplomatic-break",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -3252,8 +3349,9 @@ window.MAJOR_NEWS={
                       "id":  "poland-k2-k9-framework-first-executive-2022",
                       "status":  "published",
                       "featured":  false,
-                      "category":  "korea",
-                      "sub":  "",
+                      "group":  "korea",
+                      "category":  "industry",
+                      "sub":  "defense",
                       "countries":  [
                                         "폴란드"
                                     ],
@@ -3292,6 +3390,7 @@ window.MAJOR_NEWS={
                       "id":  "hu-catl-debrecen-investment",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "auto",
                       "countries":  [
@@ -3324,6 +3423,7 @@ window.MAJOR_NEWS={
                       "id":  "ua-black-sea-grain-initiative",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "economy",
                       "sub":  "",
                       "countries":  [
@@ -3361,6 +3461,7 @@ window.MAJOR_NEWS={
                       "id":  "al-mk-eu-talks-open",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [
@@ -3398,6 +3499,7 @@ window.MAJOR_NEWS={
                       "id":  "sk-volvo-kosice-ev-investment",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "auto",
                       "countries":  [
@@ -3435,6 +3537,7 @@ window.MAJOR_NEWS={
                       "id":  "lt-russian-gas-imports-end",
                       "status":  "published",
                       "featured":  false,
+                      "group":  "east",
                       "category":  "industry",
                       "sub":  "energy",
                       "countries":  [
@@ -3466,6 +3569,7 @@ window.MAJOR_NEWS={
                       "id":  "ua-full-scale-invasion",
                       "status":  "published",
                       "featured":  true,
+                      "group":  "east",
                       "category":  "politics",
                       "sub":  "",
                       "countries":  [

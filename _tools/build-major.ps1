@@ -13,6 +13,8 @@ $REVIEW = 'ai', 'checked'
 $dateRe = '^\d{4}-\d{2}-\d{2}$'
 $errs = New-Object Collections.Generic.List[string]
 
+$groups = @(@($data.groups) | Where-Object { $_ } | ForEach-Object { $_.id })
+if (-not $groups.Count) { $errs.Add('groups: 큰 분류(한국-동유럽/동유럽 뉴스)가 없음') }
 $cats = @{}
 foreach ($c in @($data.categories)) {
   if (-not $c.id -or -not $c.ko) { $errs.Add('category: id·ko 필요') ; continue }
@@ -33,6 +35,7 @@ foreach ($it in @($data.items)) {
   }
   if ($STATUS -notcontains $it.status) { $errs.Add("${n}: status 값 이상(draft/published/archived)") }
   if ($it.review -and $REVIEW -notcontains $it.review) { $errs.Add("${n}: review 값 이상(ai/checked)") }
+  if ($groups -notcontains $it.group) { $errs.Add("${n}: 큰 분류(group) 값 이상($($it.group))") }
   if (-not $cats.ContainsKey($it.category)) { $errs.Add("${n}: 모르는 category $($it.category)") }
   else {
     $subs = $cats[$it.category]
@@ -59,7 +62,7 @@ foreach ($it in @($data.items)) {
 if ($errs.Count) { $errs | ForEach-Object { Write-Output $_ }; Write-Output '검사 실패: data-major.js를 쓰지 않았습니다.'; exit 1 }
 
 $pub = @($data.items | Where-Object { $_.status -ne 'draft' } | Sort-Object published -Descending | ForEach-Object { $_ | Select-Object -Property * -ExcludeProperty review })
-$out = [ordered]@{ updated = $data.updated; categories = @($data.categories); items = $pub }
+$out = [ordered]@{ updated = $data.updated; groups = @($data.groups); categories = @($data.categories); items = $pub }
 $json = ConvertTo-Json $out -Depth 10
 $text = "/* 원본: _major-data/major.json (_tools/build-major.ps1 또는 _tools/news-admin.html로 생성). 직접 고치지 마세요. */`nwindow.MAJOR_NEWS=" + $json + ";`n"
 [IO.File]::WriteAllText((Join-Path $root 'assets/js/data-major.js'), $text, $utf8)

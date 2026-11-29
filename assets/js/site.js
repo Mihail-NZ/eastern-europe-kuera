@@ -1301,6 +1301,8 @@ ${countryTabs(c, id)}
    * 데일리 뉴스와 따로 저장하고, 데일리 기사에서 고른 경우 daily_ref("날짜#기사번호")로만 연결한다. */
   const MAJOR = window.MAJOR_NEWS || { categories: [], items: [] };
   const MAJOR_CATS = MAJOR.categories || [];
+  const MAJOR_GROUPS = MAJOR.groups || []; // 큰 분류: 한국-동유럽 / 동유럽 뉴스. 그 안에서 분야(categories)로 나눈다
+  const groupOf = id => MAJOR_GROUPS.find(g => g.id === id);
   const ARCHIVE_YEARS = 5; // 원문 발행 후 5년이 지나면 보관 기사로 본다(지우지 않음)
   const catOf = id => MAJOR_CATS.find(c => c.id === id);
   const subOf = (cat, id) => ((catOf(cat) || {}).subs || []).find(s => s.id === id);
@@ -1315,7 +1317,7 @@ ${countryTabs(c, id)}
   const byDate = (a, b) => b.published.localeCompare(a.published);
   const dotDate = iso => iso.replace(/-/g, '.');
   const srcName = s => (s && s.name ? s.name.split(/\s+[–-]\s+/)[0] : '');
-  const catLabel = it => [catOf(it.category), subOf(it.category, it.sub)].filter(Boolean).map(c => c.ko).join(' · ');
+  const catLabel = it => [groupOf(it.group), catOf(it.category), subOf(it.category, it.sub)].filter(Boolean).map(c => c.ko).join(' · ');
   const majorHref = id => `${ROOT}news/index.html#major/${encodeURIComponent(id)}`;
 
   /* 카드 한 장. 제목 링크가 카드 전체를 덮고, 나라 태그만 따로 누를 수 있다 */
@@ -1385,7 +1387,7 @@ ${countryTabs(c, id)}
     const pickCountry = v => (KO.includes(v) ? v : '');
     const tabFromHash = () => (/^#major/.test(location.hash) ? 'major' : 'daily');
     const st = { tab: tabFromHash(), dq: '', dc: pickCountry(qs.get('country')), dd: days.some(d => d.date === qs.get('date')) ? qs.get('date') : '', dShown: 5,
-      cat: '', sub: '', mq: '', mc: pickCountry(qs.get('country')), my: '', sort: 'key', arch: false, mShown: 12 };
+      grp: '', cat: '', sub: '', mq: '', mc: pickCountry(qs.get('country')), my: '', sort: 'key', arch: false, mShown: 12 };
     const TABS = [['daily', '데일리 뉴스', `${days.length}일`], ['major', '최근 5개년 주요 뉴스', `${majors.filter(it => !isArchived(it)).length}건`]];
     const sel = (f, label) => `<label><span>${label}</span><select data-f="${f}"></select></label>`;
     main.innerHTML = `
@@ -1410,7 +1412,8 @@ ${countryTabs(c, id)}
   </section>
 
   <section id="np-major" class="news-panel" role="tabpanel" aria-labelledby="nt-major" hidden>
-    <p class="np-lead">최근 5년간 동유럽의 흐름을 바꾼 사건을 분야별로 정리했습니다.</p>
+    <p class="np-lead">최근 5년간 동유럽의 흐름을 바꾼 사건을 ‘한국-동유럽’과 ‘동유럽 뉴스’로 나누고, 그 안에서 분야별로 정리했습니다.</p>
+    <div class="mj-groups" role="group" aria-label="큰 분류"></div>
     <div class="chip-row mj-cats" role="group" aria-label="분야"></div>
     <div class="chip-row mj-subs" role="group" aria-label="산업 세부 분야" hidden></div>
     <form class="nf-bar" role="search" onsubmit="return false">
@@ -1425,7 +1428,7 @@ ${countryTabs(c, id)}
     <div class="nf-more"></div>
     <aside class="mj-criteria">
       <h2>선정 기준</h2>
-      <p>원문 발행일 기준 오늘부터 거슬러 최근 5년 안의 기사 가운데 나라나 지역 전체의 방향을 바꾼 사건, 산업·경제 구조의 변화, 외교·안보·통상의 전환점, 오래 참고할 만한 사회·문화 변화를 고릅니다. 국제·현지 언론과 정부·국제기구·기업의 원문 자료를 함께 참고하며, 기업 발표의 계획과 실제 완료를 구분합니다. 같은 사건을 다룬 여러 보도와 후속 진행은 한 항목에 모읍니다. 한국 정부·기업·기관이 직접 당사자인 소식은 ‘한국-동유럽’으로 분류하고 다른 분야에 중복 등록하지 않습니다. 5년이 지난 기사는 지우지 않고 보관 기사로 옮깁니다.</p>
+      <p>원문 발행일 기준 오늘부터 거슬러 최근 5년 안의 기사 가운데 나라나 지역 전체의 방향을 바꾼 사건, 산업·경제 구조의 변화, 외교·안보·통상의 전환점, 오래 참고할 만한 사회·문화 변화를 고릅니다. 국제·현지 언론과 정부·국제기구·기업의 원문 자료를 함께 참고하며, 기업 발표의 계획과 실제 완료를 구분합니다. 같은 사건을 다룬 여러 보도와 후속 진행은 한 항목에 모읍니다. 한국 정부·기업·기관이 직접 당사자인 소식은 ‘한국-동유럽’, 그 밖의 소식은 ‘동유럽 뉴스’로 나누고, 두 분류 모두 산업·정치·외교·경제·통상·사회·문화·기타 분야로 정리합니다. 한 기사는 한 분류, 한 분야에만 등록합니다. 5년이 지난 기사는 지우지 않고 보관 기사로 옮깁니다.</p>
     </aside>
   </section>
 </div>`;
@@ -1471,8 +1474,13 @@ ${countryTabs(c, id)}
     /* 주요 뉴스 */
     const inArch = it => st.arch || !isArchived(it);
     const catBtn = (attr, id, label, n, on) => `<button type="button" ${attr}="${id}" aria-pressed="${on}">${esc(label)} <span class="n">${n}</span></button>`;
-    function drawCats(pool) {
-      $('.mj-cats').innerHTML = catBtn('data-cat', '', '전체', pool.length, !st.cat) +
+    function drawCats(all) {
+      // 큰 분류 → 분야 → (산업만) 세부 분야. 분야 다섯 개는 기사가 없어도 항상 보인다
+      $('.mj-groups').innerHTML = catBtn('data-grp', '', '전체', all.length, !st.grp) +
+        MAJOR_GROUPS.map(g => catBtn('data-grp', g.id, g.ko, all.filter(it => it.group === g.id).length, st.grp === g.id)).join('');
+      const pool = all.filter(it => !st.grp || it.group === st.grp);
+      const grp = groupOf(st.grp);
+      $('.mj-cats').innerHTML = catBtn('data-cat', '', grp ? `${grp.ko} 전체` : '분야 전체', pool.length, !st.cat) +
         MAJOR_CATS.map(c => catBtn('data-cat', c.id, c.ko, pool.filter(it => it.category === c.id).length, st.cat === c.id)).join('');
       const cat = catOf(st.cat), subs = (cat && cat.subs) || [];
       const sp = pool.filter(it => it.category === st.cat);
@@ -1489,7 +1497,7 @@ ${countryTabs(c, id)}
         (!st.mc || (it.countries || []).includes(st.mc)) && (!st.my || it.published.startsWith(st.my)) &&
         has([it.title, it.summary, it.why, (it.points || []).join(' '), (it.tags || []).join(' '), (it.countries || []).join(' '), catLabel(it)].join(' '), st.mq));
       drawCats(base);
-      const list = base.filter(it => (!st.cat || it.category === st.cat) && (!st.sub || it.sub === st.sub))
+      const list = base.filter(it => (!st.grp || it.group === st.grp) && (!st.cat || it.category === st.cat) && (!st.sub || it.sub === st.sub))
         .sort(st.sort === 'date' ? byDate : byKey);
       pM.querySelector('.nf-count').textContent = list.length ? `${list.length}건` : '';
       pM.querySelector('.mj-list').innerHTML = list.slice(0, st.mShown).map(majorCard).join('');
@@ -1535,14 +1543,15 @@ ${countryTabs(c, id)}
       pD.querySelectorAll('[data-f]').forEach(el => { el.value = ''; }); drawDaily();
     });
     pM.querySelector('.nf-reset').addEventListener('click', () => {
-      Object.assign(st, { cat: '', sub: '', mq: '', mc: '', my: '', sort: 'key', arch: false, mShown: 12 });
+      Object.assign(st, { grp: '', cat: '', sub: '', mq: '', mc: '', my: '', sort: 'key', arch: false, mShown: 12 });
       pM.querySelectorAll('[data-f]').forEach(el => { if (el.type === 'checkbox') el.checked = false; else el.value = el.dataset.f === 'sort' ? 'key' : ''; });
       drawMajor();
     });
     pD.querySelector('.nf-more').addEventListener('click', e => { if (e.target.closest('.more-btn')) { st.dShown += 5; drawDaily(); } });
     pM.querySelector('.nf-more').addEventListener('click', e => { if (e.target.closest('.more-btn')) { st.mShown += 12; drawMajor(); } });
     pM.addEventListener('click', e => {
-      const c = e.target.closest('[data-cat]'), s = e.target.closest('[data-sub]');
+      const g = e.target.closest('[data-grp]'), c = e.target.closest('[data-cat]'), s = e.target.closest('[data-sub]');
+      if (g) { st.grp = g.dataset.grp; st.cat = ''; st.sub = ''; st.mShown = 12; drawMajor(); }
       if (c) { st.cat = c.dataset.cat; st.sub = ''; st.mShown = 12; drawMajor(); }
       if (s) { st.sub = s.dataset.sub; st.mShown = 12; drawMajor(); }
     });

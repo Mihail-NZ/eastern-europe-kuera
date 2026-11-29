@@ -88,7 +88,7 @@ const STATUS_KO = { draft: '비공개(초안)', published: '게시', archived: '
 const today = () => new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 let dir = null, D = { updated: '', categories: [], items: [] }, DAYS = [], tab = 'list', editing = null, editIsNew = false, dirty = false;
-const F = { q: '', status: '', review: '', cat: '' };
+const F = { q: '', status: '', review: '', grp: '', cat: '' };
 const $ = s => document.querySelector(s);
 const msg = t => { $('#msg').textContent = t; };
 function setDirty(v) { dirty = v; $('#save').disabled = !dir || !v; if (v) msg('저장하지 않은 변경이 있습니다.'); }
@@ -114,7 +114,8 @@ async function readDays() {
 }
 
 const catOf = id => D.categories.find(c => c.id === id);
-const catLabel = it => [catOf(it.category), ((catOf(it.category) || {}).subs || []).find(s => s.id === it.sub)].filter(Boolean).map(c => c.ko).join(' · ');
+const groupOf = id => (D.groups || []).find(g => g.id === id);
+const catLabel = it => [groupOf(it.group), catOf(it.category), ((catOf(it.category) || {}).subs || []).find(s => s.id === it.sub)].filter(Boolean).map(c => c.ko).join(' · ');
 
 /* 검사: _tools/build-major.ps1과 같은 규칙 */
 function validate() {
@@ -136,6 +137,7 @@ function validate() {
     }
     if (!STATUS.includes(it.status)) errs.push(`${n}: status 값 이상(draft/published/archived)`);
     if (it.review && !REVIEW.includes(it.review)) errs.push(`${n}: review 값 이상(ai/checked)`);
+    if (!groupOf(it.group)) errs.push(`${n}: 큰 분류(group) 값 이상(${it.group})`);
     if (!cats[it.category]) errs.push(`${n}: 모르는 category ${it.category}`);
     else {
       const subs = cats[it.category];
@@ -165,7 +167,7 @@ function validate() {
 function buildJs() {
   const pub = D.items.filter(it => it.status !== 'draft').sort((a, b) => b.published.localeCompare(a.published))
     .map(it => { const o = Object.assign({}, it); delete o.review; return o; });
-  const out = { updated: D.updated, categories: D.categories, items: pub };
+  const out = { updated: D.updated, groups: D.groups || [], categories: D.categories, items: pub };
   return `/* 원본: _major-data/major.json (_tools/build-major.ps1 또는 _tools/news-admin.html로 생성). 직접 고치지 마세요. */\nwindow.MAJOR_NEWS=${JSON.stringify(out, null, 1)};\n`;
 }
 function showChecks() {
@@ -200,7 +202,7 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
 function blankItem(from) {
   const t = today();
   return Object.assign({ id: `major-${t}-${D.items.filter(i => i.id.startsWith(`major-${t}`)).length + 1}`, status: 'draft', featured: false, review: 'ai',
-    category: D.categories[0] ? D.categories[0].id : '', sub: '', countries: [], tags: [], title: '', summary: '', points: [], why: '',
+    group: 'east', category: D.categories[0] ? D.categories[0].id : '', sub: '', countries: [], tags: [], title: '', summary: '', points: [], why: '',
     published: '', added: t, sources: [{ name: '', url: '', lang: 'EN' }] }, from || {});
 }
 
@@ -212,13 +214,14 @@ function render() {
 
 /* ---- 기사 목록·검수 ---- */
 function renderList() {
-  const list = D.items.filter(it => (!F.status || it.status === F.status) && (!F.review || (it.review || 'ai') === F.review) && (!F.cat || it.category === F.cat) &&
+  const list = D.items.filter(it => (!F.status || it.status === F.status) && (!F.review || (it.review || 'ai') === F.review) && (!F.grp || it.group === F.grp) && (!F.cat || it.category === F.cat) &&
     (!F.q || [it.title, it.summary, (it.countries || []).join(' '), (it.tags || []).join(' ')].join(' ').toLowerCase().includes(F.q.toLowerCase())))
     .sort((a, b) => b.published.localeCompare(a.published));
   $('#view').innerHTML = `<div class="bar">
     <input id="f-q" placeholder="검색" value="${esc(F.q)}">
     <select id="f-status"><option value="">상태 전체</option>${STATUS.map(s => `<option value="${s}"${F.status === s ? ' selected' : ''}>${STATUS_KO[s]}</option>`).join('')}</select>
     <select id="f-review"><option value="">검토 전체</option>${REVIEW.map(s => `<option value="${s}"${F.review === s ? ' selected' : ''}>${REVIEW_KO[s]}</option>`).join('')}</select>
+    <select id="f-grp"><option value="">큰 분류 전체</option>${(D.groups || []).map(g => `<option value="${g.id}"${F.grp === g.id ? ' selected' : ''}>${esc(g.ko)}</option>`).join('')}</select>
     <select id="f-cat"><option value="">분야 전체</option>${D.categories.map(c => `<option value="${c.id}"${F.cat === c.id ? ' selected' : ''}>${esc(c.ko)}</option>`).join('')}</select>
     <span class="muted">${list.length}건</span>
     <button id="new" class="primary" style="margin-left:auto">새 기사</button></div>
@@ -235,7 +238,7 @@ function renderList() {
       ${(it.review || 'ai') !== 'checked' ? '<button data-a="ok">확인 완료</button>' : ''}
       <button data-a="del">삭제</button></div></td></tr>`).join('')}</tbody></table>` : '<p class="empty">조건에 맞는 기사가 없습니다.</p>'}`;
   $('#f-q').oninput = e => { F.q = e.target.value; renderList(); $('#f-q').focus(); $('#f-q').setSelectionRange(F.q.length, F.q.length); };
-  ['status', 'review', 'cat'].forEach(k => { $(`#f-${k}`).onchange = e => { F[k] = e.target.value; renderList(); }; });
+  ['status', 'review', 'grp', 'cat'].forEach(k => { $(`#f-${k}`).onchange = e => { F[k] = e.target.value; renderList(); }; });
   $('#new').onclick = () => { editing = blankItem(); editIsNew = true; tab = 'edit'; render(); };
   $('#view').querySelectorAll('.acts button').forEach(b => b.onclick = () => {
     const id = b.parentNode.dataset.id, it = D.items.find(x => x.id === id), a = b.dataset.a;
@@ -254,9 +257,10 @@ function renderList() {
 function renderEdit() {
   const it = editing, cat = catOf(it.category), subs = (cat && cat.subs) || [];
   $('#view').innerHTML = `<h2>${editIsNew ? '새 기사' : '기사 수정'}</h2>
-  <p class="muted">실제로 열어 확인한 기사만 등록하세요. 요약은 원문을 옮기지 말고 직접 짧게 씁니다. 원문 발행일(기사 날짜)과 등록일(오늘)을 구분합니다. 같은 사건의 재보도·후속 보도는 기존 기사에 합치세요. 한국이 직접 당사자인 소식은 ‘한국-동유럽’으로 분류하며 다른 분야에 복제하지 않습니다.</p>
+  <p class="muted">실제로 열어 확인한 기사만 등록하세요. 요약은 원문을 옮기지 말고 직접 짧게 씁니다. 원문 발행일(기사 날짜)과 등록일(오늘)을 구분합니다. 같은 사건의 재보도·후속 보도는 기존 기사에 합치세요. 한국 정부·기업·기관이 직접 당사자인 소식은 큰 분류를 ‘한국-동유럽’, 그 밖은 ‘동유럽 뉴스’로 고르고, 그 안에서 분야를 하나만 고릅니다.</p>
   <div class="grid">
     <label>기사 ID (영문·숫자·하이픈)<input data-k="id" value="${esc(it.id)}"></label>
+    <label>큰 분류<select data-k="group">${(D.groups || []).map(g => `<option value="${g.id}"${it.group === g.id ? ' selected' : ''}>${esc(g.ko)}</option>`).join('')}</select></label>
     <label>분야<select data-k="category">${D.categories.map(c => `<option value="${c.id}"${it.category === c.id ? ' selected' : ''}>${esc(c.ko)}</option>`).join('')}</select></label>
     <label>세부 분야${subs.length ? `<select data-k="sub"><option value="">선택</option>${subs.map(s => `<option value="${s.id}"${it.sub === s.id ? ' selected' : ''}>${esc(s.ko)}</option>`).join('')}</select>` : '<input value="없음" disabled>'}</label>
     <label class="wide">제목<input data-k="title" value="${esc(it.title)}"></label>
