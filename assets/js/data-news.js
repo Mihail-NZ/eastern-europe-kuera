@@ -1,6 +1,244 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-03",
+        "home": [
+            0,
+            1,
+            4
+        ],
+        "overview": "러시아가 12월 2일 키이우를 제트 드론으로 낮 시간에 공격해 사망자가 10명으로 늘었고, 12월 3일에는 키이우 쇼핑센터가 피격돼 최소 4명이 숨졌습니다. 폴란드가 제안한 우크라이나 상공 러시아 미사일 요격안이 나토 외무장관 회의에서 논의됐으나 동맹 내 합의는 없었습니다. 러시아는 알바니아 항구에서 우크라이나가 선박을 공격했다고 주장하며 알바니아 대사를 불러들였고, 알바니아는 이를 부인했습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "러시아, 키이우 이틀 연속 낮 공습…12/2 사망 10명, 12/3 쇼핑센터 피격",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-02 ~ 12-03",
+                "points": [
+                    "키이우인디펜던트에 따르면 12월 2일 러시아가 제트 드론 35기로 키이우를 낮에 공격해 최소 10명이 숨지고 59명이 다쳤습니다. 9층 주거건물에 화재가 났고 독일 대사관도 피해를 입었습니다. 젤렌스키 대통령은 한때 사망자를 8명으로 밝혔고 이후 집계가 늘었습니다.",
+                    "12월 3일 오전 키이우 오볼론 구역의 쇼핑센터가 피격돼 최소 4명이 숨지고 26명이 다쳤습니다. 클리치코 시장이 밝힌 수치이며, 건물은 헤로이프 드니프라 지하철역 바로 위에 있어 역이 폐쇄됐습니다. 현지 기자들은 당시 공습경보가 없었다고 전했습니다.",
+                    "같은 12월 2일 하르키우 버스터미널 공습으로 6명이 숨졌고, 자포리자에서는 글라이드 폭탄으로 사망자가 나왔습니다(보도마다 4명 또는 5명).",
+                    "우크라이나 의회 예산위원장은 러시아의 인프라 파괴로 19억 달러의 재정 부족이 생겼다고 경고했고, 미 의원 38명은 트럼프 대통령에게 위트코프 특사를 협상에서 빼라고 요구했습니다."
+                ],
+                "why": "민간 다중이용시설을 노린 낮 공습이 계속돼 겨울철 민간 피해와 방공 부족이 커지고 있으며, 재정 압박과 미국 협상단을 둘러싼 논란도 겹쳤습니다. 사상자 수는 계속 바뀔 수 있습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Russia strikes shopping center in Kyiv, at least 4 dead",
+                        "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones",
+                        "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Ukraine faces $1.9 billion shortfall",
+                        "url": "https://kyivindependent.com/ukraine-faces-1-9-billion-shortfall-as-russian-destruction-hammers-infrastructure/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – 38 US lawmakers tell Trump to remove Witkoff from Ukraine peace talks",
+                        "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "폴란드의 우크라이나 상공 러시아 미사일 요격 제안, 나토 외무장관 회의서 논의…합의는 아직",
+                "countries": [
+                    "폴란드"
+                ],
+                "period": "2026-11-23 ~ 12-03",
+                "points": [
+                    "키이우인디펜던트에 따르면 폴란드는 11월 23일 나토 대사회의에서 우크라이나 상공에서 러시아 미사일을 요격하는 방안을 제기했고, 11월 25일에는 2027년 초까지 동부 국경 비행금지구역을 설정하고 대응 규칙을 유연화하겠다고 밝혔습니다.",
+                    "12월 2일 브뤼셀 회의에서 루비오 미 국무장관은 우크라이나와 사전 조율만 된다면 논란이 될 이유를 모르겠다고 했고, 핀란드와 아이슬란드 외무장관은 열린 입장을 보였습니다. 뤼터 나토 사무총장은 32개 동맹국 사이에 합의가 아직 없다고 말했습니다.",
+                    "LRT에 따르면 리투아니아 외무장관도 같은 방안을 검토하자고 촉구했습니다. 지난달 러시아 Kh-101 순항미사일 3기가 폴란드 남동부에 떨어졌는데 나토가 막지 못했다는 배경이 제시됐습니다.",
+                    "시코르스키 외무장관은 키이우의 요청이 있으면 우크라이나 상공에서 미사일을 격추하는 것이 자위권 행사가 될 수 있다고 말했습니다."
+                ],
+                "why": "폴란드가 나토의 교전 규칙 변화를 공식 의제로 올렸지만, 러시아와의 직접 충돌 우려로 합의까지는 거리가 있습니다. 미국이 반대하지 않는 신호를 보낸 점이 변수입니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Rubio signals openness to intercepting Russian missiles over Ukraine",
+                        "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "LRT – Lithuania urges NATO to consider shooting down Russian missiles in west Ukraine",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3132253/lithuania-urges-nato-to-consider-shooting-down-russian-missiles-in-west-ukraine",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Notes from Poland – Poland would aid neighbours under attack even if NATO did not act, says defence minister",
+                        "url": "https://notesfrompoland.com/2026/12/02/poland-would-aid-neighbours-under-attack-even-if-nato-did-not-act-says-defence-minister/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "리투아니아 교사 노조 합의 없이 파업 종료…라트비아는 기술적 예산으로 2027년 시작",
+                "countries": [
+                    "리투아니아",
+                    "라트비아"
+                ],
+                "period": "2026-12-02 ~ 12-03",
+                "points": [
+                    "LRT에 따르면 리투아니아 교사 노조가 12월 3일 정부와 합의에 이르지 못한 채 파업을 끝냈습니다. 같은 매체는 12월 2일 정부가 국방 재원용으로 정유사에 33% 횡재세를 제안했다고 전했습니다.",
+                    "LSM에 따르면 라트비아는 정식 예산이 확정되지 않아 2027년을 기술적 예산으로 시작하게 됩니다. 의회는 연료 소비세 인하 연장을 부결했습니다.",
+                    "라트비아는 12월 2일 러시아 국경을 당분간 닫지 않기로 했다고 LSM이 보도했습니다. 에스토니아가 육로 검문소를 닫은 것과 대조적입니다.",
+                    "ERR은 에스토니아에서 방위업체 Threod Systems에 대한 두 번째 공격 시도가 있었고, 11월 소비자물가가 4.3% 올랐다고 전했습니다."
+                ],
+                "why": "발트 3국이 안보 비용 확보와 예산 갈등을 동시에 겪고 있고, 러시아 국경 대응도 나라마다 갈립니다. 일부 항목은 헤드라인 수준 확인입니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "LRT – Lithuanian teachers end strike without reaching agreement with government",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3133073/lithuanian-teachers-end-strike-without-reaching-agreement-with-government",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "LRT – Lithuania proposes 33% windfall tax on oil companies to fund defence",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3132099/lithuania-proposes-33-windfall-tax-on-oil-companies-to-fund-defence",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "LSM – Latvia will begin 2027 on a technical budget",
+                        "url": "https://eng.lsm.lv/article/economy/economy/03.12.2026-latvia-will-begin-2027-on-a-technical-budget.a674530/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "LSM – Latvia will not close Russian border for now",
+                        "url": "https://eng.lsm.lv/article/economy/transport/02.12.2026-latvia-will-not-close-russian-border-for-now.a674366/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "스릅스카 의회, 보스니아 헌재 외국인 판사 3명에 30일 내 사임 요구…세르비아 엑스포 인도 연기",
+                "countries": [
+                    "보스니아 헤르체고비나",
+                    "세르비아"
+                ],
+                "period": "2026-12-02 ~ 12-03",
+                "points": [
+                    "발칸인사이트에 따르면 스릅스카 공화국 의회가 12월 2일 긴급절차로 찬성 64, 반대 2로 헌법재판소 외국인 판사 3명에게 30일 내 사임을 요구하는 결정을 채택했습니다. 의회에는 판사를 해임할 권한이 없습니다.",
+                    "의회는 기한 후에도 판사들이 스릅스카 관련 사건을 심리하면 데이턴 협정의 계약적 균형을 해치는 것이라며 중재와 협정 일부 정지를 거론했습니다. 보스니아 하원의원 즈비즈디치는 헌법상 권한이 없는 행위라고 비판했습니다.",
+                    "발칸인사이트는 12월 3일 세르비아 정권 교체 국면에서 2027 베오그라드 엑스포 파빌리온 인도가 연기됐다고 전했습니다. 개막은 2027년 5월 15일 예정이며 지금까지 약 14억 유로가 국가예산에서 지출됐다는 경제학자 추정이 인용됐습니다."
+                ],
+                "why": "보스니아에서는 데이턴 체제를 둘러싼 갈등이 다시 커졌고, 세르비아에서는 새 다수 세력이 대형 국책사업의 운명을 결정해야 합니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Republika Srpska Assembly Calls on Foreign Judges to Resign from Bosnia's Constitutional Court",
+                        "url": "https://balkaninsight.com/2026/12/02/republika-srpska-assembly-calls-on-foreign-judges-to-resign-from-bosnias-constitutional-court/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – Serbia's Change of Power Casts Doubt on Belgrade EXPO 2027",
+                        "url": "https://balkaninsight.com/2026/12/03/serbias-change-of-power-casts-doubt-on-belgrade-expo-2027/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "N1 – Republika Srpska Assembly demands resignation of foreign judges",
+                        "url": "https://n1info.ba/english/news/republika-srpska-assembly-demands-resignation-of-foreign-judges-from-bosnias-constitutional-court-within-30-days/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "러시아, 알바니아 항구발 우크라이나 선박 공격 주장하며 알바니아 대사 소환…알바니아 부인",
+                "countries": [
+                    "알바니아",
+                    "불가리아"
+                ],
+                "period": "2026-12-02 ~ 12-03",
+                "points": [
+                    "키이우인디펜던트에 따르면 러시아 외무부는 12월 2일 알바니아와 리비아 대사를 불렀습니다. 11월 22일 리비아 벵가지 인근에서 러시아 선박을 노린 공격이 알바니아 항구를 출발한 우크라이나군에 의해 이뤄졌다는 주장입니다.",
+                    "알바니아 외무부는 관여 사실을 부인하고 주장을 뒷받침할 검증 가능한 증거가 없으며 자국 영토가 사용된 적이 없다고 밝혔습니다.",
+                    "젤렌스키 대통령은 11월 23일 우크라이나군과 보안국이 해상 드론 7대로 코르벳함 1척 격침과 Ka-27 헬기 파괴 등을 달성했다고 밝혔습니다. 러시아가 주장한 알바니아 발진 여부는 우크라이나가 확인한 바 없습니다.",
+                    "BTA에 따르면 라마 알바니아 총리가 12월 2일 소피아를 방문했고, 불가리아는 알바니아의 EU 가입 노력에 대한 지지를 재확인했습니다. 불가리아에서는 소피아 난방공사 문제가 계속 쟁점입니다."
+                ],
+                "why": "러시아가 발칸 나토 회원국을 우크라이나 전쟁의 당사자로 지목하려는 외교적 압박으로 읽힐 수 있어, 알바니아에 대한 추가 조치 여부가 관건입니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Russia claims Ukraine attacked ships from Albanian ports, summons ambassadors",
+                        "url": "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "BTA – Bulgaria reaffirms support for Albania's EU membership ambitions",
+                        "url": "https://www.bta.bg/en/news/bulgaria/1259714-bulgaria-reaffirms-support-for-albania-s-eu-membership-ambitions",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "BTA – Defence ministry to begin assisting Sofia's heating repairs on Friday",
+                        "url": "https://www.bta.bg/en/news/bulgaria/1259887-defence-ministry-to-begin-assisting-sofia-s-heating-repairs-on-friday",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "불가리아 대통령 부쿠레슈티 방문…흑해 해양안보 허브 조기 가동 논의",
+                "countries": [
+                    "루마니아"
+                ],
+                "period": "2026-12-02",
+                "points": [
+                    "BTA에 따르면 이오토바 불가리아 대통령이 12월 2일 단 루마니아 대통령 초청으로 부쿠레슈티를 방문해 흑해 안보와 나토 동익 안보를 논의했습니다. 재선 후 첫 공식 해외 방문입니다.",
+                    "니쿠셔르 단 대통령은 바르나와 콘스탄차에 짓는 흑해 해양안보 허브의 권한 배분 양해각서가 연말까지 서명될 것으로 예상된다고 밝혔습니다. 폰 데어 라이엔 집행위원장이 11월 초 발표한 6,000만 유로 재원도 논의됐습니다.",
+                    "RRI는 부쿠레슈티가 방위·안보·회복력 은행(DSRB) 남부 지역 사무소를 유치할 예정이라고 전했습니다. 양국 총리 회담은 12월 중순 예정입니다."
+                ],
+                "why": "최근 흑해 상선 공격을 계기로 불가리아와 루마니아가 EU 재원을 활용한 공동 해양안보 체계를 서두르고 있으나 양해각서는 아직 서명 전입니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "BTA – Bulgarian president discusses Black Sea security with Romanian counterpart, PM",
+                        "url": "https://www.bta.bg/en/news/balkans/1259698-bulgarian-president-discusses-black-sea-security-with-romanian-counterpart-pm-i",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "RRI – Bank for Defense, Security, and Resilience",
+                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/bank-for-defense-security-and-resilience-id1089640.html",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "나토에 우크라이나 상공 러시아 미사일 요격 방안을 제기해 12/2 외무장관 회의서 논의, 연정 소수정당 대표가 2027 총선 단독 출마를 선언(12/2).",
+            "체코": "수입 닭고기·달걀 검사 강화, 프라하 주택 16만 5천 채 계획, 올해 대림절 방문객 약 80만 명 예상(12/3, Expats.cz 헤드라인).",
+            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 사라예보-브라티슬라바 직항 노선 개설(12/3, N1)이 확인됨.",
+            "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. Telex 접속이 막혀 확인하지 못함.",
+            "에스토니아": "방위업체 Threod Systems 두 번째 공격 시도, 11월 소비자물가 4.3% 상승, 오베레 오일셰일 발전소 가동 중단(ERR).",
+            "라트비아": "2027년 기술적 예산으로 시작, 연료 소비세 인하 연장 부결(12/3), 러시아 국경은 당분간 닫지 않기로 결정(12/2, LSM).",
+            "리투아니아": "교사 노조 파업 종료, 정유사 33% 횡재세 제안, 나토에 우크라이나 서부 미사일 요격 검토 촉구(12/2, LRT).",
+            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속이 막혀(403) 확인하지 못함.",
+            "크로아티아": "크로아티아항공 손실이 1억 유로에 이를 수 있다는 보도, 국내선이 2027년 1월 1일 사라질 수 있다는 보도(Total Croatia News 헤드라인), 몬테네그로가 국경 문제 미해결 시 중재를 추진(12/2).",
+            "세르비아": "정권 교체 국면에서 베오그라드 엑스포 2027 파빌리온 인도 연기(12/3), 의회 유럽통합위원장 선출(12/2).",
+            "보스니아 헤르체고비나": "스릅스카 의회가 헌재 외국인 판사 3명에게 30일 내 사임 요구(12/2), 임시 고위대표가 개혁과 국가재산 문제 해결 촉구.",
+            "몬테네그로": "국경·코토르만·해양 경계 문제를 크로아티아와 한꺼번에 합의하자고 제안하고 안 되면 중재 추진(12/2, 발칸인사이트).",
+            "코소보": "2030 지중해 경기 개최 준비 지연과 내부 갈등 우려(12/3), 문화유산법을 둘러싼 세르비아 정교회 유적 논란 지속.",
+            "알바니아": "러시아가 알바니아 항구발 우크라이나 선박 공격을 주장하며 대사 소환, 알바니아는 부인(12/2). 라마 총리 소피아 방문(12/2).",
+            "북마케도니아": "최근 48시간 내 주요 보도 확인되지 않음. 직전 브리핑의 불가리아와의 소수자 권리 대화 이후 새 전개는 확인되지 않음.",
+            "불가리아": "소피아 난방 위기 속 국방부가 12/5 금요일부터 보수 지원, 사회당이 시·국가 공동 소유 제안, 이오토바 대통령 루마니아 방문(12/2).",
+            "우크라이나": "키이우 낮 공습 사망 10명(12/2), 쇼핑센터 피격 사망 4명(12/3), 19억 달러 재정 부족 경고, 미 의원 38명이 위트코프 배제 요구.",
+            "벨라루스": "최근 48시간 내 새 주요 보도 확인되지 않음. 리투아니아가 벨라루스와 실무급 협의는 열되 정치 대화는 하지 않겠다는 입장을 밝힘(12/2, LRT).",
+            "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 이번에 조회한 매체에서 몰도바 신규 기사가 확인되지 않음.",
+            "루마니아": "이오토바 불가리아 대통령 방문과 흑해 해양안보 허브 논의(12/2), 부쿠레슈티에 방위·안보·회복력 은행 남부 지역 사무소 유치 예정."
+        },
+        "note": "작성 기준: 2026-12-03 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, Radio Romania International(헤드라인만), LSM, LRT, ERR, BTA, European Western Balkans, Expats.cz, Total Croatia News, N1 첫 화면을 확인했습니다. 키이우 공습, 알바니아 대사 소환, 나토 요격 논의, 스릅스카 결정, 엑스포 연기, 불가리아·루마니아 회담은 본문을 열어 확인했고 나머지는 헤드라인 수준입니다. Sloveniatimes와 Telex English는 403으로 접속하지 못했고 연합뉴스·KOTRA 첫 화면은 직접 조회하지 않았습니다. 한국 관련 검색(폴란드 방산, 체코 원전, 헝가리 배터리, 우크라이나 재건, 북한군, 한화·현대로템·한수원 영문 검색)에서는 최근 2~3일 내 확인된 신규 사건이 없었습니다. 참고로 10월 29일 한수원이 체코 두코바니 시공사 컨소시엄과 협상을 끝냈다는 보도, 11월 헝가리의 삼성SDI·SK온 환경 과징금 보도가 있었으나 이번 기간 밖이라 반영하지 않았습니다. 하르키우와 자포리자 사망자 수는 매체마다 달라 범위로 적었습니다. 키이우 사상자 수는 계속 바뀔 수 있습니다."
+    },
+    {
         "date": "2026-12-02",
         "home": [
             0,
@@ -6284,250 +6522,5 @@ window.NEWS_DATA=[
             "루마니아": "몰도바와 군사 파트너십 체결, 1~9월 재정적자 GDP 대비 3.81%, 남부·남동부 폭우 피해(11/3, RRI)."
         },
         "note": "이 브리핑은 서비스 장애로 빠졌던 2026-11-03자 브리핑을 2026-11-11에 소급 작성한 것입니다. 노츠프롬폴란드와 발칸인사이트는 날짜별 목록 페이지에서 11월 3일 기사를 찾아 본문을 열었고, 신화통신, EWB, RRI, LRT, lvportals, Interfax-Ukraine 기사도 열어 확인했습니다. 체코, 슬로바키아, 헝가리, 슬로베니아, 크로아티아, 에스토니아, 불가리아, 벨라루스는 11월 3일 당일 기사를 직접 확인하지 못해 배경 동향이나 검색 결과 요약으로 대신했으며, 슬로바키아 연정 과반 상실은 2차 요약 기사(FrontPages.EU 경유 Euractiv 보도)에 근거해 수치가 엇갈립니다. 벨라루스 단신은 본문을 열지 못했고 Sloveniatimes는 403 오류였습니다. Wayback Machine, Kyiv Independent, ERR, BTA는 열지 못했거나 11월 3일 기사를 찾지 못했으며 Expats.cz, Total Croatia News, Telex, N1, 한국 언론, KOTRA는 대상 날짜 기사를 확인하지 못했습니다. 우크라이나 공습 기사는 신화통신 한 곳 기준이라 사망자 수 등은 다른 매체로 교차 확인하지 못했습니다. 11월 3일 이후 사건은 반영하지 않았습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체(라트비아어 기사 포함)."
-    },
-    {
-        "date": "2026-11-02",
-        "home": [
-            4,
-            0,
-            1
-        ],
-        "overview": "불가리아 대선 결선에서 러시아와의 관계 재설정을 내건 요토바 대통령 직무대행이 57.6%로 당선됐습니다. 우크라이나에서는 젤렌스키 대통령이 튀르키예에서 푸틴과 만날 준비가 돼 있다고 밝혔고, 공습경보 시스템이 해킹당해 가짜 핵·화학 경보가 울렸습니다. 폴란드는 헌법재판소 지도부를 둘러싼 대통령과 의회 선출 판사들의 대립이 깊어지고 있습니다. 라트비아에서는 드론으로 보이는 물체가 동부 국경 영공에 들어왔고, 루마니아 북동부에도 다시 드론이 진입했습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "젤렌스키 “튀르키예에서 푸틴과 만날 준비”…공습경보 시스템 해킹, 빈니차 기숙사 인근 드론 공격",
-                "countries": [
-                    "우크라이나"
-                ],
-                "period": "2026-11-01 ~ 11-02",
-                "points": [
-                    "키이우인디펜던트에 따르면 젤렌스키 대통령은 CNN 튀르크 인터뷰(11월 1일 공개)에서 푸틴과의 정상회담이 필수적이며 튀르키예가 현실적인 중재자가 될 수 있다고 말했습니다. 11월 중 아부다비에서 우크라이나·러시아·미국 실무 협상이 예정돼 있으며, 에너지·해상 부분 휴전과 포로 교환이 논의될 것이라고 밝혔습니다.",
-                    "젤렌스키 대통령은 점령지를 러시아 영토로 공식 인정하지 않겠다고 했고, 휴전은 현재 전선을 기준으로 해야 한다고 말했습니다.",
-                    "11월 1일 밤 우크라이나 공습경보 시스템이 해킹돼 핵·화학 공격과 시가전을 알리는 가짜 경보가 발송됐고, 경보 앱은 일시 중단됐다가 약 1시간 뒤 정상화됐습니다. 몇 시간 뒤 러시아의 경보 시스템도 해킹돼 가짜 핵 발사 메시지가 나갔다고 러시아 당국이 확인했습니다.",
-                    "11월 1일 빈니차주 코자틴 지역 직업학교 기숙사(국내 피란민 거주) 인근에 러시아 드론이 떨어져 13세 소녀를 포함해 2명이 숨지고 5세 어린이 3명 등 6명이 다쳤습니다."
-                ],
-                "why": "정상회담 의사 표명과 아부다비 실무 협상 예고로 협상 일정이 구체화되는 가운데, 민간 시설 공격과 사이버 공격이 이어지고 있습니다. 아부다비 협상에서 에너지·해상 부분 휴전이 합의될지가 다음 확인 지점입니다.",
-                "korea": "에너지·해상 부분 휴전 논의가 진전되면 흑해 물류와 에너지 설비 복구 수요에 영향을 줄 수 있어, 현지 진출 기업은 협상 결과를 지켜볼 필요가 있습니다.",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Zelensky says he's ready to meet Putin in Turkey",
-                        "url": "https://kyivindependent.com/zelensky-says-hes-ready-to-meet-putin-in-turkey/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Ukraine's air raid alert system hacked, Russian system targeted hours later",
-                        "url": "https://kyivindependent.com/ukraines-air-raid-alert-system-hacked-air-force-says-as-false-nuclear-chemical-warnings-sound/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Russian drone strike near school dormitory kills 13-year-old in Vinnytsia Oblast",
-                        "url": "https://kyivindependent.com/russian-drone-strike-near-school-dormitory-kills-13-year-old-in-vinnytsia-oblast-injures-more-children/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "폴란드 헌법재판소 두 지도부 대립 심화…대통령, 세네갈 방문 단축하고 재판소 진입 지원",
-                "countries": [
-                    "폴란드"
-                ],
-                "period": "2026-10-30 ~ 11-02",
-                "points": [
-                    "발칸인사이트에 따르면 현 의회가 선출했지만 나브로츠키 대통령이 취임을 막아온 판사 5명이 금요일 안나 코르빈-피오트로프스카를 헌법재판소장 직무대행으로 선언하고, 기존 재판소장 시비엥치코프스키와 부소장의 직무를 정지했습니다.",
-                    "기존 지도부는 이를 거부했고, 주레크 법무장관은 두 사람의 법관 면책특권 박탈을 추진했습니다.",
-                    "나브로츠키 대통령은 세네갈 국빈 방문을 단축하고 토요일 새벽 재판소에 도착해 부소장의 건물 진입을 도왔으며, 경찰이 배치됐습니다. 베니스위원회는 10월 대통령이 임명 권한으로 정당하게 선출된 판사를 막을 수 없다고 결론 내렸습니다.",
-                    "코르빈-피오트로프스카는 11월 3일 2027년 재판소 예산 승인을 위한 전체회의를 소집했으며, 그 결과는 불확실합니다."
-                ],
-                "why": "헌법재판소에 사실상 두 개의 지도부가 맞서면서 2027년 총선을 앞두고 대통령과 정부의 법치 대립이 제도 마비로 번지고 있습니다. 11월 3일 전체회의가 다음 분기점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Balkan Insight – Poland's Rule-of-Law Crisis Deepens as Rival Judges Claim Control of Top Court",
-                        "url": "https://balkaninsight.com/2026/11/02/polands-rule-of-law-crisis-deepens-as-rival-judges-claim-control-of-top-court/rd/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Notes from Poland – Polish president in physical confrontation with judges amid power struggle at constitutional court",
-                        "url": "https://notesfrompoland.com/2026/10/31/polish-president-in-physical-confrontation-with-judges-amid-power-struggle-at-constitutional-court/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "라트비아 동부 국경 영공에 의심 비행체 진입…에스토니아는 러시아 국적자 추방",
-                "countries": [
-                    "라트비아",
-                    "에스토니아"
-                ],
-                "period": "2026-11-01 ~ 11-02",
-                "points": [
-                    "키이우인디펜던트에 따르면 라트비아군은 11월 1일 드론으로 보이는 비행체가 남동부 국경 도시 크라슬라바·루자 인근 영공에 잠시 들어왔다고 밝혔습니다. 상황은 1시간 안에 끝났고, 라트비아는 요격 드론을 투입했다가 러시아·벨라루스 영공 진입을 피하려 자폭시켰습니다. 비행체의 출처는 확인되지 않았습니다.",
-                    "LSM에 따르면 라트비아는 11월 2일 동부 국경에 이동식 감시 장비를 보냈고, 11월 1일에는 처음으로 유엔 안보리 의장국을 맡았습니다.",
-                    "ERR에 따르면 에스토니아 보안경찰(KAPO)은 러시아 정보기관과 연계된 러시아 국적자를 위협 활동 방지를 이유로 추방했습니다. 이 인물은 2022~2024년 ERR 러시아어 라디오에서 일했습니다.",
-                    "ERR은 에스토니아 사회민주당 위원회가 요나탄 브세비오프의 총리 도전을 지지했다고 전했습니다."
-                ],
-                "why": "10월 리투아니아·루마니아에 이어 라트비아에서도 국경 영공 침범이 발생해 발트 국가들의 방공·국경 감시 강화가 이어지고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – 'Suspicious object' enters Latvian airspace near Belarus, Russia border",
-                        "url": "https://kyivindependent.com/suspicious-object-enters-latvian-airspace-near-belarus-russia-border/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LSM – Latvia sends 'mobile surveillance device' to eastern border",
-                        "url": "https://eng.lsm.lv/article/society/defence/02.11.2026-latvia-sends-mobile-surveillance-device-to-eastern-border.a670167/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LSM – Latvia takes charge of the United Nations Security Council for first time",
-                        "url": "https://eng.lsm.lv/article/politics/diplomacy/01.11.2026-latvia-takes-charge-of-the-united-nations-security-council-for-first-time.a670070/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "ERR – Russian citizen expelled to 'prevent activities' that 'threaten' Estonia",
-                        "url": "https://news.err.ee/1610183218/russian-citizen-expelled-to-prevent-activities-that-threaten-estonia",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "ERR – Social Democrats council endorses Jonatan Vseviov's prime minister bid",
-                        "url": "https://news.err.ee/1610182819/social-democrats-council-endorses-jonatan-vseviov-s-prime-minister-bid",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "미국, 보스니아 선거 승자들에 신속한 정부 구성 촉구…크로아티아 대통령 “EU가 초국가 지향”",
-                "countries": [
-                    "보스니아 헤르체고비나",
-                    "크로아티아"
-                ],
-                "period": "2026-10-31 ~ 11-02",
-                "points": [
-                    "N1은 10월 31일 미국이 보스니아 선거 승자들에게 신속히 행동해 유권자의 선택이 옳았음을 증명하라고 촉구했다고 보도했습니다(제목 기준).",
-                    "같은 날 N1은 미국 상원의원 머피가 트럼프 행정부가 사실상 도디크 쪽으로 기울었다고 비판했다고 전했습니다(제목 기준).",
-                    "Total Croatia News에 따르면 밀라노비치 크로아티아 대통령은 11월 2일 EU가 초국가가 되려 한다고 비판했습니다.",
-                    "크로아티아에서는 도로 이용자에 대한 새 규정 시행이 예고됐고, 자그레브-마드리드 직항이 이번 겨울에도 유지됩니다."
-                ],
-                "why": "보스니아는 선거 이후 정부 구성 국면에서 미국의 대(對)도디크 정책이 논쟁거리가 되고 있습니다. 세부 내용은 기사 본문을 확인하지 못했습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "N1 – US urges Bosnia's election winners to act swiftly and prove voters right",
-                        "url": "https://n1info.ba/english/news/us-urges-bosnias-election-winners-to-act-swiftly-and-prove-voters-right/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "N1 – Murphy: Trump administration has de facto tilted towards Dodik",
-                        "url": "https://n1info.ba/english/news/murphy-trump-administration-has-de-facto-tilted-towards-dodik/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Total Croatia News – Zoran Milanović Accuses EU of Wanting to be a Superstate",
-                        "url": "https://total-croatia-news.com/news/milanovic-eu-superstate/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "불가리아 대선 결선, 요토바 57.6%로 당선…“러시아와 관계 재설정” 공약",
-                "countries": [
-                    "불가리아"
-                ],
-                "period": "2026-11-01 ~ 11-02",
-                "points": [
-                    "BTA에 따르면 개표 100% 기준 일리아나 요토바·키릴 발체프 후보가 57.6%(109만 3,852표)를 얻어 안드레이 구로프·게오르기 칸데프 후보(39.5%, 75만 251표)를 이겼습니다. ‘지지 후보 없음’은 5만 6,080표였습니다.",
-                    "발칸인사이트에 따르면 투표율은 29.1%로 1차 투표(22.98%)보다 올랐습니다. 요토바는 ‘평화의 대통령’을 내세워 러시아에 대한 균형 잡힌 태도와 우크라이나 추가 군사지원에 대한 회의론을 밝혔으며, 10월 30일에는 러시아를 적국으로 보지 않는다고 말했습니다.",
-                    "요토바는 라데프 총리가 이끄는 정부의 지지를 받아 대통령직과 정부의 노선이 일치하게 됐습니다. 부통령 당선인 발체프는 BTA 사장이어서 언론 자유 문제도 제기됐습니다.",
-                    "해외 투표에서는 구로프 측이 56.36%로 앞섰고, EU 집행위원장과 외국 정상들이 당선을 축하했습니다."
-                ],
-                "why": "EU·NATO 회원국인 불가리아에서 러시아와의 관계 재설정을 내건 대통령이 정부와 같은 노선으로 당선돼, 흑해 안보와 대우크라이나 지원 정책 변화 여부가 주목됩니다.",
-                "korea": "현대건설이 참여하는 코즐로두이 원전 신규 건설 등 에너지 사업이 있는 만큼, 새 대통령 아래 에너지·대외 정책 방향을 지켜볼 필요가 있습니다.",
-                "sources": [
-                    {
-                        "name": "BTA – Based on 100% of Tally Sheets, Iotova Wins Presidential Runoff with 57.6%, Gurov Receives 39.5%",
-                        "url": "https://www.bta.bg/en/news/bulgaria/1237996-based-on-100-of-tally-sheets-iotova-wins-presidential-runoff-with-57-6-gurov",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Balkan Insight – Bulgaria's Presidential Election Winner Pledges Reset with Russia",
-                        "url": "https://balkaninsight.com/2026/11/02/bulgarias-presidential-election-winner-pledges-reset-with-russia/bi/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "BTA – Gurov-Kandev Win 56.36% of Votes Abroad, Iotova-Valchev 41.43%",
-                        "url": "https://www.bta.bg/en/bg-world/1237973-gurov-kandev-win-56-36-of-votes-abroad-iotova-valchev-41-43-based-on-100-of",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "루마니아 북동부에 다시 드론 진입…여론조사 78% “나라 잘못된 방향”, 연료 위기 상태 2월까지 연장",
-                "countries": [
-                    "루마니아",
-                    "몰도바"
-                ],
-                "period": "2026-10-31 ~ 11-01",
-                "points": [
-                    "RRI에 따르면 10월 31일 밤 이아시주 영공이 폐쇄되고 에인트호번발 항공편이 회항했습니다. 국방부는 몰도바 국경 10km 지점에서 움직이는 비행 목표물을 탐지했고, 이어 몰도바 방향에서 새 목표물이 영공에 들어왔다고 밝혔습니다. 11월 1일에도 드론 2기가 북동부 영공에 들어와 6개 군에 경보가 발송됐습니다.",
-                    "RRI가 전한 아방가르드 여론조사(10월 21~26일)에서 78%가 루마니아가 잘못된 방향으로 가고 있다고 답했고, 정당 지지율은 AUR 35%, PSD 26%, PNL 15%, USR 10%였습니다.",
-                    "정부는 연료 위기 상태를 2월 1일까지 3개월 연장해 표준 경유 소비세 인하를 유지하기로 했습니다. 11월 1일부터 EU 밖에서 들어오는 150유로 미만 소포에 개당 3유로와 품목당 2유로의 새 세금이 적용됩니다.",
-                    "RRI 주간 정리에 따르면 니쿨레스쿠 신임 총리는 첫 해외 방문지로 키시너우를 찾아 토판 몰도바 총리와 인프라·에너지 공동 사업과 유럽 통합을 논의했습니다."
-                ],
-                "why": "몰도바 방향에서 드론 진입이 반복되며 루마니아의 영공 방어 부담이 커지고 있고, 국내에서는 극우 AUR이 지지율 선두를 유지하고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "RRI – October 31, 2026 (UPDATE)",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/october-31-2026-update-id1077997.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – November 1, 2026",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-1-2026-id1078109.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – October 31, 2026",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/october-31-2026-id1077902.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – The Week in Review 26–30.10.2026",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/the-week-in-review/the-week-in-review-26-30-10-2026-id1077610.html",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "헌법재판소에 두 지도부가 맞서는 가운데 11월 3일 직무대행 측 전체회의 예정, 이민자 체류허가 수년 대기 문제(11/2, 발칸인사이트).",
-            "체코": "중앙은행이 11월 5일 기준금리를 3.75%에서 4%로 올릴 것으로 예상, 2027년 1월 최저임금 2만 4,900코루나로 인상(11/2, Expats.cz).",
-            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 지난주 슬로바키아 장관의 모스크바 방문이 언급됐음.",
-            "헝가리": "유럽의회 법치 조사단장 윌메스가 보고서가 대체로 긍정적일 것이라고 전망(11/2, Telex). KOTRA는 헝가리 유로 도입 과제로 GDP 대비 7.5% 재정적자를 지적(게재일 미확인).",
-            "에스토니아": "보안경찰이 러시아 정보기관 연계 러시아 국적자 추방, 사회민주당이 브세비오프 총리 도전 지지(11/1~2, ERR).",
-            "라트비아": "드론으로 보이는 비행체가 크라슬라바·루자 인근 영공에 진입(11/1), 처음으로 유엔 안보리 의장국 수임(11/1, LSM·Kyiv Independent).",
-            "리투아니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 3분기 경제 1% 위축과 미국의 벨라루스 칼륨 항만 재개방 압박 보도(10/30, LRT).",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속 오류(403)로 읽지 못했음.",
-            "크로아티아": "밀라노비치 대통령이 EU가 초국가가 되려 한다고 비판, 도로 이용 새 규정 시행 예고(11/2, Total Croatia News).",
-            "세르비아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 브르나비치 대통령 직무대행이 12월 27일까지 대선 공고 예정(10/30, BTA).",
-            "보스니아 헤르체고비나": "미국이 선거 승자들에 신속한 행동 촉구, 머피 상원의원은 트럼프 행정부가 도디크 쪽으로 기울었다고 비판(10/31, N1).",
-            "몬테네그로": "에너지공동체 관계자가 플레블랴 석탄발전소 개보수에도 EU 환경 기준 충족을 입증해야 한다고 밝힘(11/2, 발칸인사이트).",
-            "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 프리슈티나에서 반파시즘 전시가 독일 밖 첫 개최(11/2, 발칸인사이트 문화 기사).",
-            "알바니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 시위 현장 경찰 보너스 논란(10/29).",
-            "북마케도니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 마르타 코스 집행위원이 11월 4일 2026 확대 패키지 발표 예정(EWB 10/30).",
-            "불가리아": "대선 결선에서 요토바 57.6%로 당선, 투표율 29.1%, 세계은행은 가구 19%가 난방비를 감당 못 한다고 발표(11/2, BTA·발칸인사이트).",
-            "우크라이나": "젤렌스키가 튀르키예에서 푸틴과 만날 준비 표명, 공습경보 시스템 해킹, 빈니차 기숙사 인근 드론 공격으로 2명 사망(11/1~2, Kyiv Independent).",
-            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 올레시키 대피민을 태운 비행기 4대가 벨라루스에 착륙(10/31, Kyiv Independent).",
-            "몰도바": "루마니아 국방부가 몰도바 방향에서 영공에 들어온 비행 목표물을 탐지(10/31), 니쿨레스쿠 루마니아 총리가 첫 해외 방문으로 키시너우 방문(RRI).",
-            "루마니아": "북동부에 다시 드론 2기 진입(11/1), 여론조사 78% 잘못된 방향 응답, 연료 위기 상태 2월 1일까지 연장(10/31~11/1, RRI)."
-        },
-        "note": "작성 기준: 2026-11-02 저녁(한국시간). Kyiv Independent, Radio Romania International, LSM, LRT, ERR, Notes from Poland, Balkan Insight, BTA, European Western Balkans, Expats.cz, Total Croatia News, Telex, N1, KOTRA 해외시장뉴스 첫 화면을 확인했고, 우크라이나·폴란드·불가리아·라트비아 주요 기사는 본문을 열어 수치를 확인했습니다. Sloveniatimes는 접속 오류(403)로 읽지 못했고 한국 언론은 조회하지 않았습니다. LRT 첫 화면은 11월 2일 기사가 보이지 않아 갱신이 늦었을 수 있으며, ERR 기사 날짜 일부는 사진 경로 등으로 추정했습니다. N1·Total Croatia News 기사는 제목·요약 기준입니다. KOTRA 헝가리 기사는 게재일을 확인하지 못했습니다. 슬로바키아·리투아니아·슬로베니아·세르비아·코소보·알바니아·북마케도니아·벨라루스는 새 주요 보도가 확인되지 않아 배경 동향으로 대신했습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];

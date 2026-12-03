@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-03",
+  "home": [0, 1, 4],
+  "overview": "러시아가 12월 2일 키이우를 제트 드론으로 낮 시간에 공격해 사망자가 10명으로 늘었고, 12월 3일에는 키이우 쇼핑센터가 피격돼 최소 4명이 숨졌습니다. 폴란드가 제안한 우크라이나 상공 러시아 미사일 요격안이 나토 외무장관 회의에서 논의됐으나 동맹 내 합의는 없었습니다. 러시아는 알바니아 항구에서 우크라이나가 선박을 공격했다고 주장하며 알바니아 대사를 불러들였고, 알바니아는 이를 부인했습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "러시아, 키이우 이틀 연속 낮 공습…12/2 사망 10명, 12/3 쇼핑센터 피격",
+      "countries": ["우크라이나"],
+      "period": "2026-12-02 ~ 12-03",
+      "points": [
+        "키이우인디펜던트에 따르면 12월 2일 러시아가 제트 드론 35기로 키이우를 낮에 공격해 최소 10명이 숨지고 59명이 다쳤습니다. 9층 주거건물에 화재가 났고 독일 대사관도 피해를 입었습니다. 젤렌스키 대통령은 한때 사망자를 8명으로 밝혔고 이후 집계가 늘었습니다.",
+        "12월 3일 오전 키이우 오볼론 구역의 쇼핑센터가 피격돼 최소 4명이 숨지고 26명이 다쳤습니다. 클리치코 시장이 밝힌 수치이며, 건물은 헤로이프 드니프라 지하철역 바로 위에 있어 역이 폐쇄됐습니다. 현지 기자들은 당시 공습경보가 없었다고 전했습니다.",
+        "같은 12월 2일 하르키우 버스터미널 공습으로 6명이 숨졌고, 자포리자에서는 글라이드 폭탄으로 사망자가 나왔습니다(보도마다 4명 또는 5명).",
+        "우크라이나 의회 예산위원장은 러시아의 인프라 파괴로 19억 달러의 재정 부족이 생겼다고 경고했고, 미 의원 38명은 트럼프 대통령에게 위트코프 특사를 협상에서 빼라고 요구했습니다."
+      ],
+      "why": "민간 다중이용시설을 노린 낮 공습이 계속돼 겨울철 민간 피해와 방공 부족이 커지고 있으며, 재정 압박과 미국 협상단을 둘러싼 논란도 겹쳤습니다. 사상자 수는 계속 바뀔 수 있습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Russia strikes shopping center in Kyiv, at least 4 dead", "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/", "lang": "EN" },
+        { "name": "Kyiv Independent – Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones", "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/", "lang": "EN" },
+        { "name": "Kyiv Independent – Ukraine faces $1.9 billion shortfall", "url": "https://kyivindependent.com/ukraine-faces-1-9-billion-shortfall-as-russian-destruction-hammers-infrastructure/", "lang": "EN" },
+        { "name": "Kyiv Independent – 38 US lawmakers tell Trump to remove Witkoff from Ukraine peace talks", "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "폴란드의 우크라이나 상공 러시아 미사일 요격 제안, 나토 외무장관 회의서 논의…합의는 아직",
+      "countries": ["폴란드"],
+      "period": "2026-11-23 ~ 12-03",
+      "points": [
+        "키이우인디펜던트에 따르면 폴란드는 11월 23일 나토 대사회의에서 우크라이나 상공에서 러시아 미사일을 요격하는 방안을 제기했고, 11월 25일에는 2027년 초까지 동부 국경 비행금지구역을 설정하고 대응 규칙을 유연화하겠다고 밝혔습니다.",
+        "12월 2일 브뤼셀 회의에서 루비오 미 국무장관은 우크라이나와 사전 조율만 된다면 논란이 될 이유를 모르겠다고 했고, 핀란드와 아이슬란드 외무장관은 열린 입장을 보였습니다. 뤼터 나토 사무총장은 32개 동맹국 사이에 합의가 아직 없다고 말했습니다.",
+        "LRT에 따르면 리투아니아 외무장관도 같은 방안을 검토하자고 촉구했습니다. 지난달 러시아 Kh-101 순항미사일 3기가 폴란드 남동부에 떨어졌는데 나토가 막지 못했다는 배경이 제시됐습니다.",
+        "시코르스키 외무장관은 키이우의 요청이 있으면 우크라이나 상공에서 미사일을 격추하는 것이 자위권 행사가 될 수 있다고 말했습니다."
+      ],
+      "why": "폴란드가 나토의 교전 규칙 변화를 공식 의제로 올렸지만, 러시아와의 직접 충돌 우려로 합의까지는 거리가 있습니다. 미국이 반대하지 않는 신호를 보낸 점이 변수입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Rubio signals openness to intercepting Russian missiles over Ukraine", "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/", "lang": "EN" },
+        { "name": "LRT – Lithuania urges NATO to consider shooting down Russian missiles in west Ukraine", "url": "https://www.lrt.lt/en/news-in-english/19/3132253/lithuania-urges-nato-to-consider-shooting-down-russian-missiles-in-west-ukraine", "lang": "EN" },
+        { "name": "Notes from Poland – Poland would aid neighbours under attack even if NATO did not act, says defence minister", "url": "https://notesfrompoland.com/2026/12/02/poland-would-aid-neighbours-under-attack-even-if-nato-did-not-act-says-defence-minister/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "리투아니아 교사 노조 합의 없이 파업 종료…라트비아는 기술적 예산으로 2027년 시작",
+      "countries": ["리투아니아", "라트비아"],
+      "period": "2026-12-02 ~ 12-03",
+      "points": [
+        "LRT에 따르면 리투아니아 교사 노조가 12월 3일 정부와 합의에 이르지 못한 채 파업을 끝냈습니다. 같은 매체는 12월 2일 정부가 국방 재원용으로 정유사에 33% 횡재세를 제안했다고 전했습니다.",
+        "LSM에 따르면 라트비아는 정식 예산이 확정되지 않아 2027년을 기술적 예산으로 시작하게 됩니다. 의회는 연료 소비세 인하 연장을 부결했습니다.",
+        "라트비아는 12월 2일 러시아 국경을 당분간 닫지 않기로 했다고 LSM이 보도했습니다. 에스토니아가 육로 검문소를 닫은 것과 대조적입니다.",
+        "ERR은 에스토니아에서 방위업체 Threod Systems에 대한 두 번째 공격 시도가 있었고, 11월 소비자물가가 4.3% 올랐다고 전했습니다."
+      ],
+      "why": "발트 3국이 안보 비용 확보와 예산 갈등을 동시에 겪고 있고, 러시아 국경 대응도 나라마다 갈립니다. 일부 항목은 헤드라인 수준 확인입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "LRT – Lithuanian teachers end strike without reaching agreement with government", "url": "https://www.lrt.lt/en/news-in-english/19/3133073/lithuanian-teachers-end-strike-without-reaching-agreement-with-government", "lang": "EN" },
+        { "name": "LRT – Lithuania proposes 33% windfall tax on oil companies to fund defence", "url": "https://www.lrt.lt/en/news-in-english/19/3132099/lithuania-proposes-33-windfall-tax-on-oil-companies-to-fund-defence", "lang": "EN" },
+        { "name": "LSM – Latvia will begin 2027 on a technical budget", "url": "https://eng.lsm.lv/article/economy/economy/03.12.2026-latvia-will-begin-2027-on-a-technical-budget.a674530/", "lang": "EN" },
+        { "name": "LSM – Latvia will not close Russian border for now", "url": "https://eng.lsm.lv/article/economy/transport/02.12.2026-latvia-will-not-close-russian-border-for-now.a674366/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "스릅스카 의회, 보스니아 헌재 외국인 판사 3명에 30일 내 사임 요구…세르비아 엑스포 인도 연기",
+      "countries": ["보스니아 헤르체고비나", "세르비아"],
+      "period": "2026-12-02 ~ 12-03",
+      "points": [
+        "발칸인사이트에 따르면 스릅스카 공화국 의회가 12월 2일 긴급절차로 찬성 64, 반대 2로 헌법재판소 외국인 판사 3명에게 30일 내 사임을 요구하는 결정을 채택했습니다. 의회에는 판사를 해임할 권한이 없습니다.",
+        "의회는 기한 후에도 판사들이 스릅스카 관련 사건을 심리하면 데이턴 협정의 계약적 균형을 해치는 것이라며 중재와 협정 일부 정지를 거론했습니다. 보스니아 하원의원 즈비즈디치는 헌법상 권한이 없는 행위라고 비판했습니다.",
+        "발칸인사이트는 12월 3일 세르비아 정권 교체 국면에서 2027 베오그라드 엑스포 파빌리온 인도가 연기됐다고 전했습니다. 개막은 2027년 5월 15일 예정이며 지금까지 약 14억 유로가 국가예산에서 지출됐다는 경제학자 추정이 인용됐습니다."
+      ],
+      "why": "보스니아에서는 데이턴 체제를 둘러싼 갈등이 다시 커졌고, 세르비아에서는 새 다수 세력이 대형 국책사업의 운명을 결정해야 합니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Republika Srpska Assembly Calls on Foreign Judges to Resign from Bosnia's Constitutional Court", "url": "https://balkaninsight.com/2026/12/02/republika-srpska-assembly-calls-on-foreign-judges-to-resign-from-bosnias-constitutional-court/bi/", "lang": "EN" },
+        { "name": "Balkan Insight – Serbia's Change of Power Casts Doubt on Belgrade EXPO 2027", "url": "https://balkaninsight.com/2026/12/03/serbias-change-of-power-casts-doubt-on-belgrade-expo-2027/bi/", "lang": "EN" },
+        { "name": "N1 – Republika Srpska Assembly demands resignation of foreign judges", "url": "https://n1info.ba/english/news/republika-srpska-assembly-demands-resignation-of-foreign-judges-from-bosnias-constitutional-court-within-30-days/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "러시아, 알바니아 항구발 우크라이나 선박 공격 주장하며 알바니아 대사 소환…알바니아 부인",
+      "countries": ["알바니아", "불가리아"],
+      "period": "2026-12-02 ~ 12-03",
+      "points": [
+        "키이우인디펜던트에 따르면 러시아 외무부는 12월 2일 알바니아와 리비아 대사를 불렀습니다. 11월 22일 리비아 벵가지 인근에서 러시아 선박을 노린 공격이 알바니아 항구를 출발한 우크라이나군에 의해 이뤄졌다는 주장입니다.",
+        "알바니아 외무부는 관여 사실을 부인하고 주장을 뒷받침할 검증 가능한 증거가 없으며 자국 영토가 사용된 적이 없다고 밝혔습니다.",
+        "젤렌스키 대통령은 11월 23일 우크라이나군과 보안국이 해상 드론 7대로 코르벳함 1척 격침과 Ka-27 헬기 파괴 등을 달성했다고 밝혔습니다. 러시아가 주장한 알바니아 발진 여부는 우크라이나가 확인한 바 없습니다.",
+        "BTA에 따르면 라마 알바니아 총리가 12월 2일 소피아를 방문했고, 불가리아는 알바니아의 EU 가입 노력에 대한 지지를 재확인했습니다. 불가리아에서는 소피아 난방공사 문제가 계속 쟁점입니다."
+      ],
+      "why": "러시아가 발칸 나토 회원국을 우크라이나 전쟁의 당사자로 지목하려는 외교적 압박으로 읽힐 수 있어, 알바니아에 대한 추가 조치 여부가 관건입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Russia claims Ukraine attacked ships from Albanian ports, summons ambassadors", "url": "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/", "lang": "EN" },
+        { "name": "BTA – Bulgaria reaffirms support for Albania's EU membership ambitions", "url": "https://www.bta.bg/en/news/bulgaria/1259714-bulgaria-reaffirms-support-for-albania-s-eu-membership-ambitions", "lang": "EN" },
+        { "name": "BTA – Defence ministry to begin assisting Sofia's heating repairs on Friday", "url": "https://www.bta.bg/en/news/bulgaria/1259887-defence-ministry-to-begin-assisting-sofia-s-heating-repairs-on-friday", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "불가리아 대통령 부쿠레슈티 방문…흑해 해양안보 허브 조기 가동 논의",
+      "countries": ["루마니아"],
+      "period": "2026-12-02",
+      "points": [
+        "BTA에 따르면 이오토바 불가리아 대통령이 12월 2일 단 루마니아 대통령 초청으로 부쿠레슈티를 방문해 흑해 안보와 나토 동익 안보를 논의했습니다. 재선 후 첫 공식 해외 방문입니다.",
+        "니쿠셔르 단 대통령은 바르나와 콘스탄차에 짓는 흑해 해양안보 허브의 권한 배분 양해각서가 연말까지 서명될 것으로 예상된다고 밝혔습니다. 폰 데어 라이엔 집행위원장이 11월 초 발표한 6,000만 유로 재원도 논의됐습니다.",
+        "RRI는 부쿠레슈티가 방위·안보·회복력 은행(DSRB) 남부 지역 사무소를 유치할 예정이라고 전했습니다. 양국 총리 회담은 12월 중순 예정입니다."
+      ],
+      "why": "최근 흑해 상선 공격을 계기로 불가리아와 루마니아가 EU 재원을 활용한 공동 해양안보 체계를 서두르고 있으나 양해각서는 아직 서명 전입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "BTA – Bulgarian president discusses Black Sea security with Romanian counterpart, PM", "url": "https://www.bta.bg/en/news/balkans/1259698-bulgarian-president-discusses-black-sea-security-with-romanian-counterpart-pm-i", "lang": "EN" },
+        { "name": "RRI – Bank for Defense, Security, and Resilience", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/bank-for-defense-security-and-resilience-id1089640.html", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "나토에 우크라이나 상공 러시아 미사일 요격 방안을 제기해 12/2 외무장관 회의서 논의, 연정 소수정당 대표가 2027 총선 단독 출마를 선언(12/2).",
+    "체코": "수입 닭고기·달걀 검사 강화, 프라하 주택 16만 5천 채 계획, 올해 대림절 방문객 약 80만 명 예상(12/3, Expats.cz 헤드라인).",
+    "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 사라예보-브라티슬라바 직항 노선 개설(12/3, N1)이 확인됨.",
+    "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. Telex 접속이 막혀 확인하지 못함.",
+    "에스토니아": "방위업체 Threod Systems 두 번째 공격 시도, 11월 소비자물가 4.3% 상승, 오베레 오일셰일 발전소 가동 중단(ERR).",
+    "라트비아": "2027년 기술적 예산으로 시작, 연료 소비세 인하 연장 부결(12/3), 러시아 국경은 당분간 닫지 않기로 결정(12/2, LSM).",
+    "리투아니아": "교사 노조 파업 종료, 정유사 33% 횡재세 제안, 나토에 우크라이나 서부 미사일 요격 검토 촉구(12/2, LRT).",
+    "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속이 막혀(403) 확인하지 못함.",
+    "크로아티아": "크로아티아항공 손실이 1억 유로에 이를 수 있다는 보도, 국내선이 2027년 1월 1일 사라질 수 있다는 보도(Total Croatia News 헤드라인), 몬테네그로가 국경 문제 미해결 시 중재를 추진(12/2).",
+    "세르비아": "정권 교체 국면에서 베오그라드 엑스포 2027 파빌리온 인도 연기(12/3), 의회 유럽통합위원장 선출(12/2).",
+    "보스니아 헤르체고비나": "스릅스카 의회가 헌재 외국인 판사 3명에게 30일 내 사임 요구(12/2), 임시 고위대표가 개혁과 국가재산 문제 해결 촉구.",
+    "몬테네그로": "국경·코토르만·해양 경계 문제를 크로아티아와 한꺼번에 합의하자고 제안하고 안 되면 중재 추진(12/2, 발칸인사이트).",
+    "코소보": "2030 지중해 경기 개최 준비 지연과 내부 갈등 우려(12/3), 문화유산법을 둘러싼 세르비아 정교회 유적 논란 지속.",
+    "알바니아": "러시아가 알바니아 항구발 우크라이나 선박 공격을 주장하며 대사 소환, 알바니아는 부인(12/2). 라마 총리 소피아 방문(12/2).",
+    "북마케도니아": "최근 48시간 내 주요 보도 확인되지 않음. 직전 브리핑의 불가리아와의 소수자 권리 대화 이후 새 전개는 확인되지 않음.",
+    "불가리아": "소피아 난방 위기 속 국방부가 12/5 금요일부터 보수 지원, 사회당이 시·국가 공동 소유 제안, 이오토바 대통령 루마니아 방문(12/2).",
+    "우크라이나": "키이우 낮 공습 사망 10명(12/2), 쇼핑센터 피격 사망 4명(12/3), 19억 달러 재정 부족 경고, 미 의원 38명이 위트코프 배제 요구.",
+    "벨라루스": "최근 48시간 내 새 주요 보도 확인되지 않음. 리투아니아가 벨라루스와 실무급 협의는 열되 정치 대화는 하지 않겠다는 입장을 밝힘(12/2, LRT).",
+    "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 이번에 조회한 매체에서 몰도바 신규 기사가 확인되지 않음.",
+    "루마니아": "이오토바 불가리아 대통령 방문과 흑해 해양안보 허브 논의(12/2), 부쿠레슈티에 방위·안보·회복력 은행 남부 지역 사무소 유치 예정."
+  },
+  "note": "작성 기준: 2026-12-03 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, Radio Romania International(헤드라인만), LSM, LRT, ERR, BTA, European Western Balkans, Expats.cz, Total Croatia News, N1 첫 화면을 확인했습니다. 키이우 공습, 알바니아 대사 소환, 나토 요격 논의, 스릅스카 결정, 엑스포 연기, 불가리아·루마니아 회담은 본문을 열어 확인했고 나머지는 헤드라인 수준입니다. Sloveniatimes와 Telex English는 403으로 접속하지 못했고 연합뉴스·KOTRA 첫 화면은 직접 조회하지 않았습니다. 한국 관련 검색(폴란드 방산, 체코 원전, 헝가리 배터리, 우크라이나 재건, 북한군, 한화·현대로템·한수원 영문 검색)에서는 최근 2~3일 내 확인된 신규 사건이 없었습니다. 참고로 10월 29일 한수원이 체코 두코바니 시공사 컨소시엄과 협상을 끝냈다는 보도, 11월 헝가리의 삼성SDI·SK온 환경 과징금 보도가 있었으나 이번 기간 밖이라 반영하지 않았습니다. 하르키우와 자포리자 사망자 수는 매체마다 달라 범위로 적었습니다. 키이우 사상자 수는 계속 바뀔 수 있습니다."
+}
