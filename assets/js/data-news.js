@@ -1,6 +1,205 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-05",
+        "home": [
+            0,
+            1,
+            2
+        ],
+        "overview": "유럽·미국·우크라이나 관계자들이 12월 4일 러시아와의 다자 평화협상을 앞두고 입장을 조율했지만 협상 날짜는 정해지지 않았고, 키이우는 밤새 탄도미사일 공격을 받았습니다. 헝가리에서는 마자르 총리가 오르반 정부가 정보기관을 정치적으로 이용했다고 밝혔고, 러시아는 서방이 칼리닌그라드 봉쇄를 준비한다고 주장해 리투아니아가 우려 진화에 나섰습니다. 크로아티아와 몬테네그로의 국경 협상, EU의 서부 발칸 3국 지원금 지급, 루마니아의 나토 지원 확대도 이어졌습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "유럽·미국·우크라이나, 평화협상 앞두고 화상 조율…키이우는 탄도미사일 공습",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-03 ~ 12-05",
+                "points": [
+                    "키이우인디펜던트에 따르면 12월 4일 EU·나토 대표와 영국·프랑스·독일·이탈리아·폴란드 안보 보좌관, 우크라이나 협상단, 미국 특사 쿠슈너·위트코프가 화상으로 만나 러시아와의 다자 평화협상 준비를 논의했습니다. 전후 안보 보장이 중심 의제였습니다.",
+                    "유럽 측은 특사급 다자 회담을 가능한 한 빨리 열자고 촉구했지만 다음 협상 날짜는 정해지지 않았습니다. 영국과 프랑스는 같은 날 공동성명으로 러시아의 지연 전술을 비판했습니다.",
+                    "12월 4일 밤부터 5일 새벽까지 러시아가 키이우를 탄도미사일과 드론으로 공격해 최소 2명이 숨지고 17명이 다쳤습니다. 우크라이나 공군은 Kh-101 순항미사일 25기와 샤헤드 드론 92기를 격추했다고 밝혔습니다.",
+                    "키이우인디펜던트에 따르면 12월 3일에도 외국 대사관과 쇼핑센터 등이 공격받아 6명이 숨졌습니다. 폴란드 공군은 미사일 위협에 전투기를 두 차례 출격시켰습니다."
+                ],
+                "why": "협상 준비가 진행되는 가운데 키이우 공습이 이어져 협상 성사 가능성과 러시아의 의도가 쟁점입니다. 다자 협상의 시점과 참여 방식은 아직 확정되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+                        "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+                        "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "마자르 총리, ‘오르반 정부가 정보기관을 정치적으로 이용’…러시아 가스 2027년 11월 중단 가능",
+                "countries": [
+                    "헝가리"
+                ],
+                "period": "2026-12-03 ~ 12-04",
+                "points": [
+                    "Telex에 따르면 마자르 총리는 12월 4일 기자회견에서 헌법보호청 검토 결과 수십 건의 심각한 위법과 범죄 혐의가 확인됐다고 밝혔습니다. 내부 조사만으로 40건에서 구체적 혐의가 나왔고 실제는 더 많을 것이라고 했습니다.",
+                    "총리는 시민운동가, 인플루언서, 정치인, 자신과 가족, 티서당 관계자가 감시 대상이었다고 주장했습니다. 티서당 의원들은 다음 주 국가안보위원회 소집을 요구할 예정입니다.",
+                    "같은 날 카피타니 경제에너지부 장관은 브뤼셀에서 헝가리가 2027년 11월까지 러시아산 가스 수입을 끝낼 수 있고 전환해도 가스 가격에는 영향이 없을 것이라고 말했습니다.",
+                    "12월 3일 검찰이 오르반 전 총리 사위 티보르츠의 전 사업과 관련한 사건 수사를 재개한 흐름도 이어지고 있습니다."
+                ],
+                "why": "전 정부의 정보기관 운용을 둘러싼 조사가 공개되고 에너지 탈러시아 시한이 제시돼, 법적 후속 조치와 에너지 전환 일정이 관건입니다. 감시 주장은 총리 측 발표로, 독립 검증은 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Telex English – Magyar says Orbán used intelligence agency for political purposes",
+                        "url": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Telex English – Hungary may end Russian gas imports by November 2027, Kapitány says",
+                        "url": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "러시아, 서방의 칼리닌그라드 봉쇄 준비 주장…리투아니아 ‘위협 평가 변화 없다’",
+                "countries": [
+                    "리투아니아"
+                ],
+                "period": "2026-12-03 ~ 12-04",
+                "points": [
+                    "LRT에 따르면 러시아 국방부는 12월 3일 서방이 칼리닌그라드 봉쇄와 병합을 준비한다고 주장했고, 라브로프 외무장관은 근거 문서가 진짜라고 믿을 이유가 있다고 했으나 증거는 내놓지 않았습니다.",
+                    "근거라는 문서는 일본어로 블로그 플랫폼에 올라온 것으로, 프랑스 대통령실은 명백한 위조라고 했고 영국 총리실도 부인했습니다.",
+                    "카우나스 국방장관은 12월 3일 위협 평가에 변화가 없다고 했고, 나우세다 대통령은 12월 4일 이를 러시아의 편집증이라고 비판하며 봉쇄 합의는 없다고 밝혔습니다.",
+                    "LRT는 같은 날 미국의 나토 대사가 러시아의 칼리닌그라드 위협 주장을 터무니없다고 일축했다고 전했습니다."
+                ],
+                "why": "러시아가 서방 위협 서사를 키우는 가운데 리투아니아가 군사 위협이 높아지지 않았다고 선을 그었습니다. 러시아가 이 주장으로 어떤 조치를 취할지는 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "LRT – Lithuania calms fears as Russia accuses Europe of plotting Kaliningrad blockade",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "LRT – US ambassador to NATO dismisses Russian claims of threats to Kaliningrad as nonsense",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3134349/us-ambassador-to-nato-dismisses-russian-claims-of-threats-to-kaliningrad-as-nonsense",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "크로아티아, 몬테네그로 국경 협상안에 ‘수용 불가’…EU 협상 31장 종결 조건 고수",
+                "countries": [
+                    "크로아티아"
+                ],
+                "period": "2026-12-04 ~ 12-05",
+                "points": [
+                    "Total Croatia News에 따르면 몬테네그로가 육상·해상을 아우르는 경계 획정안을 처음 제출했고, 해상 국경을 먼저 정하고 육상 국경은 나중으로 미루자고 제안했습니다.",
+                    "크로아티아 협상팀장 메텔코 즈곰비치 차관은 육상 국경을 미루는 것은 국제법 원칙에 어긋난다고 했고, 그르리치 라드만 외교장관은 제안을 받아들일 수 없다고 평가했습니다.",
+                    "크로아티아는 육상 국경이 확정되기 전에는 외교·안보·국방을 다루는 협상 31장 종결을 지지하지 않겠다는 입장입니다. 곧 답변할 예정입니다.",
+                    "크로아티아는 문화유산 전용 문제로 몬테네그로에 항의 서한도 보냈습니다. 유럽위원회는 올해 말까지 몬테네그로와의 협상을 마무리하길 원하며 몬테네그로는 2028년 가입을 목표로 합니다."
+                ],
+                "why": "양자 분쟁이 몬테네그로의 EU 가입 일정을 좌우할 수 있음을 보여 줍니다. 크로아티아의 공식 답변 내용은 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Total Croatia News – Will Croatia and Montenegro Agree on Their Border Dispute?",
+                        "url": "https://total-croatia-news.com/news/croatia-montenegro-border-dispute/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Total Croatia News – Croatia Sends Protest Note to Montenegro Over Cultural Heritage Appropriation",
+                        "url": "https://total-croatia-news.com/news/croatia-montenegro-cultural-heritage/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "EU, 알바니아·몬테네그로·북마케도니아에 개혁·성장 기금 약 3억 3,720만 유로 지급",
+                "countries": [
+                    "알바니아",
+                    "몬테네그로",
+                    "북마케도니아"
+                ],
+                "period": "2026-12-04",
+                "points": [
+                    "European Western Balkans에 따르면 유럽위원회는 서부 발칸 성장계획에 따라 알바니아 1억 8,570만 유로, 몬테네그로 8,080만 유로, 북마케도니아 7,070만 유로 등 총 3억 3,720만 유로를 지급한다고 밝혔습니다.",
+                    "이 중 1억 5,730만 유로는 각국 예산으로, 1억 7,990만 유로는 투자 사업에 배정됩니다. 2026년 6월 말까지 이행된 개혁에 대한 네 번째 평가에 근거합니다.",
+                    "평가 항목은 알바니아의 조직범죄·부패 대응과 식품 안전, 몬테네그로의 학교 디지털 역량과 여성 고용 지원, 북마케도니아의 중소기업 금융 접근성과 전력시장 통합 등입니다.",
+                    "60억 유로 규모 기금에서 2024년 이후 서부 발칸에 집행된 금액은 총 10억 1천만 유로입니다."
+                ],
+                "why": "EU가 개혁 이행과 연계해 자금을 집행하는 방식이 이어지고 있으며 가입 전 단일시장 접근 확대를 노립니다. 나머지 서부 발칸 국가의 지급 일정은 이번에 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "European Western Balkans – EU releases almost 338 million euros to Albania, Montenegro and North Macedonia",
+                        "url": "https://europeanwesternbalkans.com/2026/12/04/eu-releases-almost-338-million-euros-to-albania-montenegro-and-north-macedonia/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "루마니아, 나토 군사 지원 확대·흑해 해상안보 허브 추진",
+                "countries": [
+                    "루마니아"
+                ],
+                "period": "2026-12-03 ~ 12-04",
+                "points": [
+                    "RRI에 따르면 네쿨레스쿠 외무장관은 브뤼셀 나토 외무장관 회의 뒤 동맹국이 흑해 안보 강화를 위해 추가 군사 지원을 제공할 것이라고 밝혔습니다.",
+                    "지원에는 러시아 드론을 더 먼 거리에서 탐지하는 레이더와 전문 인력이 포함되며, 튀르키예가 대드론 체계를 배치하고 스페인이 맡던 루마니아 영공 경계 임무를 넘겨받습니다.",
+                    "RRI는 루마니아가 독일·스웨덴·핀란드와 함께 전쟁 당사자가 될 위험을 이유로 우크라이나 상공 요격안에 반대했다고 전했습니다. 뤼터 사무총장은 합의가 없다고 말했습니다.",
+                    "BTA에 따르면 폰 데어 라이엔 집행위원장은 12월 4일 불가리아·루마니아와 흑해 해상안보 허브 가동을 추진 중이라고 밝혔습니다."
+                ],
+                "why": "루마니아가 동맹 지원은 늘리되 확전 위험이 있는 요격안에는 거리를 두는 입장을 보였습니다. 허브의 가동 시점은 아직 공개되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "RRI – More NATO support for Romania",
+                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/more-nato-support-for-romani-id1090848.html",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "BTA – Von der Leyen: European Commission Works with Bulgaria and Romania to Operationalize Black Sea Maritime Security Hub",
+                        "url": "https://www.bta.bg/en/news/world/1261494-von-der-leyen-european-commission-works-with-bulgaria-and-romania-to-operationa",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "의회가 사냥꾼 건강·심리검사 의무화 시민 법안을 부결해 연립 내 이견이 드러남(12/4), EU가 이주민 재배치 면제를 1년 연장(12/3), 키이우 공습 때 폴란드 공군 전투기 출격.",
+            "체코": "체코 의원들이 계획 살인 기소 시효 폐지안 지지, 노인 아파트 화재로 3명 사망(12/5, Expats.cz 헤드라인).",
+            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 불가리아 외무차관이 신임 슬로바키아 대사와 경제 외교를 논의(12/4, BTA).",
+            "헝가리": "마자르 총리가 헌법보호청 정치 이용 의혹 공개(12/4), 2027년 11월까지 러시아 가스 중단 가능성 언급(12/4), 검찰의 티보르츠 사건 재수사(12/3).",
+            "에스토니아": "ERR: 러시아 육상 국경 통행소를 11월 30일부터 최소 6개월 폐쇄 중이며 법무장관이 과도한 권리 제한이라고 지적, 영국 대대 2027 배치 연기, 이사마아 정당자금 사건 법원 송부(12/4).",
+            "라트비아": "다우가프필스발 빌뉴스·탈린행 열차 12월 중순 운행(12/4), 의회가 러시아 ‘피의 곡물’ 제재 강화 검토, 2027년 기술적 예산 출발(12/3).",
+            "리투아니아": "칼리닌그라드 봉쇄 주장에 정부가 위협 평가 변화 없다고 밝힘(12/3~4), 고속도로 제한속도 140km/h 상향 추진, 국방부 허위정보 대응 NGO 예산 3배 확대(12/4).",
+            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속이 막혀(403) 확인하지 못했습니다.",
+            "크로아티아": "몬테네그로 국경 협상안을 수용 불가로 평가하고 문화유산 문제로 항의 서한 발송(12/5), 발라마르 그룹이 2027년 1억 5천만 유로 투자 발표(12/4).",
+            "세르비아": "집권당이던 진보당의 12/27 대통령 선거 보이콧 재확인(12/4, Balkan Insight), 정권 교체가 2027 베오그라드 엑스포에 의문을 던진다는 분석(12/3).",
+            "보스니아 헤르체고비나": "최근 48시간 내 새 주요 전개는 확인되지 않음. 유력 축구팀이 팬의 믈라디치 응원가로 벌금(12/3).",
+            "몬테네그로": "크로아티아와의 국경 협상에서 해상 국경 우선안 제시(12/5), EU 개혁·성장 기금 8,080만 유로 수령 예정(12/4).",
+            "코소보": "전 해방군 출신 나심 하라디나이가 헤이그 법원에서 두 번째 사법방해 혐의로 출석(12/4), 세르비아 전 경찰관에 전시 강간 혐의로 궐석 징역 15년 선고(12/4).",
+            "알바니아": "EU 개혁·성장 기금 1억 8,570만 유로 수령 예정(12/4), 경찰의 드론 최루가스 살포 논란(12/3).",
+            "북마케도니아": "EU 기금 7,070만 유로 수령 예정(12/4), 불가리아와 철도 터널 건설 협정 보완(12/4, BTA), 스코페에서 여성 대상 폭력 항의 집회.",
+            "불가리아": "소피아 시장이 난방 위기 대책을 발표하고 보리소프가 사퇴 재촉구(12/4), GDP 3분기 2.5% 성장, 중앙은행이 주택담보대출 규제 추가 강화 예고(12/4, BTA).",
+            "우크라이나": "키이우 탄도미사일·드론 공습으로 최소 2명 사망(12/5), 12/4 평화협상 준비 화상 조율, 젤렌스키가 군인 최저급여 인상을 자금 확보 조건으로 발표(12/4).",
+            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 이번 조회 매체에서 벨라루스 단독 신규 기사가 확인되지 않음.",
+            "몰도바": "최근 48시간 내 새 주요 보도 확인되지 않음. 12/3 가가우지아 새 주지사의 노선을 둘러싼 논쟁이 이어짐.",
+            "루마니아": "나토 지원 확대 발표(12/4), 불가리아와 흑해 안보 협력 논의(12/4), 부가세 탈루 대응에 그리스 전문성 활용(12/4, RRI 헤드라인)."
+        },
+        "note": "작성 기준: 2026-12-05 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, ERR, LSM, LRT, BTA, European Western Balkans, Expats.cz, Telex English, RRI, Total Croatia News 첫 화면을 확인했고 Sloveniatimes는 403으로 접근하지 못했습니다. N1, 연합뉴스, KOTRA는 이번에 조회하지 않았습니다. 평화협상 조율, 키이우 공습, 마자르 발표, 칼리닌그라드 주장, 크로아티아-몬테네그로 협상, EU 지급, 루마니아 나토 지원은 본문을 열어 확인했고 나머지 단신은 헤드라인 수준입니다. 한국 관련 검색(폴란드 방산·한화·현대로템, 체코 원전 한수원, 루마니아 한화, 헝가리 배터리, 우크라이나 재건, 북한군)에서는 최근 2~3일 내 확인된 신규 사건이 없었고 이전 보도뿐이었습니다. 우크라이나 평화협상 날짜는 아직 정해지지 않았고 세르비아 12/27 선거 결과는 나오지 않았습니다."
+    },
+    {
         "date": "2026-12-04",
         "home": [
             0,
@@ -6299,233 +6498,5 @@ window.NEWS_DATA=[
             "루마니아": "콜비 미 국방차관 방문과 흑해 안보 논의, 밀라노발 항공편 폭탄 위협 소동, 외국인직접투자 62% 감소, 재무장관 불신임안 제출(11/4~5, RRI)."
         },
         "note": "이 브리핑은 서비스 장애로 빠진 2026-11-05분을 2026-11-11에 소급 작성한 것입니다. 기준은 한국시간 11월 5일이며, 이후 일어난 일은 쓰지 않았습니다. 사용한 자료는 Kyiv Independent, Radio Romania International, Notes from Poland(11/3 기사), Brussels Signal(11/9 게재 기사 중 11/5 사실만 사용), Expats.cz·CNB, European Western Balkans, Anadolu, ERR, FrontPages.EU 소식지와 War History 사건 목록입니다. 기사 본문을 열어 확인한 것은 키이우인디펜던트·RRI·노트프롬폴란드·브뤼셀시그널·Expats.cz·유럽웨스턴발칸스와 FrontPages.EU 3건(라트비아·크로아티아·몰도바, 헝가리 포함 시 4건)이며, ERR의 감원·외국인 노동자 쿼터는 검색 결과 제목·요약만 확인했습니다. 젤렌스키 통화와 스페인 지원은 War History에 인용된 수스필네 목록으로만 확인했고 원문은 열지 못했습니다. FrontPages.EU는 aggregator 요약이라 원문 매체를 확인하지 못했습니다. Wayback Machine과 ISW(criticalthreats.org)는 접속이 막혀 열지 못했고, LSM·LRT·BTA·Telex·N1·Total Croatia News·Sloveniatimes·KOTRA·한국 언론은 대상 날짜 기사를 찾지 못했습니다. 슬로바키아·리투아니아·슬로베니아·보스니아·코소보·불가리아·벨라루스는 확인된 주요 보도가 없어 단신으로 대신했습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
-    },
-    {
-        "date": "2026-11-04",
-        "home": [
-            0,
-            1,
-            2
-        ],
-        "overview": "유럽연합 집행위원회가 11월 4일 2026 확대 패키지를 발표하며 몬테네그로·알바니아·우크라이나·몰도바 4개국에 가입 로드맵을 제시했고, 몬테네그로는 2028년 28번째 회원국이 될 수 있다고 밝혔습니다. 폴란드에서는 11월 3일 대통령 주재 국가안보회의와 헌법재판소 직무대행 측 전체회의가 같은 시각 열려 대립이 이어졌습니다. 라트비아에서는 11월 2~3일 밤 러시아 국경 인근에 무인기가 추락해 경보가 울리고 나토 전투기가 투입됐습니다. 우크라이나에서는 11월 3일 대규모 에너지 시설 공습으로 키이우 등에 비상 단전이 시행됐고, 젤렌스키 대통령은 미국 특사들과 통화하며 아부다비 3자 협상을 준비했습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "EU, 2026 확대 패키지 발표…몬테네그로 “2028년 28번째 회원국”, 알바니아·우크라이나·몰도바에 로드맵",
-                "countries": [
-                    "몬테네그로",
-                    "알바니아",
-                    "몰도바",
-                    "우크라이나"
-                ],
-                "period": "2026-11-04",
-                "points": [
-                    "아나돌루통신과 EEAS에 따르면 EU 집행위는 11월 4일 확대 패키지를 채택하고 몬테네그로·알바니아·몰도바·우크라이나에 대해 가입 협상 일정을 담은 로드맵을 제시했습니다. 마르타 코스 확대 담당 집행위원은 몬테네그로가 2028년 EU의 28번째 회원국이 될 궤도에 있다고 말했습니다.",
-                    "몬테네그로는 협상 장(챕터) 21개를 잠정 종결했고 올해 말까지 나머지 장을 닫을 수 있다고 평가됐습니다. 알바니아는 마지막 협상 묶음(클러스터)을 열었고 2027년 협상 종결을 목표로 합니다.",
-                    "우크라이나와 몰도바는 남은 모든 클러스터를 열 조건을 충족했다는 평가를 받았습니다. 목표 시한은 우크라이나가 2028년 말, 몰도바가 2028년 초입니다. 몰도바의 산두 대통령은 2028년 목표가 야심차지만 달성 가능하다는 평가라고 밝혔고, 토판 총리는 만족하지만 속도를 늦추지 않겠다고 말했습니다.",
-                    "유럽웨스턴발칸스에 따르면 코스 위원은 올해 협상 장 61개를 열거나 닫았고 연말까지 30개 이상이 남아 있다고 설명했으며, 집행위는 2027년 1분기부터 회원 가입 전 부문별 통합을 확대하는 단계적 통합 대화를 시작할 계획입니다."
-                ],
-                "why": "올해 확대 협상의 진전 폭이 25년 만에 가장 크다는 집행위 평가와 함께 4개국의 가입 목표 연도가 처음 구체적으로 제시됐습니다. 이사국들의 동의와 각국의 개혁 이행이 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Anadolu – EU sets out accession roadmaps, gradual integration plans for candidate countries",
-                        "url": "https://aa.com.tr/en/europe/eu-sets-out-accession-roadmaps-gradual-integration-plans-for-candidate-countries/4111618",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "EEAS – 2026 Enlargement Package shows reform commitment delivers progress towards EU membership",
-                        "url": "https://www.eeas.europa.eu/delegations/moldova/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership_en",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "European Western Balkans – Kos presents three novelties in this year’s Enlargement Package",
-                        "url": "https://europeanwesternbalkans.com/2026/11/04/kos-presents-three-novelties-in-this-years-enlargement-package/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Logos Press – Sandu, Tofan and Grosu react to the publication of the EU Enlargement Package",
-                        "url": "https://logos-pres.md/en/news/sandu-tofan-and-grosu-react-to-the-publication-of-the-eu-enlargement-package/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "폴란드 대통령 “법치를 위법한 방법으로 세울 수 없다”…헌법재판소 전체회의 동시 개최, 투스크 “대통령과 회동 의향”",
-                "countries": [
-                    "폴란드"
-                ],
-                "period": "2026-11-03",
-                "points": [
-                    "11월 3일 오후 나브로츠키 대통령은 국가안보회의를 열고 법치를 법을 어기는 방법으로 회복할 수 없다며 투스크 정부가 헌법 위기로 나라를 몰아넣고 있다고 비판했습니다. 회의 뒤 투스크 총리는 갈등 해소를 위해 그 주 안에 대통령을 만날 의향이 있다고 밝혔습니다(블루윈 11월 3일 21:45 기사).",
-                    "같은 시각 헌법재판소에서는 직무대행 안나 코르빈-피오트로프스카가 주재한 전체회의가 열려 재판소 예산을 승인하고 징계위원회를 선출했습니다. 전임 정부 시기 임명된 판사 7명이 불참해 법적 유효성에 의문이 제기됐고, 코르빈-피오트로프스카는 정족수가 충족됐다고 선언했습니다.",
-                    "벨가통신(dhnet 인용)에 따르면 이 회의는 전임 재판소장 시비엥치코프스키의 면책특권 박탈 안건 등도 다룰 수 있다고 예고됐으며, 유럽집행위는 투스크 총리를 지지하고 대통령에게 새 판사들을 승인하라고 촉구했습니다.",
-                    "나브로츠키 대통령은 정부가 자신의 해외 체류와 만성절 연휴를 틈타 재판소를 위법하게 장악하려 했다고 주장했습니다."
-                ],
-                "why": "재판소 지도부를 둘러싼 대립이 대통령 주재 안보회의와 직무대행 측 전체회의로 동시에 진행되며 제도 마비 우려가 커졌습니다. 투스크 총리와 대통령의 회동 성사 여부가 다음 분기점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "blue News (Reuters/dpa 계열 전재) – Poland’s president: government is plunging the country into a constitutional crisis",
-                        "url": "https://www.bluewin.ch/en/news/poland-s-president-government-is-plunging-the-country-into-a-constitutional-crisis-li.3659904",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "DH (Belga) – Crise politique en Pologne : le Tribunal constitutionnel doit tenir une assemblée générale",
-                        "url": "https://www.dhnet.be/dernieres-depeches/2026/11/03/crise-politique-en-pologne-le-tribunal-constitutionnel-doit-tenir-une-assemblee-generale-FCCZ4Y5VIFGFVNWH6X2FCU7ZZY/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "라트비아 동부 국경 인근에 무인기 추락…경보 발령, 나토 전투기·요격 드론 투입",
-                "countries": [
-                    "라트비아"
-                ],
-                "period": "2026-11-02 ~ 11-03",
-                "points": [
-                    "로이터 전재 기사에 따르면 라트비아군은 11월 2일(월) 러시아 국경에 가까운 동부 두 지역에서 영공 위협 경보를 발령하고 주민에게 실내에 머물라고 안내했습니다. 이후 군은 위협이 지나갔으며 물체가 국경 인근 지상에 있는 것으로 보인다고 밝혔습니다.",
-                    "유럽 프라우다(Eurointegration)에 따르면 룻자·발비 지자체에 경보가 내려졌고 무인기가 발비 지역에 추락했으며, 현장 수색이 시작됐습니다. 당국은 의심스러운 물체에 접근하지 말고 112로 신고하라고 당부했습니다.",
-                    "나토 발트 공중감시 임무 전투기가 투입됐고 라트비아군은 요격 드론을 운용했습니다. 11월 1일에도 미확인 무인기가 영공에 들어와 요격 드론이 자폭 장치로 처리된 바 있습니다.",
-                    "추락한 무인기의 출처는 확인되지 않았습니다. 로이터는 우크라이나 군용 무인기가 핀란드·발트 국가 영공으로 반복해 벗어났다고 설명했으며, 모스크바는 키이우가 나토 영공을 엄폐물로 쓴다고 주장하고 키이우는 러시아의 전파 교란 탓이라고 반박한다고 전했습니다."
-                ],
-                "why": "10월 18일 리투아니아, 24일 라트비아에 이어 11월 1~3일 연일 영공 침범이 이어지면서 발트 3국의 방공과 국경 감시 부담이 커지고 있습니다. 무인기 출처 조사 결과가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Eurointegration – Drone crashes in Latvia: NATO aircraft and interceptor drones deployed",
-                        "url": "https://www.eurointegration.com.ua/eng/news/2026/11/3/7249148/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "The Star (Reuters) – Latvia briefly warns of airspace threat, says NATO jets activated",
-                        "url": "https://www.thestar.com.my/news/world/2026/11/03/latvia-warns-of-airspace-threat-says-nato-jets-activated",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "EU 보고서, 세르비아 “실질적 진전 없음”·보스니아 “EU 경로에서 이탈 중” 평가",
-                "countries": [
-                    "세르비아",
-                    "보스니아 헤르체고비나"
-                ],
-                "period": "2026-11-04",
-                "points": [
-                    "EEAS가 공개한 2026 확대 패키지 요약에 따르면 세르비아는 가입 협상에서 실질적 진전이 없었고, 사회 양극화와 기본 분야의 부정적 흐름, 낮은 대외·안보정책 일치도가 지적됐습니다.",
-                    "새로 선출된 세르비아 정부는 개혁을 추진할 강한 위임을 받았으며, 진전은 부정적 흐름을 되돌리고 EU 중재 대화의 의무를 이행하는 데 달려 있다고 평가됐습니다.",
-                    "보스니아 헤르체고비나는 EU 통합을 전략 목표로 내세우면서도 선거를 앞두고 반EU 발언이 늘고 EU 경로에서 점점 멀어지고 있다고 평가됐습니다. 선거 후 행정·입법 기관을 신속히 구성하고 성장 계획의 개혁 의제 혜택을 받기 위한 조치를 서둘러야 한다는 지적도 나왔습니다.",
-                    "아나돌루통신은 보스니아의 과정이 정치적 분열의 영향을 받고 있다고 전했습니다. 크로아티아·슬로베니아는 이 날짜의 별도 주요 보도를 확인하지 못했습니다."
-                ],
-                "why": "EU 집행위의 공식 평가에서 서발칸 내 후발 주자의 부진이 분명히 드러나, 세르비아의 신정부와 보스니아의 정부 구성 속도가 가입 논의의 변수가 됩니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "EEAS – 2026 Enlargement Package shows reform commitment delivers progress towards EU membership",
-                        "url": "https://www.eeas.europa.eu/delegations/moldova/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership_en",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Anadolu – EU sets out accession roadmaps, gradual integration plans for candidate countries",
-                        "url": "https://aa.com.tr/en/europe/eu-sets-out-accession-roadmaps-gradual-integration-plans-for-candidate-countries/4111618",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "EU 보고서, 북마케도니아 헌법 개정 미이행 지적…코소보는 제재 해제·재정지원 재개, 조건부 의견서 준비 용의",
-                "countries": [
-                    "북마케도니아",
-                    "코소보"
-                ],
-                "period": "2026-11-04",
-                "points": [
-                    "EEAS 요약에 따르면 북마케도니아는 공공행정 개혁 로드맵을 채택하는 등 기본 분야 개시 기준 작업을 이어갔으나 약속한 헌법 개정은 아직 채택하지 않았습니다. 다만 개혁 의제에서 상당한 진전을 냈고 개혁·성장 기금 이행 성과가 우수한 나라로 꼽혔습니다.",
-                    "코소보는 장기 제도 위기 동안 EU 관련 개혁이 멈췄으나 대통령 선출 정치 합의 뒤 완화됐습니다. 집행위는 북부 지방 행정 이양 이후 코소보에 대한 조치를 해제하고 재정지원을 재개했습니다.",
-                    "코소보는 중대·조직범죄 대응과 대외·안보정책 일치에서 진전을 보였지만 사법과 기본권 우려가 제기됐고, 집행위는 이사회가 요청하면 코소보의 회원 신청에 대한 의견서를 준비할 용의가 있다고 밝혔습니다.",
-                    "불가리아·알바니아·몬테네그로는 이 날짜 별도 주요 보도를 열어 확인하지 못했습니다. 알바니아·몬테네그로의 확대 패키지 평가는 톱뉴스에 정리했습니다."
-                ],
-                "why": "북마케도니아의 헌법 개정 지연이 협상 진전의 걸림돌로 다시 지적됐고, 코소보는 EU와의 관계가 회복 국면에 들어섰습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "EEAS – 2026 Enlargement Package shows reform commitment delivers progress towards EU membership",
-                        "url": "https://www.eeas.europa.eu/delegations/moldova/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership_en",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Anadolu – EU sets out accession roadmaps, gradual integration plans for candidate countries",
-                        "url": "https://aa.com.tr/en/europe/eu-sets-out-accession-roadmaps-gradual-integration-plans-for-candidate-countries/4111618",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "우크라이나 에너지 시설 대규모 공습으로 키이우 비상 단전…젤렌스키, 미 특사와 통화해 아부다비 3자 협상 준비",
-                "countries": [
-                    "우크라이나",
-                    "루마니아"
-                ],
-                "period": "2026-11-03 ~ 11-04",
-                "points": [
-                    "키이우포스트에 따르면 11월 3일 우크라이나에너지(Ukrenergo)는 24시간 동안 에너지 시설이 20회 넘게 공격받았다고 밝혔고, DTEK은 화력발전소 3곳이 가동 중단됐다고 전했습니다. 키이우와 인근, 드니프로페트롭스크주에서 비상 단전이 시행됐고, 11월 4일에는 대부분 지역에서 해제됐지만 하르키우주는 비상 단전이 유지됐습니다.",
-                    "키이우인디펜던트는 11월 4일 밤사이 러시아가 장거리 드론 310기(제트추진형 81기)를 발사했고 272기가 요격됐으며, 지난 하루 전국에서 6명이 숨지고 50명이 다쳤다고 보도했습니다. 에너지 시설은 오데사·키로보흐라드·지토미르·테르노필·볼린·리우네 등 6개 주에서 타격을 받았습니다.",
-                    "우크라이나 프라우다에 따르면 젤렌스키 대통령은 11월 4일 위트코프·쿠슈너 미 특사와 약 90분 통화하고 11월 10~11일 아부다비 3자(우크라이나·미국·러시아) 실무 협상 준비와 패트리엇 요격미사일 필요성, 미국과의 드론 거래를 논의했다고 밝혔습니다. 같은 날 브뤼셀에서는 재건 관련 회의가, 11월 5일에는 안전보장 회의가 예정돼 있었습니다.",
-                    "루마니아에서는 니쿠쇼르 단 대통령이 11월 4일 코트로체니 궁에서 엘브리지 콜비 미 국방부 정책 담당 고위 인사를 만나 흑해 안정과 대서양 공동 대응의 필요성을 논의했다고 아제르프레스가 전했습니다(본문은 접속 제한으로 열지 못함)."
-                ],
-                "why": "에너지 공습으로 겨울철 전력·수도 위기가 반복되는 가운데, 아부다비 협상 일정이 구체화돼 협상과 공습이 병행되고 있습니다. 협상 결과와 에너지 시설 복구 속도가 다음 확인 지점입니다.",
-                "korea": "11월 4일 브뤼셀에서 열린 재건 회의에는 미국·EU·세계은행·민간 대표가 참석해 재건 논의가 구체화되고 있어, 한국 기업의 에너지·인프라 참여 기회 여부를 지켜볼 필요가 있습니다.",
-                "sources": [
-                    {
-                        "name": "Kyiv Post – Russian attacks on energy infrastructure, Kyiv water and power cuts",
-                        "url": "https://www.kyivpost.com/post/89135",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Russian attacks kill 6, injure 50 across Ukraine over past day as energy facilities targeted in multiple regions",
-                        "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-50-across-ukraine-over-past-day-as-energy-facilities-targeted-in-multiple-regions/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Ukrainska Pravda – Zelenskyy discusses upcoming Abu Dhabi meeting and air defence with Witkoff and Kushner",
-                        "url": "https://www.pravda.com.ua/eng/news/2026/11/04/8061304/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Agerpres – Nicusor Dan and Elbridge Colby discuss security in Black Sea region at Cotroceni Palace",
-                        "url": "https://agerpres.ro/english/2026/11/04/nicusor-dan-and-elbridge-colby-discuss-security-in-black-sea-region-at-cotroceni-palace--1610162",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "대통령 주재 국가안보회의와 헌법재판소 직무대행 측 전체회의가 동시에 열려 재판소 예산 승인, 투스크 총리는 대통령과 회동 의향(11/3, blue News·Belga).",
-            "체코": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 체코 중앙은행 통화정책회의가 11월 5일로 예정돼 있음(중앙은행 일정).",
-            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 마자르 총리가 10월 21일 오르반 시대 책임 규명 의지를 밝힘(AP 전재).",
-            "에스토니아": "최근 48시간 내 주요 보도 확인되지 않음. 11월 4일 의회 본회의에 법안 1차 독회 상정이 제안됐으나 안건과 결과는 확인하지 못함.",
-            "라트비아": "러시아 국경 인근 룻자·발비 지역에 경보가 내려지고 무인기가 발비 인근에 추락, 나토 전투기·요격 드론 투입(11/2~3, Eurointegration·로이터).",
-            "리투아니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 10월 18일 파스발리스 인근에서 드론 잔해 발견, 리투아니아는 폴란드 쪽에서 들어온 것으로 설명.",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "크로아티아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 플렌코비치 정부가 10월 21일 불신임 표결을 넘겼고 밀라노비치 대통령과의 공방이 이어짐(Rio Times, 10/23 슬로바키아 매체).",
-            "세르비아": "EU 확대 보고서가 세르비아는 실질적 진전이 없었다고 평가, 신정부의 개혁 위임은 강하다고 언급(11/4, EEAS).",
-            "보스니아 헤르체고비나": "EU 보고서가 보스니아가 EU 경로에서 점점 이탈하고 있다며 선거 후 기관 신속 구성을 촉구(11/4, EEAS·아나돌루).",
-            "몬테네그로": "EU가 몬테네그로가 2028년 28번째 회원국이 될 궤도에 있다고 평가, 협상 장 21개 잠정 종결(11/4, 아나돌루·EEAS).",
-            "코소보": "EU가 조치를 해제하고 재정지원 재개, 이사회가 요청하면 회원 신청 의견서를 준비할 용의(11/4, EEAS).",
-            "알바니아": "마지막 협상 클러스터를 열었고 2027년 협상 종결 목표, 법치 분야 장 4개 잠정 종결 길이 열림(11/4, EEAS).",
-            "북마케도니아": "공공행정 개혁 로드맵 채택 등 진전이 있었으나 약속한 헌법 개정은 아직 미채택(11/4, EEAS).",
-            "불가리아": "최근 48시간 내 주요 보도 확인되지 않음. 11월 4일 BTA 목록에 일리아나 요토바 대통령 당선인 관련 외교 발언 등이 있었으나 본문은 열어 확인하지 못함.",
-            "우크라이나": "에너지 시설 20회 넘는 공격과 키이우 비상 단전, 드론 310기 발사, 젤렌스키가 미 특사와 90분 통화(11/3~4, Kyiv Post·Kyiv Independent·우크라이나 프라우다).",
-            "벨라루스": "루카셴코가 제4회 민스크 유라시아 안보 국제회의에서 유럽의 시위가 벨라루스로 번질 수 있다고 발언(11/3, 반정부 매체 Charter97이 BelTA를 인용).",
-            "몰도바": "EU가 남은 모든 클러스터를 열 조건을 충족했다고 평가, 2028년 초 협상 종결 목표, 산두·토판이 환영(11/4, EEAS·Logos Press).",
-            "루마니아": "니쿠쇼르 단 대통령이 미 국방부 정책 담당 콜비를 만나 흑해 안보와 대서양 공동 대응 논의(11/4, 아제르프레스, 본문 미확인)."
-        },
-        "note": "이 브리핑은 서비스 장애로 빠졌던 2026-11-04 분을 2026-11-11에 소급 작성한 것입니다. 웹검색과 기사 본문 조회로 확인했고, EU 확대 패키지(Anadolu, EEAS, European Western Balkans, Logos Press), 폴란드(blue News, Belga/DH), 라트비아(Eurointegration, The Star), 우크라이나(Kyiv Post, Kyiv Independent, 우크라이나 프라우다), 벨라루스(Charter97) 기사는 본문을 열어 확인했습니다. Agerpres(루마니아)는 접속 제한(403)으로 검색 결과 요약만 확인했고, BTA·ERR·LSM·LRT·Expats.cz·Telex·Sloveniatimes·Total Croatia News·N1·한국 언론·KOTRA는 11월 4일 기사를 찾거나 열지 못했습니다. Kyiv Independent 기사 일부에는 날짜 표기 불일치(10월 3~4일 언급)가 있어 확인된 수치만 썼습니다. 소급 작성이므로 11월 5일 이후 사건은 반영하지 않았고, 체코·슬로바키아·헝가리·에스토니아·리투아니아·슬로베니아·크로아티아·불가리아는 새 주요 보도가 확인되지 않아 배경 동향으로 대신했습니다. 라트비아 기사는 11월 2~3일 사건이라 대상일 직전 보도입니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];
