@@ -1,6 +1,209 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-06",
+        "home": [
+            0,
+            2,
+            3
+        ],
+        "overview": "러시아 미사일의 나토 영공 침범이 이어지면서 우크라이나 상공에서 미사일을 요격하자는 폴란드의 제안을 두고 영국이 지지에 나섰고 미국도 호응하는 듯한 발언을 했지만, 나토 사무총장은 합의가 없다고 밝혔습니다. 에스토니아는 러시아 국경 폐쇄의 후속 조치와 영국 대대 배치 지연으로 안팎의 논란이 커졌고, 크로아티아 총리는 사라예보에서 보스니아에 EU 협상 체계 구성을 촉구했습니다. 코소보가 유엔 코소보임무단 직원 2명을 추방 대상으로 지정해 유엔과 마찰을 빚었고, IAEA 중재로 자포리자 원전 송전선 수리를 위한 국지 휴전이 시작됐습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "우크라이나 상공 미사일 요격 구상 확산…영국 지지·미국 호응, 나토는 합의 없음",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-02 ~ 12-05",
+                "points": [
+                    "키이우인디펜던트는 12월 4일 영국 i 신문 보도를 인용해 스트리팅 영국 국방장관이 러시아 미사일이 나토 영공을 위협할 때 우크라이나 상공에서 이를 격추하자는 제안을 지지한다고 전했습니다. 11월 20일 러시아 미사일 3발이 폴란드 동부에 떨어진 일이 배경입니다.",
+                    "폴란드는 2027년 초까지 우크라이나 접경 동부에 비행금지 구역을 설정할 계획이며, 시코르스키 외무장관은 11월 25일 키이우 요청이 있으면 격추가 자위권에 해당할 수 있다고 말했습니다. 아이슬란드와 핀란드는 12월 2일 논의 의사를 밝혔고 루비오 미국 국무장관도 같은 날 공격받는 나라에 격추할 권리가 있다고 말했습니다.",
+                    "뤼터 나토 사무총장은 32개 회원국 사이에 합의가 없다고 밝혔고, 페스코프 크렘린 대변인은 12월 3일 격추가 대결적 조치이며 러시아가 대칭적으로 대응할 것이라고 말했습니다.",
+                    "키이우인디펜던트는 12월 5일 자포리자 원전 일대의 수리용 국지 휴전과 우크라이나군의 러시아 폭발물 공장·탄약고 타격도 전했습니다."
+                ],
+                "why": "나토 영공 침범이 반복되면서 직접 요격 여부가 동맹의 핵심 쟁점이 됐지만, 나토 차원의 합의는 아직 없습니다. 확전 위험을 이유로 반대하는 회원국의 입장과 실제 시행 여부는 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+                        "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Putin could turn to diplomacy if Russia's winter offensive fails, CIA director says",
+                        "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "슬로바키아 의회, 부당이익 수수 범죄 조항 폐지안 가결…대통령은 환송 시사",
+                "countries": [
+                    "슬로바키아"
+                ],
+                "period": "2026-11-30 ~ 12-04",
+                "points": [
+                    "Balkan Insight의 12월 4일 지역 요약에 따르면 슬로바키아 의회가 부당이익 수수·제공 범죄 조항을 폐지하는 법안을 찬성 76표로 통과시켰습니다.",
+                    "이 법에 따라 기소된 무소속 전 연립 의원 페렌차크가 이해충돌을 선언하고도 출석으로 등록돼 표결이 성립했고, 그는 법안 전체에 찬성했다고 합니다.",
+                    "펠레그리니 대통령은 법안을 의회로 돌려보낼 가능성이 높다고 밝혔고, 질린카 검찰총장은 폐지되면 기존 조항에 따른 절차가 종료된다고 경고했습니다.",
+                    "같은 요약은 내무부가 신형 경찰차에 중국산 하이크비전 카메라가 있음을 확인했으나 인터넷에는 연결돼 있지 않다고 밝혔고, 야당 민주당이 이의를 제기했다고 전했습니다."
+                ],
+                "why": "부패 처벌 조항 폐지가 진행 중인 수사에 영향을 줄 수 있다는 우려가 나옵니다. 대통령의 환송 여부와 의회 재표결 결과는 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Democracy Digest: Poland's President Vetoes Abortion Liberalisation Bills",
+                        "url": "https://balkaninsight.com/2026/12/04/democracy-digest-polands-president-vetoes-abortion-liberalisation-bills/rd/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "에스토니아, 러시아 국경 폐쇄 후속 지원금 논란…영국 대대 배치 2028년으로 연기, 전기요금 5년 만에 최고",
+                "countries": [
+                    "에스토니아"
+                ],
+                "period": "2026-12-04 ~ 12-05",
+                "points": [
+                    "ERR에 따르면 에스토니아는 12월 1일 러시아와의 모든 육상 국경 통행소를 닫았고 6개월 뒤 재평가합니다. 정부는 러시아에서 이주하는 가족에 가구당 1만 유로를 지급할 계획이며 초기 예산은 15가구분인 15만 유로입니다.",
+                    "야당은 비판했습니다. 이사마아 대표는 형평성 문제를, 에크레 부대표는 러시아 정보기관 포섭 위험을 지적했고, 사민당 대표는 정부 결정이 모두에게 놀라움이었다고 말했습니다. 나르바에서는 최소 60명이 방문 돌봄이 필요해졌다고 합니다.",
+                    "ERR는 2027년 타파 나토 전투단에 투입될 영국 1랭커셔 대대가 케냐 검증 훈련에 실패해 배치가 2028년으로 밀렸다고 전했습니다. 대신 2스코츠 대대가 가며 영국군은 에스토니아 공약에 변화가 없다고 밝혔습니다.",
+                    "ERR는 11월 에스토니아 전기요금이 5년 만에 가장 높았다고 전했습니다. 전문가는 가스 가격이 1년 전의 거의 세 배이고 유럽 가스 비축이 기록적으로 낮다고 말했으며, 12월 중순 북유럽 원전 복귀 때 가격이 내려갈 것으로 봤습니다."
+                ],
+                "why": "러시아 국경 폐쇄의 사회적 비용과 동맹군 배치 차질, 에너지 가격이 겹쳐 안보 정책에 대한 국내 논쟁이 커지고 있습니다. 지원금 지급 규모와 영국 대대 교체의 구체적 일정은 아직 확정되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "ERR – Opposition critical of Estonia's plan to pay families moving from Russia €10,000",
+                        "url": "https://news.err.ee/1610215933/opposition-critical-of-estonia-s-plan-to-pay-families-moving-from-russia-10-000",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – British battalion's 2027 Estonia deployment delayed after readiness test failure",
+                        "url": "https://news.err.ee/1610215471/british-battalion-s-2027-estonia-deployment-delayed-after-readiness-test-failure",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – Electricity prices hit 5-year high",
+                        "url": "https://news.err.ee/1610216785/electricity-prices-hit-5-year-high",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "플렌코비치 크로아티아 총리, 사라예보서 보스니아에 EU 협상 체계 구성 촉구",
+                "countries": [
+                    "크로아티아",
+                    "보스니아 헤르체고비나"
+                ],
+                "period": "2026-12-03 ~ 12-04",
+                "points": [
+                    "N1에 따르면 플렌코비치 총리는 12월 4일 사라예보에서 크리스토 각료회의 의장을 만나 보스니아가 아직 EU 협상 체계가 없는 이유를 설명해야 한다고 말하고, 최고사법검찰위원회·법원 관련 법 채택과 신정부 구성을 촉구했습니다.",
+                    "크리스토 의장은 EU 통합에 대한 정치적 합의는 있으나 시간과 정치적 의지가 부족했다고 답했습니다. 두 사람은 다음 임기 초 선거법 개정을 지지했습니다.",
+                    "플렌코비치 총리는 크로아티아가 13년 반 동안 EU 예산에서 낸 것보다 220억 유로 넘게 더 받았다고 말했고, 양국 교역은 지난해 40억 유로를 넘었다고 밝혔습니다. 트르고프스카 고라 방사성 폐기물 저장 계획은 논의되지 않았습니다.",
+                    "N1은 같은 날 TI BiH 조사에서 시민 60%가 정치 지도자들이 EU 가입을 원한다고 믿지 않는다고 답했고, 신정부 구성을 두고 NiP와 SDA가 충돌하고 있다고도 전했습니다."
+                ],
+                "why": "EU 회원국인 이웃이 공개적으로 개혁 지연을 지적해 보스니아의 가입 협상 준비 부족이 부각됐습니다. 신정부 구성 시점과 협상 체계 법안 처리 일정은 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "N1 – Plenkovic in Sarajevo: Bosnia must explain why it still has no EU negotiating structure",
+                        "url": "https://n1info.ba/english/news/plenkovic-in-sarajevo-bosnia-must-explain-why-it-still-has-no-eu-negotiating-structure/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "N1 – TI BiH: 60 percent of citizens do not believe political leaders want EU membership for Bosnia",
+                        "url": "https://n1info.ba/english/news/ti-bih-60-percent-of-citizens-do-not-believe-political-leaders-want-eu-membership-for-bosnia/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "코소보, 유엔 코소보임무단 직원 2명 포함 3명 ‘기피 인물’ 지정…유엔 반발",
+                "countries": [
+                    "코소보"
+                ],
+                "period": "2026-12-02 ~ 12-04",
+                "points": [
+                    "Balkan Insight에 따르면 코소보 외무장관 콘유프시는 12월 2일 유엔 코소보임무단 직원 2명과 코소보 주재 러시아 대표부 직원 1명을 기피 인물로 선언하고 48시간 내 출국을 명령했으며 재입국을 영구 금지했습니다.",
+                    "콘유프시 장관은 안보기관 평가에 따른 예방 조치이며 이들이 직무 밖에서 코소보의 이익에 반하는 행동을 했다는 구체적 증거가 있다고 말했습니다.",
+                    "유엔 두자릭 대변인은 12월 3일 사전 통보 없이 소셜미디어로 알게 됐고 증거도 제시되지 않았다고 비판했습니다. 기피 인물 개념은 유엔 직원에게 적용되지 않으며 임무단 규정에도 없다고 했습니다.",
+                    "같은 날 Balkan Insight는 헤이그 특별재판소에서 하라디나이 전 해방군 출신이 두 번째 사법방해 혐의로 출석했고, 프리슈티나 법원이 세르비아 전 경찰관에게 전시 강간 혐의로 궐석 징역 15년을 선고했다고 전했습니다."
+                ],
+                "why": "코소보와 유엔 임무단의 관계에서 드문 공개 마찰이 생겼습니다. 코소보가 제시했다는 증거의 내용은 공개되지 않았고 유엔의 후속 대응도 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – UN Protests After Kosovo Designates Two Employees Personae Non Grata",
+                        "url": "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – Kosovo Ex-Guerrilla Appears at Hague Court on Second Obstruction-of-Justice Charge",
+                        "url": "https://balkaninsight.com/2026/12/04/kosovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "IAEA 중재로 자포리자 원전 송전선 수리용 국지 휴전…원전은 11월 25일부터 외부 전력 끊겨",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-05 ~ 12-06",
+                "points": [
+                    "키이우인디펜던트는 IAEA를 인용해 12월 5일 러시아·우크라이나군 사이에 자포리자 원전의 외부 전력을 복구하기 위한 국지 휴전이 발효됐다고 전했습니다. 전쟁 중 이런 IAEA 중재 휴전은 아홉 번째입니다.",
+                    "원전은 마지막 남은 330kV 송전선 페로스플라브나-1이 11월 25일 군사 활동으로 끊긴 뒤 비상 디젤 발전기로 가동 중이며, 전쟁 중 28번째 외부 전력 상실이라고 합니다.",
+                    "현장 디젤은 10일 넘게 쓸 수 있는 양이고 12월 1일 3월 이후 처음으로 100톤이 반입됐습니다. 그로시 IAEA 사무총장은 양측에 최대한의 군사적 자제를 요청했습니다.",
+                    "키이우인디펜던트는 12월 6일 우크라이나군이 러시아 트베리주 화학 공장을 타격했다는 보도와 CIA 국장이 푸틴이 겨울 공세에 실패하면 외교로 돌아설 수 있다고 말했다는 내용도 전했습니다."
+                ],
+                "why": "외부 전력 없이 디젤에 의존하는 상황이 길어질수록 원전 안전 위험이 커집니다. 휴전 기간과 수리 완료 시점은 보도에 나와 있지 않습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs",
+                        "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast",
+                        "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "나브로츠키 대통령이 낙태 완화 법안 2건에 거부권 행사(11/30), 의회 조사위가 페가수스 사건으로 11명 관련 보고서를 검찰에 제출(Balkan Insight 12/4), 우크라이나 접경 비행금지 구역을 2027년 초까지 설정할 계획.",
+            "체코": "파벨 대통령이 우크라이나 방문을 막은 즈나 국방장관을 공개 비판하고 바비시 총리는 육군 참모총장의 방문을 허용(Balkan Insight 12/4), STEM 조사에서 정부 만족 4분의 1(Expats.cz 12/6 헤드라인).",
+            "슬로바키아": "의회가 부당이익 수수 범죄 조항 폐지안을 가결, 대통령은 환송 시사(Balkan Insight 12/4).",
+            "헝가리": "마자르 총리가 인프라·에너지·주택 재원용 ‘헝가리 뉴딜’ 펀드를 발표하고 검찰이 엘리오스 수사를 재개(Balkan Insight 12/4). 한국 배터리 기업 대상 환경 규제 강화는 11월 중순 보도가 최근 확인된 내용.",
+            "에스토니아": "러시아 국경 폐쇄 후속 지원금 논란, 영국 대대 배치 2028년으로 연기, 전기요금 5년 만에 최고(12/4~5, ERR).",
+            "라트비아": "다우가프필스발 빌뉴스·탈린행 열차 12월 중순 운행(12/4), EPPO가 연료 관련 사기 사건 재조사(12/4, LSM 헤드라인).",
+            "리투아니아": "LRT가 발트 봉쇄가 러시아 곡물 수출을 막지 못한다는 분석을 게재(12/6 헤드라인). 최근 48시간 내 새 정부 발표는 확인되지 않음.",
+            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속이 막혀(403) 확인하지 못했고, European Western Balkans 분석은 슬로베니아의 세르비아 관련 입장을 가입 거부권 사례로 언급(12/3).",
+            "크로아티아": "플렌코비치 총리가 사라예보에서 보스니아에 EU 협상 체계 구성 촉구(12/4), 몬테네그로에 요구한 5개 사안이 해결되지 않았다는 보도(12/5, Total Croatia News).",
+            "세르비아": "학생 명부 소속 마브리치 부의장이 연말까지 새 정부 구성 희망을 밝힘(12/3, EWB), 진보당은 12/27 대통령 선거 보이콧(12/4).",
+            "보스니아 헤르체고비나": "플렌코비치 총리 방문과 EU 협상 체계 지연 지적(12/4), 신정부 구성을 두고 NiP와 SDA 충돌(N1 12/6 헤드라인), 사라예보 이산화황 농도 급등(12/6).",
+            "몬테네그로": "크로아티아가 요구한 5개 사안이 미해결이라는 보도로 EU 협상 마무리에 부담(12/5, Total Croatia News).",
+            "코소보": "유엔 코소보임무단 직원 2명 등 3명을 기피 인물로 지정해 유엔이 반발(12/2~3), 하라디나이 헤이그 출석(12/4).",
+            "알바니아": "최근 48시간 내 새 주요 보도 확인되지 않음. 12/4 EU 기금 1억 8,570만 유로 지급 결정이 직전 확인된 소식.",
+            "북마케도니아": "최근 48시간 내 새 주요 보도 확인되지 않음. 12/4 EU 기금 7,070만 유로 지급 결정이 직전 확인된 소식.",
+            "불가리아": "보리소프가 바르나 선관위의 코체프 시장 해임이 합법이라고 주장(12/5), 소피아 난방 문제 신고 2주간 185건, 카피탄 안드레예보 국경에 10km 화물차 정체(12/5, BTA).",
+            "우크라이나": "자포리자 원전 수리용 국지 휴전(12/5), 우크라이나군의 트베리주 화학 공장 타격(12/6), 러시아 공격으로 하루 8명 사망·59명 부상(12/5, 키이우인디펜던트).",
+            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 이번 조회 매체에서 벨라루스 단독 신규 기사가 확인되지 않음.",
+            "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 12/3 가가우지아 신임 주지사 노선 논쟁과 최근 몰도바 영공 침범 보도가 배경.",
+            "루마니아": "RRI가 불가리아와의 흑해 안보 협력과 나토 지원 확대를 전함(12/4), 조르제스쿠 영향력 분석(Balkan Insight 12/4)."
+        },
+        "note": "작성 기준: 2026-12-06 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, RRI, LSM, ERR, LRT, Telex English, BTA, European Western Balkans, Expats.cz, Total Croatia News, N1 첫 화면을 확인했고 Sloveniatimes는 403으로 접근하지 못했습니다. 영국 국방장관·원전 휴전·플렌코비치 방문·코소보 기피 인물 지정·에스토니아 3건은 본문을 열어 확인했고 슬로바키아와 폴란드 거부권 내용은 Balkan Insight 요약 기준이며 의회 표결 날짜는 확인하지 못했습니다. 나머지 단신은 헤드라인 수준입니다. 한국 관련 검색(폴란드 방산·현대로템·한화, 체코 원전, 헝가리 배터리, 우크라이나 재건, 북한군, 연합뉴스·KOTRA 계열)에서는 최근 2~3일 내 확인된 신규 사건이 없었고, 11월 중순 헝가리 배터리 환경 규제 보도와 11월 10일 한국의 2027년 우크라이나 지원 1억 달러 예산 편성 보도가 최신이었습니다. 연합뉴스·KOTRA 사이트는 직접 열어 보지 못했습니다. 우크라이나 평화협상 날짜와 나토 요격안 결론, 세르비아 12/27 선거 결과는 아직 나오지 않았습니다."
+    },
+    {
         "date": "2026-12-05",
         "home": [
             0,
@@ -6260,243 +6463,5 @@ window.NEWS_DATA=[
             "루마니아": "체르나보더 원전 1호기 재가동, 우크라이나 외무장관과 흑해 안보 논의, 부쿠레슈티 공항 가짜 폭탄 협박(11/5~6, RRI)."
         },
         "note": "이 브리핑은 서비스 장애로 누락돼 2026-11-11에 소급 작성했습니다. 기준은 2026-11-05 저녁 ~ 11-06(한국시간)이며, 이후 일어난 사건은 넣지 않았습니다(예: 11월 6일 밤~7일 키이우 탄도미사일 공습은 제외). 현재 첫 화면과 기사 URL의 날짜, 웹검색으로 확인했고 Kyiv Independent, Radio Romania International, LSM, LRT, ERR, Balkan Insight, European Western Balkans, Telex, Total Croatia News 기사 본문 또는 목록을 열어 확인했습니다. 한계: Wayback Machine은 접근이 차단돼 쓰지 못했고, Notes from Poland·BTA·Expats.cz·N1 첫 화면에는 11월 5~6일자 기사가 보이지 않았으며 Sloveniatimes와 한국 언론·KOTRA는 조회하지 못했습니다. 발칸인사이트 일부 기사는 유료 구간 때문에 앞부분만 확인했고, 슬로바키아 단신은 검색 결과 요약만 확인해 배경으로만 썼습니다. 키이우인디펜던트 기사 제목(부상 21명)과 본문(23명) 수치가 달라 본문 기준으로 적었고, 코미슈바하 사망자는 매체별로 42~43명으로 달라 43명으로 적었습니다. 슬로바키아·슬로베니아·체코·불가리아·벨라루스는 대상 날짜 주요 보도가 확인되지 않아 배경 동향으로 대신했고, 폴란드 단신은 11월 5일자 기사를 근거로 했습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
-    },
-    {
-        "date": "2026-11-05",
-        "home": [
-            1,
-            4,
-            0
-        ],
-        "overview": "폴란드에서는 정부 측 판사들이 헌법재판소를 장악한 뒤 연정 파트너 PSL이 현직 헌법재판관 전원의 임기를 끝내는 개헌안을 내놨습니다. EU 집행위원회는 몬테네그로·알바니아·몰도바·우크라이나에 첫 가입 로드맵을 제시하는 확대 패키지를 채택했고 세르비아에는 실질적 진전이 없다고 평가했습니다. 우크라이나에서는 11월 3일 러시아의 에너지 시설 공습으로 키이우가 전쟁 이후 최악의 단수를 겪었습니다. 체코 중앙은행은 기준금리를 4%로 올렸고, 루마니아에서는 미국 국방차관이 방문해 흑해 안보를 논의했습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "키이우, 전쟁 이후 최악의 단수 사태…젤렌스키 “위트코프·쿠슈너와 1시간 반 통화”, 아부다비 3자 회담 준비",
-                "countries": [
-                    "우크라이나"
-                ],
-                "period": "2026-11-03 ~ 11-05",
-                "points": [
-                    "키이우인디펜던트에 따르면 11월 3일 러시아의 에너지 시설 공습은 올해 최대 규모였고, 키이우 상수도공사는 이 공습으로 도시 전체 급수가 사실상 끊겼다고 밝혔습니다. 많은 주민이 24시간 넘게 물을 쓰지 못했고, 물문제연구소 소장은 개전 이후 가장 심각한 단수라고 평가했습니다.",
-                    "11월 5일에도 정전으로 모든 구역에서 급수가 다시 불안정해졌고, 클리치코 시장은 오후 들어 수압이 점차 회복되고 있다고 말했습니다. 드니프로강을 건너는 지하철 노선은 잠시 운행이 중단됐다가 재개됐습니다.",
-                    "젤렌스키 대통령은 11월 4일 저녁 위트코프 특사·쿠슈너와 약 1시간 반 통화했다고 밝혔고, 양측은 아부다비 3자 회담을 준비 중이라고 수스필네는 전했습니다. 같은 날 젤렌스키 대통령은 산체스 총리와의 회담 뒤 스페인이 4억 3,700만 유로 규모 군사지원을 제공한다고 밝혔습니다.",
-                    "젤렌스키 대통령은 11월 2일 자포리자주 코미슈우하 마을에 FAB-3000 등 활공폭탄이 떨어져 43명이 숨지고 33명이 실종됐다고 밝혔습니다."
-                ],
-                "why": "협상 일정이 구체화되는 가운데 겨울을 앞두고 에너지·상수도 기반시설 공격이 민간 생활에 직접 타격을 주고 있습니다. 아부다비 3자 회담이 실제로 열리는지가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Russian strikes cause Kyiv's worst water outage of full-scale war",
-                        "url": "https://kyivindependent.com/russian-strikes-cause-kyivs-worst-water-outage-of-full-scale-war/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Ukraine war latest: Kyiv water supply disrupted after power fluctuations due to Russian attacks",
-                        "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-water-supply-disrupted-after-power-fluctuations-due-to-russian-attacks/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "War History – Russo-Ukrainian war archive, November 2026 (Suspilne 보도 목록)",
-                        "url": "https://warhistory.org/maps/ukraine/2026-11",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "폴란드 헌법재판소 사태, 연정 파트너 PSL이 현직 재판관 전원 임기 종료 개헌안 제시…체코 중앙은행은 금리 4%로 인상",
-                "countries": [
-                    "폴란드",
-                    "체코"
-                ],
-                "period": "2026-11-03 ~ 11-05",
-                "points": [
-                    "노트프롬폴란드에 따르면 11월 3일 정부 쪽 판사 8명이 헌법재판소 전원회의를 열어, 직무정지된 재판소장과 부소장 등을 정족수에서 빼는 방식으로 의결 정족수를 충족했다고 선언했습니다. 이 회의는 2027년 예산안을 채택하고 소장에 대한 징계 절차를 진행했으며, 나브로츠키 대통령 측은 이를 쿠데타라고 비판했습니다.",
-                    "브뤼셀시그널에 따르면 11월 5일 연정 소수 파트너 PSL은 현직 헌법재판관 전원의 임기를 끝내고 의회가 5분의 3 다수로 15명을 새로 선출하는 개헌안을 제안했습니다. 폴란드2050 등은 지지했고 PiS·시민연합·좌파는 회의적이었습니다.",
-                    "체코 중앙은행은 11월 5일 기준금리를 3.75%에서 4%로 0.25%포인트 올렸습니다. 이사 7명 중 4명이 찬성, 3명이 동결을 지지했고 성장률 전망은 2026년 1.7%, 2027년 2.5%로 낮췄습니다.",
-                    "키이우인디펜던트는 시에모니아크 장관이 폴란드 ABW가 러시아에 군수용 물자를 공급한 혐의자 6명을 체포했고 4명이 간첩 혐의로 구속됐다고 밝혔다고 전했습니다."
-                ],
-                "why": "폴란드에서는 헌법재판소가 사실상 두 갈래로 나뉜 상태에서 연정 내부에서 재판소 전면 재구성 방안까지 나와 법치 논란이 정치권 전체로 번지고 있습니다. 체코는 두 번째 인상으로 긴축 기조를 이어가며 2027년 인플레이션 전망을 높였습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Notes from Poland – Disputed Polish constitutional court holds first meeting after takeover by government-backed judges",
-                        "url": "https://notesfrompoland.com/?p=106353",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Brussels Signal – Attempts to reset Polish constitutional court stall as Tusk and EC double down",
-                        "url": "https://brusselssignal.eu/2026/11/attempts-to-reset-polish-constitutional-court-stall-as-tusk-and-ec-double-down/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Expats.cz – Czech National Bank raises interest rate to 4 percent as inflation risks persist",
-                        "url": "https://www.expats.cz/czech-news/article/czech-national-bank-raises-interest-rate-to-4-percent-as-inflation-risks-persist",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "CNB – CNB increases interest rates",
-                        "url": "https://www.cnb.cz/en/cnb-news/press-releases/CNB-increases-interest-rates-00025/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Ukraine war latest: Kyiv water supply disrupted after power fluctuations due to Russian attacks",
-                        "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-water-supply-disrupted-after-power-fluctuations-due-to-russian-attacks/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "에스토니아 에너지 국영사 감원 협의 착수 보도·북한 해커의 IT 전문가 노림…라트비아 마약 조직 적발, 정부 구성 난항",
-                "countries": [
-                    "에스토니아",
-                    "라트비아"
-                ],
-                "period": "2026-11-04 ~ 11-05",
-                "points": [
-                    "ERR 검색 결과에 따르면 에스토니아 국영 에너지그룹 에스티에네르기아가 목요일 집단 감원 협의를 시작할 예정이며, 최초 안은 전체 직위의 약 10% 감축입니다(제목·요약 기준).",
-                    "ERR에 따르면 북한 해커들이 에스토니아 IT 전문가를 노리고 있다는 보고서가 나왔습니다. 같은 날 ERR 검색 결과는 내년 외국인 노동자 2,569명 수용 계획과 보건 부문 노사 교섭 결렬도 전했습니다(제목·요약 기준).",
-                    "FrontPages.EU에 따르면 라트비아 경찰은 리가 주변 숲에 마약 36kg을 숨겨둔 조직을 적발했고, 범행이 교도소 안에서 관리된 정황이 있습니다.",
-                    "같은 소식지는 쿨베르그스 총리가 정부 구성에 어려움을 겪고 있으며 소수 정부 가능성이 있다고 전했습니다."
-                ],
-                "why": "발트 국가에서는 이날 안보 사건보다 사이버 위협, 공기업 구조조정, 정부 구성 문제 등 내부 현안 보도가 중심이었습니다. 라트비아의 정부 구성 결과가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "ERR – North Korean hackers are targeting Estonia's IT experts, report finds",
-                        "url": "https://news.err.ee/1610186932/north-korean-hackers-are-targeting-estonia-s-it-experts-report-finds",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "FrontPages.EU – Latvia: Drug ring managed from prison cell (11/5)",
-                        "url": "https://buttondown.com/frontpageseu/archive/latvia-drug-ring-managed-from-prison-cell/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "EU 집행위, 세르비아 협상 ‘실질적 진전 없음’ 평가…크로아티아 비상 비축 창고 비었다는 보도",
-                "countries": [
-                    "세르비아",
-                    "크로아티아"
-                ],
-                "period": "2026-11-04 ~ 11-05",
-                "points": [
-                    "유럽웨스턴발칸스에 따르면 집행위는 11월 4일 확대 패키지에서 세르비아가 양극화 심화와 EU 외교·안보 정책과의 낮은 일치도 탓에 협상에서 실질적 진전을 보이지 못했다고 평가했습니다. 다만 새로 선출된 정부가 이런 흐름을 되돌릴 권한이 있다고 덧붙였습니다.",
-                    "집행위는 EU 가입 전 에너지·교통·디지털·방위 분야 통합을 심화하는 공통 틀을 제시했고, 앞으로 6개월간 후보국들과 대화를 하겠다고 밝혔습니다.",
-                    "FrontPages.EU에 따르면 크로아티아에는 비밀 비축 시설이 357곳 있다고 알려졌지만 필수 물자가 비축된 곳이 없다는 보도가 나와 국가안보와 공중보건 우려가 제기됐습니다.",
-                    "같은 소식지는 HDZ 인사를 둘러싼 의사 집단 사직 문제와 알타은행 파산 후 거래 조사, 디나모 자그레브의 유로파리그 선더랜드전도 전했습니다."
-                ],
-                "why": "세르비아 새 정부가 EU 정책 일치도를 어떻게 다룰지가 협상 재개의 관건입니다. 크로아티아 보도는 소식지 요약만 확인해 세부 사실은 추가 확인이 필요합니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "European Western Balkans – European Commission adopts enlargement package with roadmaps for the most advanced candidates",
-                        "url": "https://europeanwesternbalkans.com/2026/11/04/european-commission-adopts-enlargement-package-with-roadmaps-for-the-most-advanced-candidates/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "FrontPages.EU – Croatia: Crisis depots found completely empty (11/5)",
-                        "url": "https://buttondown.com/frontpageseu/archive/croatia-crisis-depots-found-completely-empty/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "EU 확대 패키지, 몬테네그로·알바니아에 첫 가입 로드맵…몬테네그로 연내 협상 마무리 가능, 북마케도니아는 개헌 미이행",
-                "countries": [
-                    "몬테네그로",
-                    "알바니아",
-                    "북마케도니아"
-                ],
-                "period": "2026-11-04 ~ 11-05",
-                "points": [
-                    "유럽웨스턴발칸스에 따르면 집행위는 11월 4일 몬테네그로·알바니아·우크라이나·몰도바에 잠정 로드맵을 제안했으며, 상황에 따라 조정할 수 있습니다. 폰데어라이엔 집행위원장은 한 걸음씩 더 완전하고 강한 연합을 만들고 있다고 말했습니다.",
-                    "몬테네그로는 협상 장 21개를 잠정 종결했고 회원국이 동의하면 연말까지 나머지 장도 닫을 수 있다고 집행위는 밝혔습니다. 가입 조약 준비도 진행 중입니다.",
-                    "알바니아는 마지막 협상 묶음(클러스터)을 열었고 법치 분야 중간 기준을 충족해 4개 장을 추가로 잠정 종결할 길이 열렸으며, 2027년 협상 종료를 목표로 합니다.",
-                    "북마케도니아는 약속한 헌법 개정을 아직 채택하지 못했지만, 성장·개혁 지원기금 이행에서는 상위권을 유지하고 있다고 평가됐습니다."
-                ],
-                "why": "서발칸 후보국 사이에서 속도 차이가 로드맵 형태로 공식화됐습니다. 몬테네그로가 연내 장 종결에 필요한 회원국 동의를 얻는지가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "European Western Balkans – European Commission adopts enlargement package with roadmaps for the most advanced candidates",
-                        "url": "https://europeanwesternbalkans.com/2026/11/04/european-commission-adopts-enlargement-package-with-roadmaps-for-the-most-advanced-candidates/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Anadolu – EU sets out accession roadmaps, gradual integration plans for candidate countries",
-                        "url": "https://aa.com.tr/en/europe/eu-sets-out-accession-roadmaps-gradual-integration-plans-for-candidate-countries/4111618",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "루마니아, 미 국방차관 콜비 방문 맞아 흑해 안보 논의…몰도바, 친러 분리지역 지도자에 입국 금지",
-                "countries": [
-                    "루마니아",
-                    "몰도바"
-                ],
-                "period": "2026-11-04 ~ 11-05",
-                "points": [
-                    "RRI에 따르면 니쿨레스쿠 총리는 11월 5일 엘브리지 콜비 미 국방차관과 만나 방위산업 공동 생산·정비·물류 협력과 흑해 안보를 논의했습니다. 니쿨레스쿠 총리는 방위산업 협력 확대에 큰 관심을 밝혔습니다. 앞서 11월 4일 만난 니쿠쇼르 단 대통령은 드론 침범 등 하이브리드 위협을 언급하며 미국의 경제·군사 존재 강화를 요청했습니다.",
-                    "RRI에 따르면 11월 5일 밀라노발 부쿠레슈티행 항공편에 폭탄 위협이 접수돼 승객 182명과 승무원 7명이 내렸으나 위협은 근거 없는 것으로 확인됐습니다. 로이터는 같은 날 유럽 항공편 여러 대가 비슷한 위협으로 비상 착륙했다고 전했습니다.",
-                    "RRI에 따르면 올해 1~8월 루마니아 외국인직접투자는 전년 같은 기간보다 62% 넘게 줄었고, 극우 AUR은 나자레 재무장관 불신임 동의안을 제출해 다음 수요일 표결을 앞두고 있습니다. 체르나보다 원전 1호기는 재가동 절차에 들어갔고 금요일 계통 연결, 토요일 최대 출력 620MW 도달이 예정돼 있습니다.",
-                    "FrontPages.EU에 따르면 몰도바는 모스크바에서 푸틴 훈장을 받은 트란스니스트리아 지도자 크라스노셀스키에게 5년 입국 금지를 부과했습니다. 의회 상임위원회는 산두 대통령 직무정지를 요구한 야당 발의를 부결했고, EU는 2027년까지 협상 장 25개 잠정 종결을 목표로 합니다."
-                ],
-                "why": "루마니아는 미국과의 안보·방산 협력을 강화하는 한편 투자 급감과 재정적자 문제로 정치 압박을 받고 있습니다. 몰도바는 EU 가입 로드맵을 받은 같은 시기에 친러 분리지역 지도부와 대치 수위를 높였습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "RRI – November 5, 2026",
-                        "url": "https://www.rri.ro/en/actualitate/stiri/november-5-2026-id1080066.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – November 5, 2026 UPDATE",
-                        "url": "https://www.rri.ro/en/actualitate/stiri/november-5-2026-update-id1080333.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – November 4, 2026 UPDATE",
-                        "url": "https://www.rri.ro/en/actualitate/stiri/november-4-2026-update-id1079810.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "FrontPages.EU – Moldova: Putin award earns separatist a travel ban (11/5)",
-                        "url": "https://buttondown.com/frontpageseu/archive/moldova-putin-award-earns-separatist-a-travel-ban/",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "헌법재판소 전원회의(11/3) 이후 PSL이 현직 재판관 전원 임기 종료 개헌안 제안(11/5), ABW가 러시아 군수물자 공급 혐의자 6명 체포(노트프롬폴란드·브뤼셀시그널·키이우인디펜던트).",
-            "체코": "중앙은행이 기준금리를 3.75%에서 4%로 인상, 이사 4대3 표결, 2027년 인플레이션 전망 3.2%(11/5, Expats.cz·CNB).",
-            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 일부 소식지 요약만 검색됐고 원문 확인이 어려워 쓰지 않음.",
-            "헝가리": "비밀경찰 문서 공개가 시작됐지만 대부분은 비공개로 남는다는 보도, 국가기록원이 렌제크를 협력자로 잘못 표기했다고 사과(11/5, FrontPages.EU·텔렉스 인용).",
-            "에스토니아": "에스티에네르기아 감원 협의 착수 예정과 북한 해커의 IT 전문가 노림 보고서(11/5, ERR, 일부는 제목 기준).",
-            "라트비아": "리가 인근 마약 조직 적발, 쿨베르그스 총리의 정부 구성 난항 보도(11/5, FrontPages.EU).",
-            "리투아니아": "최근 48시간 내 주요 보도 확인되지 않음. LRT 11월 5일자 기사를 검색으로 찾지 못함.",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes 11월 5일자 기사를 찾지 못함.",
-            "크로아티아": "비밀 비축 시설 357곳에 필수 물자가 없다는 보도, HDZ 인사 문제로 의사 집단 사직 논란(11/5, FrontPages.EU).",
-            "세르비아": "집행위가 세르비아 협상에 실질적 진전이 없다고 평가하면서도 새 정부에 흐름을 되돌릴 권한이 있다고 언급(11/4, 유럽웨스턴발칸스).",
-            "보스니아 헤르체고비나": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 중앙선관위가 선거 결과를 확정하고 정부 구성이 시작됐다는 보도(11/3, 노보스티 검색 결과 제목 기준).",
-            "몬테네그로": "집행위가 협상 장 21개 잠정 종결 상태에서 연말까지 나머지 장 종결 가능하다고 평가, 첫 가입 로드맵 제안(11/4, 유럽웨스턴발칸스).",
-            "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 확대 패키지 관련 기사 제목에 언급됐으나 본문에서 코소보 내용은 확인하지 못함.",
-            "알바니아": "마지막 협상 묶음을 열고 2027년 협상 종료를 목표로 한 로드맵 제안, 최대 규모 시민 동원도 집행위가 언급(11/4, 유럽웨스턴발칸스).",
-            "북마케도니아": "약속한 헌법 개정을 아직 채택하지 못했으나 성장·개혁 지원기금 이행은 상위권이라는 집행위 평가(11/4, 유럽웨스턴발칸스).",
-            "불가리아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 소피아에서 동물학대 대응 촉구 시위(11/4, BTA 목록 제목 기준).",
-            "우크라이나": "키이우 최악의 단수 지속, 젤렌스키 위트코프·쿠슈너와 통화 후 아부다비 3자 회담 준비, 스페인 4억 3,700만 유로 군사지원(11/3~5, 키이우인디펜던트·수스필네).",
-            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "몰도바": "크라스노셀스키에 5년 입국 금지, 산두 대통령 직무정지 야당 발의 부결, EU가 2027년까지 장 25개 잠정 종결 목표(11/5, FrontPages.EU).",
-            "루마니아": "콜비 미 국방차관 방문과 흑해 안보 논의, 밀라노발 항공편 폭탄 위협 소동, 외국인직접투자 62% 감소, 재무장관 불신임안 제출(11/4~5, RRI)."
-        },
-        "note": "이 브리핑은 서비스 장애로 빠진 2026-11-05분을 2026-11-11에 소급 작성한 것입니다. 기준은 한국시간 11월 5일이며, 이후 일어난 일은 쓰지 않았습니다. 사용한 자료는 Kyiv Independent, Radio Romania International, Notes from Poland(11/3 기사), Brussels Signal(11/9 게재 기사 중 11/5 사실만 사용), Expats.cz·CNB, European Western Balkans, Anadolu, ERR, FrontPages.EU 소식지와 War History 사건 목록입니다. 기사 본문을 열어 확인한 것은 키이우인디펜던트·RRI·노트프롬폴란드·브뤼셀시그널·Expats.cz·유럽웨스턴발칸스와 FrontPages.EU 3건(라트비아·크로아티아·몰도바, 헝가리 포함 시 4건)이며, ERR의 감원·외국인 노동자 쿼터는 검색 결과 제목·요약만 확인했습니다. 젤렌스키 통화와 스페인 지원은 War History에 인용된 수스필네 목록으로만 확인했고 원문은 열지 못했습니다. FrontPages.EU는 aggregator 요약이라 원문 매체를 확인하지 못했습니다. Wayback Machine과 ISW(criticalthreats.org)는 접속이 막혀 열지 못했고, LSM·LRT·BTA·Telex·N1·Total Croatia News·Sloveniatimes·KOTRA·한국 언론은 대상 날짜 기사를 찾지 못했습니다. 슬로바키아·리투아니아·슬로베니아·보스니아·코소보·불가리아·벨라루스는 확인된 주요 보도가 없어 단신으로 대신했습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];
