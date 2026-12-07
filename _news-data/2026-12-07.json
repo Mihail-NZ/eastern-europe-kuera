@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-07",
+  "home": [0, 1, 3],
+  "overview": "독일 대외정보국이 우크라이나에 러시아 내 표적 정보를 제공하고 요원을 보낼 계획이라는 독일 공영방송 보도가 나왔고, 유럽이 대러 협상 틀과 제재 복원 장치를 마련 중이라는 보도도 이어졌습니다. 헝가리 에너지장관은 2027년 11월부터 러시아산 가스 수입을 중단할 수 있다고 밝혔고, 세르비아에서는 유일한 정유소를 둔 NIS의 미국 제재 면제 허가가 12월 11일 만료를 앞두고 있습니다. 발트 3국과 프랑스는 하이브리드 위협 공동 대응 선언을 채택했습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "독일 대외정보국, 우크라이나에 러시아 내 표적 정보 제공·요원 파견 계획…독일 공영방송 보도",
+      "countries": ["우크라이나"],
+      "period": "2026-12-06 ~ 12-07",
+      "points": [
+        "키이우인디펜던트는 12월 7일 독일 공영방송 ARD 보도를 인용해 독일 연방정보부(BND)가 우크라이나에 표적 정보를 제공하고 우크라이나 드론·사이버 부대와 함께 일할 요원을 우크라이나에 두려 한다고 전했습니다.",
+        "BND는 러시아 내 군사 표적을 식별해 정확한 좌표를 우크라이나군에 넘기는 조직을 만든 것으로 알려졌으나, 지금까지는 우크라이나 영토 안의 표적에만 도움을 줬다고 합니다.",
+        "법적 기반은 2027년 1월 1일 발효하는 정보기관 개혁법입니다. 독립 통제위원회가 승인하면 의회 동의 없이도 지원할 수 있고, 위원회가 러시아를 독일에 대한 지속적 위협으로 판단하면 무력을 포함한 작전 수단을 쓸 수 있게 됩니다.",
+        "키이우인디펜던트 목록에는 폴리티코 인용으로 유럽이 협상 작업반과 제재 복원(스냅백) 장치를 담은 대러 협상 틀을 구상했다는 기사, 젤렌스키 대통령의 영국 깜짝 방문, 12월 14~15일 G20 회의에 초청받지 못했다는 발언, IMF 16억 달러 분할금 협상 타결 기사도 올랐습니다."
+      ],
+      "why": "독일이 정보 지원의 범위를 러시아 내 표적까지 넓히려 한다는 보도로, 러시아와의 직접 충돌 위험을 둘러싼 논쟁이 커질 수 있습니다. 보도는 방송 인용이어서 독일 정부의 공식 확인 여부와 실제 시행 시점은 확인되지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – German intelligence to help Ukraine target sites in Russia, public broadcaster says", "url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/", "lang": "EN" },
+        { "name": "Kyiv Independent – Europe outlines framework for Russia peace talks, develops sanctions snapback mechanism, Politico reports", "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/", "lang": "EN" },
+        { "name": "Kyiv Independent – Zelensky arrives in UK for surprise visit", "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "헝가리 에너지장관, 2027년 11월부터 러시아산 가스 수입 중단 가능…공급선은 루마니아·크로아티아·오스트리아",
+      "countries": ["헝가리"],
+      "period": "2026-12-03 ~ 12-04",
+      "points": [
+        "텔렉스에 따르면 카피타니 경제에너지장관은 브뤼셀에서 헝가리가 2027년 11월부터 러시아산 천연가스 수입을 멈출 준비가 돼 있다고 밝혔고, 유로뉴스가 12월 3일 먼저 보도했습니다.",
+        "대체 공급선으로 루마니아 흑해 네프툰 딥 가스전, 크로아티아 크르크섬 LNG 터미널, 오스트리아를 들었습니다. 슬로베니아 방향을 뺀 모든 방향에 가스 연결망이 있다고 설명했습니다.",
+        "그는 가스 가격은 네덜란드 TTF 지표에 연동돼 공급처를 바꿔도 가격에는 영향이 없고 운송비만 달라질 수 있다고 말했습니다. 러시아산 원유는 중단 시점을 정하지 않았으며 크로아티아와 야나프 송유관 협력을 하고 있다고 했습니다.",
+        "텔렉스는 12월 4일 마자르 총리가 오르반 정권이 정보기관을 정치적으로 이용했다고 말한 소식과, 12월 3일 검찰이 오르반 사위 티보르츠의 전 사업체 수사를 재개한 소식도 전했습니다."
+      ],
+      "why": "EU 안에서 러시아 에너지에 가장 오래 의존해 온 나라가 처음으로 가스 중단 시점을 언급했습니다. 원유는 시점이 없고, 가스 중단의 구체적 계약·법적 절차는 보도에 나와 있지 않습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Telex English – Hungary may end Russian gas imports by November 2027, Kapitány says", "url": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says", "lang": "EN" },
+        { "name": "Telex English – Magyar says Orbán used intelligence agency for political purposes", "url": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes", "lang": "EN" },
+        { "name": "Telex English – Hungarian prosecutors reopen probe into former business of Orbán's son-in-law", "url": "https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "발트 3국·프랑스, 하이브리드 위협 공동 대응 선언 채택…에스토니아 물가 4.6% 상승",
+      "countries": ["에스토니아", "라트비아", "리투아니아"],
+      "period": "2026-12-05 ~ 12-07",
+      "points": [
+        "ERR에 따르면 에스토니아·라트비아·리투아니아와 프랑스는 12월 5일(금) 파괴 공작, 사이버 공격, 허위정보 같은 적대적 하이브리드 활동에 공동 대응하는 선언을 채택했습니다.",
+        "선언에는 정보 공유와 대응 조율, 제재 협력, 공동 전략 홍보, 사이버 보안 강화, 책임자 식별과 공개 지목이 담겼고 나토·EU·OECD 안에서도 협력을 넓히기로 했습니다.",
+        "차흐크나 에스토니아 외무장관은 러시아를 주된 배후로 지목하며 덴마크 암살 시도, 라이프치히 공항 드론 공격, 에스토니아 방산 기업 공격 시도를 예로 들었습니다.",
+        "ERR는 12월 7일 에스토니아 11월 소비자물가가 1년 전보다 4.6% 올랐다고 전했고, 전 패르누 시장 코센크라니우스가 새 사회부 장관이 된다고 보도했습니다."
+      ],
+      "why": "러시아 하이브리드 공격에 대한 대응이 발트와 서유럽 개별 국가 사이의 공동 틀로 넓어졌습니다. 선언은 협력 원칙 수준이며 구체적 공동 조직이나 예산은 보도에 나와 있지 않습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "ERR – Baltic states and France agree to boost cooperation against hybrid threats", "url": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats", "lang": "EN" },
+        { "name": "LSM – France and Baltics team up to counter Russia's increasingly gonzo hybrid efforts", "url": "https://eng.lsm.lv/article/politics/diplomacy/07.12.2026-france-and-baltics-team-up-to-counter-russias-increasingly-gonzo-hybrid-efforts.a675010/", "lang": "EN" },
+        { "name": "ERR – Prices rise by 4.6% in November on year", "url": "https://news.err.ee/1610217376/prices-rise-by-4-6-in-november-on-year", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "세르비아 유일 정유소 NIS, 미국 제재 면제 12월 11일 만료 앞둬…새 정부 구성 전 결정 압박",
+      "countries": ["세르비아"],
+      "period": "2026-12-07",
+      "points": [
+        "발칸인사이트(BIRN)에 따르면 세르비아 유일의 판체보 정유소는 전체 자동차 연료의 약 3분의 2를 공급하며, 12월 11일 만료되는 미국 허가로 가동 중입니다. 1월 이후 미 재무부 해외자산통제국(OFAC)의 단기 허가로 운영돼 왔습니다.",
+        "소유사 NIS는 미국 제재를 받는 가즈프롬네프트가 최대주주입니다. 가장 최근 허가는 10월 30일 발급된 42일짜리로, 보통 30일 안팎이던 연장보다 길지만 겨울을 넘기기에는 부족하다고 합니다.",
+        "헝가리 MOL이 러시아 지분 인수를 협상 중이고, 세르비아와 가즈프롬의 가스 계약은 12월 31일 만료됩니다.",
+        "10월 25일 선거에서 학생 주도 운동이 14년 집권한 진보당을 꺾었으나 새 정부는 아직 구성되지 않았고, 이 정부가 NIS의 운명을 정해야 한다고 합니다. 유럽웨스턴발칸스는 12월 3일 연말까지 새 정부가 구성될 수 있다고 전했습니다."
+      ],
+      "why": "연료 공급이 걸린 제재 면제가 일주일 안에 끝나는데 새 정부가 아직 없어, 연장 여부와 지분 매각이 겨울 에너지 안정에 직접 영향을 줍니다. 기사 본문 일부는 유료 구간이라 확인하지 못했고, 허가 연장 여부는 아직 나오지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Serbia's NIS, a Lesson in the Limits of Energy Policy", "url": "https://balkaninsight.com/2026/12/07/serbias-nis-a-lesson-in-the-limits-of-energy-policy/bi/", "lang": "EN" },
+        { "name": "European Western Balkans – Serbia's new government could be formed by the end of the year", "url": "https://europeanwesternbalkans.com/2026/12/03/serbias-new-government-could-be-formed-by-the-end-of-the-year/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "북마케도니아 집권당 불법자금 재판, 올해 예정된 13차례 심리 모두 불발",
+      "countries": ["북마케도니아"],
+      "period": "2026-12-07",
+      "points": [
+        "발칸인사이트에 따르면 집권 VMRO-DPMNE의 불법·미신고 자금 의혹을 다루는 탈리르 1 재판에서 2026년 예정된 13차례 심리가 모두 연기되거나 취소됐고 올해 재판 기일이 한 번도 열리지 않았습니다.",
+        "피고에는 2006~2016년 총리를 지낸 그루옙스키 전 대표를 비롯한 전직 당 간부들이 포함돼 있습니다.",
+        "기소가 8년 전이지만 1심 판결과는 거리가 멀고, 옛 특별검찰이 제기한 마지막 사건 중 하나라고 합니다.",
+        "같은 날 BTA는 불가리아의 2027년 예산안이 의회 위원회 2차 심의에 올라 170건의 수정안이 제출됐다고 전했습니다."
+      ],
+      "why": "집권당이 연루된 부패 사건이 해를 넘겨 정지돼 법치 개선을 요구하는 EU 가입 과정에서 사법 신뢰 문제로 부각될 수 있습니다. 심리가 미뤄진 구체적 이유는 열린 본문에서 확인되지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – In North Macedonia Ruling Party Illegal Funds Trial, No Hearings for a Year", "url": "https://balkaninsight.com/2026/12/07/in-north-macedonia-ruling-party-illegal-funds-trial-no-hearings-for-a-year/bi/", "lang": "EN" },
+        { "name": "BTA – Draft 2027 State Budget Goes to Second Reading in Parliamentary Committee", "url": "https://www.bta.bg/en/news/economy/1262229-draft-2027-state-budget-goes-to-second-reading-in-parliamentary-committee-with-1", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "몰도바 최대 항공사 플라이원, 플라호트니우크 연계 의혹과 소유구조 변경 명령 속 불확실성 지속",
+      "countries": ["몰도바"],
+      "period": "2026-12-07",
+      "points": [
+        "발칸인사이트에 따르면 6월 22일 투자심사기관은 플라이원 소유주에게 3개월 안에 소유·지배 구조를 바꾸라고 명령하고 추가 투자를 금지했으나 운항 중단은 요구하지 않았습니다. 소유주는 7월 21일 이의를 제기했고 법정 다툼이 진행 중입니다.",
+        "검찰은 자금세탁·탈세를 의심하며 2백만 유로 넘는 미신고 자금이 초기 자본으로 쓰였다고 보고 있습니다. 2025년 8월 정보당국은 소유주 체보타리를 도주 중인 올리가르히 플라호트니우크와 연관된 인물로 지목했습니다.",
+        "2023년 6~10월 키시너우-예레반 전세기 594편이 운항됐고, 2024년 4월 22일 공항 검사에서 도착 승객 135명이 1백만 달러 넘는 현금을 들여온 것이 확인돼 검찰은 범죄조직 연루로 보고 있습니다.",
+        "몰도바 중앙은행은 11월 7일 자회사 BPay의 영업 허가를 6개월 정지했습니다. 소유주들은 모든 혐의를 부인하며 당국이 매각을 강요한다고 주장합니다."
+      ],
+      "why": "몰도바 항공 인프라가 제재·자금세탁 의혹과 맞물려 있어 항공사의 향방이 국가 안보와 투자심사 제도의 시험대가 됐습니다. 법원 판단과 소유구조 변경 이행 여부는 아직 나오지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Moldova's Largest Airline FlyOne Remains Under a Cloud", "url": "https://balkaninsight.com/2026/12/07/moldovas-largest-airline-flyone-remains-under-a-cloud/rd/", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "두다 전 대통령이 모라비에츠키 전 총리의 우파 야당 모임 ‘개발 플러스’ 정책위원회에 합류(12/6 발표, Notes from Poland 12/7). 의회는 시민 발의 사냥 규제 강화안을 부결(12/4).",
+    "체코": "외국인 유학생 비자 제도 점검, 독신 여성 체외수정 허용 논의는 1월 내각에서 예정, 도시별 심야 주류 판매 금지안 검토(Expats.cz 12/7 헤드라인).",
+    "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 직전 확인된 소식은 의회의 부당이익 수수 범죄 조항 폐지안 가결과 대통령 환송 시사(12/4).",
+    "헝가리": "카피타니 장관 2027년 11월 러시아산 가스 수입 중단 가능 발언, 마자르 총리의 정보기관 정치 이용 비판, 티보르츠 사건 수사 재개(12/3~4, Telex).",
+    "에스토니아": "발트 3국·프랑스 하이브리드 위협 공동 선언(12/5), 11월 물가 4.6% 상승, 전 패르누 시장 코센크라니우스가 사회부 장관 내정(12/7, ERR). 12/5 러시아 접경 페첼리 지역 주민 약 300명이 이주를 원할 수 있다는 보도.",
+    "라트비아": "프랑스·발트 하이브리드 협력(12/7), 리에피냐 의원이 라트비아 퍼스트 원내 모임 탈퇴, 시굴다 화재로 어린이 2명 사망(12/7, LSM 헤드라인).",
+    "리투아니아": "클라이페다 터미널 그룹이 항만 운영사 클라스코 인수 승인을 받음(12/7), 발트 봉쇄가 러시아 곡물 수출을 막지 못한다는 분석(12/6, LRT 헤드라인).",
+    "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속이 막혀(403) 확인하지 못했고 배경으로 EWB가 세르비아 가입에 대한 슬로베니아의 입장을 거론(12/3).",
+    "크로아티아": "토탈크로아티아뉴스는 한 의원이 파벨리치 유해 송환을 제안했다고 전했고(12/7 헤드라인), 몬테네그로에 요구한 5개 사안이 미해결이라는 보도(12/5). 크르크섬 LNG 터미널은 헝가리 가스 대체 공급선으로 거론됨(12/4).",
+    "세르비아": "NIS 정유소의 미국 허가가 12/11 만료 예정, 가즈프롬 가스 계약은 12/31 만료(BIRN 12/7). 새 정부는 연말까지 구성 가능성(EWB 12/3).",
+    "보스니아 헤르체고비나": "SDP 당대회 갈등으로 정부 참여 여부 논쟁(12/6), 신정부 구성을 두고 NiP와 SDA 충돌(12/5), 사라예보 이산화황 급등(12/5, N1).",
+    "몬테네그로": "최근 48시간 내 새 주요 보도 확인되지 않음. 크로아티아가 요구한 5개 사안이 EU 가입 경로를 막고 있다는 보도(12/5 Total Croatia News)와 EU 자금 지급 결정(12/4)이 배경.",
+    "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 직전 확인된 소식은 유엔 코소보임무단 직원 2명 포함 3명 기피 인물 지정(12/2~3).",
+    "알바니아": "최근 48시간 내 주요 보도 확인되지 않음. 12/4 EU가 알바니아·몬테네그로·북마케도니아에 약 3억 3,800만 유로를 지급한다는 결정이 확인된 배경.",
+    "북마케도니아": "집권당 불법자금 탈리르 1 재판에서 올해 13차례 심리 모두 불발(12/7, BIRN).",
+    "불가리아": "2027년 예산안 위원회 2차 심의에 수정안 170건, 민주불가리아가 재정적자 2.8% 목표 제시, 이오토바 대통령이 소피아 난방 위기로 시장 비판(12/7, BTA).",
+    "우크라이나": "독일 정보부의 표적 지원 계획 보도(12/7), 유럽의 협상 틀·제재 복원 장치 구상(폴리티코 인용), 젤렌스키 영국 방문(12/6), 러시아 외교 공관 철수 계획 없음(시비하 외무장관, 12/7).",
+    "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 이번 조회 매체에서 벨라루스 단독 신규 기사가 확인되지 않음.",
+    "몰도바": "플라이원 항공사 소유구조·자금세탁 의혹 보도(12/7, BIRN), 중앙은행이 자회사 BPay 영업 허가 6개월 정지(11/7).",
+    "루마니아": "최근 48시간 내 주요 보도 확인되지 않음(RRI는 일일 요약만 노출). 흑해 네프툰 딥 가스전이 헝가리의 러시아 가스 대체 공급선으로 거론됨(12/4)."
+  },
+  "note": "작성 기준: 2026-12-07 저녁(한국시간). Kyiv Independent, RRI, LSM, LRT, ERR, Notes from Poland, Balkan Insight, BTA, European Western Balkans, Expats.cz, Total Croatia News, Telex English, N1 첫 화면을 확인했고 Sloveniatimes는 403으로 접근하지 못했습니다. 독일 BND·헝가리 가스·세르비아 NIS(본문 일부 유료)·북마케도니아 재판(본문 일부 유료)·몰도바 플라이원·발트 선언·두다 합류는 본문을 열어 확인했습니다. 우크라이나 협상 틀, 젤렌스키 영국 방문, IMF 분할금, 폴란드 외 나머지 단신은 헤드라인 수준입니다. 한국 관련 검색(폴란드 방산, 체코 원전, 헝가리 배터리, 우크라이나 재건·북한군, 한화·현대로템·KHNP 영문 검색)에서는 12월 첫 주의 새 사건이 확인되지 않았습니다. 참고로 확인된 가장 최근 소식은 10월 29일 KHNP의 체코 두코바니 시공 컨소시엄 협상 종료 보도와 11월 한국 배터리 기업의 헝가리 환경 규제 대응 공동선언이며, 체코 부총리의 12월 방한 계획은 날짜를 확인하지 못했습니다. 연합뉴스·KOTRA는 직접 열지 못했습니다. 세르비아 NIS 허가 연장, 독일 정보 지원의 시행, 나토의 우크라이나 상공 요격안 결론은 아직 나오지 않았습니다."
+}
