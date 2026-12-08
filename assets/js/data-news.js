@@ -1,6 +1,228 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-08",
+        "home": [
+            0,
+            2,
+            3
+        ],
+        "overview": "미국 연방정부 예산 시한(12월 11일)을 앞두고 트럼프 대통령이 셧다운 시 우크라이나를 포함한 대외 원조 중단을 경고했고, 월스트리트저널은 국방장관이 우크라이나 지원 전면 중단과 유럽 주둔 미군 재배치를 담은 문서를 준비 중이라고 전했습니다. 에스토니아는 12월 1일부터 러시아와의 도로 국경 통과소를 6개월간 닫았고 첫 러시아인 추방이 보고됐습니다. 보스니아 헤르체고비나는 에너지공동체의 러시아 가스 수입 금지 결정에 반대표를 던졌다는 보도가 나왔습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "미국 셧다운 시 우크라이나 지원 중단·유럽 미군 재배치 경고…12월 11일 예산 시한",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-07 ~ 12-08",
+                "points": [
+                    "키이우인디펜던트에 따르면 트럼프 대통령은 12월 7일 트루스소셜에 셧다운이 오면 아시아·유럽(우크라이나와 나토 포함)·아프리카 등의 병력을 옮겨야 하고 우크라이나를 포함한 어떤 대외 원조도 줄 수 없다고 썼습니다. 왜 해외 주둔 병력을 옮겨야 하는지는 설명하지 않았습니다.",
+                    "월스트리트저널은 서명 전 국방부 문서 초안을 인용해 헤그세스 국방장관이 셧다운 시 정보 공유·물류 지원·탄약 공급을 포함한 우크라이나 지원 전면 중단과 유럽 주둔 미군 재배치를 준비한다고 전했습니다. 문서는 셧다운이 발생하면 즉시 서명될 예정이라고 합니다. 철수 규모는 적혀 있지 않고, 미국 법은 특정 조건 없이 유럽 병력을 7만 6천 명 아래로 줄이는 것을 제한합니다.",
+                    "의회는 12월 11일까지 새 예산을 처리해야 하며 못 하면 12월 12일 부분 셧다운이 시작됩니다. 행정부는 2027년 3월까지 연장안을 제시했고, 여야는 이란 군사작전 예산 등을 두고 갈라져 있습니다.",
+                    "키이우인디펜던트는 같은 기간 네덜란드가 나토의 PURL(미국산 무기 구매 지원) 체계로 3억 8천만 달러를 지원하기로 했고, 우크라이나가 1,000명 넘는 포로 교환을 이번 주 안에 바라고 있다고도 전했습니다."
+                ],
+                "why": "미국의 대우크라이나 지원과 유럽 안보 공약이 국내 예산 갈등과 얽혀 흔들릴 수 있다는 신호입니다. 다만 보도는 초안 문서와 SNS 게시글에 근거하며 국방부·의회·우크라이나 정부의 공식 반응은 확인되지 않았고, 국방부 비상계획상 해외 주둔 등 필수 군사작전은 보통 셧다운 중에도 계속된다고 합니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+                        "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
+                        "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Netherlands to provide $380 million in military aid to Ukraine",
+                        "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "폴란드 카친스키, 극우 브라운과의 연정 가능성 배제 안 해…체코 문화장관은 리디체 추모관장 해임",
+                "countries": [
+                    "폴란드",
+                    "체코"
+                ],
+                "period": "2026-12-07 ~ 12-08",
+                "points": [
+                    "Notes from Poland에 따르면 야당 지도자 카친스키는 친러 성향을 이유로 앞서 선을 그었던 극우 브라운과의 연정 가능성을 배제하지 않았습니다.",
+                    "같은 매체는 두다 전 대통령이 야당 모임에 합류했고, 모라비에츠키 전 총리가 그와 함께 폴란드를 위한 계획을 준비하겠다고 했다고 전했습니다. 우크라이나인 절반가량이 폴란드에서 적대감을 겪는다는 대규모 조사 결과도 나왔습니다.",
+                    "Expats.cz에 따르면 체코 문화장관은 반역적이라고 묘사된 발언을 이유로 리디체 추모관 관장을 해임했습니다.",
+                    "인도 모디 총리가 12월 10~11일 프라하를 방문해 바비시 총리, 파벨 대통령과 회담할 예정이라고 Expats.cz가 전했습니다."
+                ],
+                "why": "폴란드 야권의 연합 구도가 다음 선거를 앞두고 극우 쪽으로 열릴 가능성을 보여 줍니다. 체코 해임의 구체적 발언 내용과 회담 의제는 헤드라인 수준으로만 확인됐습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Notes from Poland – Polish opposition leader Kaczyński refuses to rule out coalition with radical-right Braun",
+                        "url": "https://notesfrompoland.com/2026/12/07/polish-opposition-leader-kaczynski-refuses-to-rule-out-coalition-with-radical-right-braun/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Notes from Poland – Former Polish President Duda joins opposition group",
+                        "url": "https://notesfrompoland.com/2026/12/07/former-polish-president-duda-joins-opposition-group/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Expats.cz – Czech culture minister fires Lidice Memorial director over treason remarks",
+                        "url": "https://www.expats.cz/czech-news/article/czech-culture-minister-fires-lidice-memorial-director-over-treason-remarks",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Expats.cz – Indian PM Modi to visit Prague Dec. 10–11",
+                        "url": "https://www.expats.cz/czech-news/article/indian-pm-modi-to-visit-prague-dec-10-11-for-talks-with-babis-and-pavel",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "에스토니아, 러시아 접경 도로 통과소 6개월 폐쇄 후 첫 러시아인 추방…라트비아 쪽 통행 급증",
+                "countries": [
+                    "에스토니아",
+                    "라트비아"
+                ],
+                "period": "2026-12-04 ~ 12-08",
+                "points": [
+                    "키이우인디펜던트에 따르면 에스토니아는 드론 침입과 드론 업체 스레오드 시스템스 방화 미수 사건 이후 12월 1일부터 러시아와의 모든 도로 국경 통과소를 6개월간 닫았습니다. 에스토니아 당국은 이 방화 미수를 러시아 군사정보기관 소행으로 지목했습니다.",
+                    "12월 4일 형기를 마친 러시아 국적자 1명이 폐쇄 이후 처음으로 추방됐고 ERR가 12월 8일 보도했습니다. 2023년 장기체류 허가가 취소된 인물로, 석방 즉시 에스토니아와 솅겐 지역을 떠나라는 명령을 받았습니다.",
+                    "ERR는 12월 7일 에스토니아가 국경을 닫은 뒤 러시아에서 라트비아로 들어가는 통행이 급증했다고 전했습니다. 키이우인디펜던트는 핀란드도 국경을 닫았고 라트비아는 폐쇄 여부를 검토 중이라고 썼습니다.",
+                    "EU 내무장관들은 12월 3일 러시아인에게 발급하는 비자를 최소로 줄이는 조치를 논의했습니다."
+                ],
+                "why": "러시아의 하이브리드 공격에 대한 대응이 접경 통제 강화로 이어지고 있고, 한 나라가 닫으면 인접국으로 통행이 몰리는 풍선 효과가 나타났습니다. 라트비아의 결정은 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – First Russian deported from Estonia after border closure",
+                        "url": "https://kyivindependent.com/first-russian-deported-from-estonia-after-border-closure/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – Estonia deports Russian citizen for first time since border closure",
+                        "url": "https://news.err.ee/1610218327/estonia-deports-russian-citizen-for-first-time-since-border-closure",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – Traffic from Russia to Latvia spikes after Estonia closes border",
+                        "url": "https://news.err.ee/1610217604/traffic-from-russia-to-latvia-spikes-after-estonia-closes-border",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "보스니아 헤르체고비나, 에너지공동체 러시아 가스 수입 금지 결정에 반대표…2027년 9월 30일 시행",
+                "countries": [
+                    "보스니아 헤르체고비나"
+                ],
+                "period": "2026-12-08",
+                "points": [
+                    "발칸인사이트에 따르면 11월 말 빈에서 열린 에너지공동체 각료이사회가 2027년 9월 30일부터 러시아산 천연가스 수입을 금지하는 구속력 있는 조치를 채택했고, 보스니아는 반대표를 던졌습니다.",
+                    "보스니아 대표 코사라치 장관은 러시아 가스도 동부 연결 가스관도 포기하지 않겠다고 말했습니다. 러시아에 우호적인 스릅스카 공화국의 입장을 따른 것이며, 한 분석가는 예외를 얻기 위한 협상용일 수 있으나 예외가 인정될 가능성은 낮다고 봤습니다.",
+                    "보스니아가 국제 가스망과 연결된 곳은 즈보르니크뿐이며 러시아 가스만 흐릅니다. 연방 에너지부는 남부 연결 가스관 문제가 풀리지 않으면 2028년 1월 1일부터 가스 접근이 끊길 수 있다고 경고했습니다.",
+                    "남부 연결 가스관은 미국계 AAFS를 사업자로 지명했으나 계약은 없고, EU는 이 때문에 EU 자금과 가입 절차가 위태로워질 수 있다고 경고했습니다. 미국 수출입은행과 개발금융공사는 AAFS 지원에서 빠졌습니다. 같은 날 N1은 관계자가 이 사업이 위험하지 않다고 주장했다고 전했습니다."
+                ],
+                "why": "에너지 공급과 EU 가입 경로가 맞물려 있어 대체 가스관이 없는 상태에서 금지 시한이 정해졌습니다. 예외 인정 여부와 가스관 계약은 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Bosnia Clings to Russian Gas Amid EU Pressure and Pipeline Complications",
+                        "url": "https://balkaninsight.com/2026/12/08/bosnia-clings-to-russian-gas-amid-eu-pressure-and-pipeline-complications/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "N1 – Southern Interconnection gas project is not at risk, AAFS representative insists",
+                        "url": "https://n1info.ba/english/news/aafs-representative-insists-southern-interconnection-gas-project-is-not-at-risk-cites-alternative-funding-and-state-property-solution/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "코소보 북부 세르비아계 시장들, 소수민족 부시장 미임명으로 제재 위기…EU 집행위원 후보국 지위 논의 촉구",
+                "countries": [
+                    "코소보"
+                ],
+                "period": "2026-12-07 ~ 12-08",
+                "points": [
+                    "발칸인사이트에 따르면 코소보 북부 세르비아계 다수 지역 시장들이 지방선거 1년이 넘도록 소수민족 부시장을 임명하지 않아 제재 가능성이 제기됐습니다.",
+                    "유럽웨스턴발칸스는 12월 7일 코스 EU 확대담당 집행위원이 프리슈티나 방문 중 회원국들이 코소보의 후보국 지위를 논의할 때가 됐다고 말했다고 전했습니다.",
+                    "BTA는 12월 7일 불가리아가 몬테네그로의 EU 개혁 진전을 평가했다고, 불가리아 의원들이 루마니아 의원들과 흑해 안보를 논의했다고 전했습니다."
+                ],
+                "why": "코소보의 EU 후보국 논의와 북부 지방행정 문제가 함께 걸려 있습니다. 제재의 구체적 내용과 후보국 신청 절차 진행은 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – North Kosovo's Serb Mayors Face Sanctions for Not Appointing Minority Deputies",
+                        "url": "https://balkaninsight.com/2026/12/08/north-kosovos-serb-mayors-face-sanctions-for-not-appointing-minority-deputies/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "European Western Balkans – Kos: It is time to discuss Kosovo's EU candidate status with member states",
+                        "url": "https://europeanwesternbalkans.com/2026/12/07/kos-it-is-time-to-discuss-kosovos-eu-candidate-status-with-member-states/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "루마니아 학생 수백 명 부쿠레슈티서 교육 예산·장학금 삭감 반대 시위…정부는 겨울 가스·전력 충분 강조",
+                "countries": [
+                    "루마니아"
+                ],
+                "period": "2026-12-07 ~ 12-08",
+                "points": [
+                    "BTA에 따르면 12월 8일 부쿠레슈티에서 학생 수백 명이 교육 분야 재정 긴축과 장학금 삭감에 항의했습니다.",
+                    "루마니아 국제방송(RRI)은 12월 7일 정부가 이번 겨울 가스와 전력이 충분하다고 밝혔다고 전했습니다.",
+                    "루마니아 대표팀은 EURO 2028 예선 상대가 정해졌다는 소식도 RRI가 전했습니다."
+                ],
+                "why": "긴축 국면에서 교육 예산이 사회적 갈등으로 번질 수 있는지가 관건입니다. 시위 규모와 정부 대응은 헤드라인 수준으로만 확인됐고 RRI 본문은 열지 못했습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "BTA – Hundreds of Romanian students protest in Bucharest against financial restrictions",
+                        "url": "https://www.bta.bg/en/news/balkans/1263074-hundreds-of-romanian-students-protest-in-bucharest-against-financial-restriction",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "RRI – Romania has Enough Gas and Electricity",
+                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/romania-has-enough-gas-and-electricity-id1091622.html",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "카친스키 야당 대표가 극우 브라운과의 연정 가능성을 배제하지 않음, 두다 전 대통령 야당 모임 합류, 우크라이나인 절반가량이 적대감 경험했다는 조사(12/7, Notes from Poland).",
+            "체코": "문화장관이 리디체 추모관장 해임, 모디 인도 총리 12/10~11 방문 예정, 소비자 수리권 강화 신법, 플로렌츠 지하철역 재개통(12/8, Expats.cz).",
+            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 12/7 N1은 펠레그리니 대통령이 사라예보를 방문해 보스니아와 항공·교역·EU 통합을 논의했다고 전함.",
+            "헝가리": "최근 48시간 내 주요 보도 확인되지 않음(Telex 최신 기사는 12/3~4). 직전 소식은 2027년 11월부터 러시아산 가스 수입 중단 가능 발언과 오르반 사위 사건 수사 재개.",
+            "에스토니아": "러시아 접경 도로 통과소 12/1부터 6개월 폐쇄, 폐쇄 후 첫 러시아인 추방(12/8, ERR). 테라스 전 장군 등은 나토 구조 중복을 비판, 옴니바 매각 논쟁.",
+            "라트비아": "에스토니아 국경 폐쇄 후 러시아발 통행 증가(ERR 12/7), EU 회복기금 마지막 지급 수령(12/8), 반부패청장 후임 미정(12/7, LSM).",
+            "리투아니아": "국방장관이 미군 철수 위협을 국내 정치용으로 평가절하(12/8), 칼리닌그라드 국경 군 지원 종료, 억류 리투아니아인 4명 석방 기대(LRT 12/8), GDP 감소 EU 최대(12/7).",
+            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 403으로 접근하지 못했고, 12/7 교황이 내년 5월 크로아티아·슬로베니아를 방문한다는 소식이 BIRN에 보도됨.",
+            "크로아티아": "교황 방문 발표 환영(12/7), 미국 드론 시장 이니셔티브 가입과 수백만 달러 계약, 의원의 파벨리치 유해 송환 제안(12/7, Total Croatia News).",
+            "세르비아": "최근 48시간 내 새 주요 보도 확인되지 않음. NIS의 미국 제재 면제가 12/11 만료 예정이라는 직전 보도가 유효하며 결과는 아직 나오지 않음.",
+            "보스니아 헤르체고비나": "에너지공동체 러시아 가스 금지에 반대표(BIRN 12/8), 남부 연결 가스관 논란, 도디크 수사 10년 지연 비판, 베치로비치 의장이 슬로바키아 대통령과 회담(12/7).",
+            "몬테네그로": "불가리아가 몬테네그로의 EU 개혁 진전을 평가(BTA 12/7). 12/4 EU가 알바니아·북마케도니아와 함께 약 3억 3,800만 유로 지급.",
+            "코소보": "북부 세르비아계 시장들 부시장 미임명 제재 위기(BIRN 12/8), 코스 집행위원 후보국 지위 논의 촉구(EWB 12/7).",
+            "알바니아": "최근 48시간 내 주요 보도 확인되지 않음. 12/8 BIRN은 1990년 12월 학생 시위 회고 기사를 실었고, 12/4 EU 3억 3,800만 유로 지급이 배경.",
+            "북마케도니아": "최근 48시간 내 새 주요 보도 확인되지 않음. 직전 보도는 집권당 불법자금 재판 올해 13차례 심리 모두 불발(12/7, BIRN).",
+            "불가리아": "2027년 예산안 위원회 2차 심의 통과, 흑해 선박 공격 배후로 러시아 지목 발언, 소피아 난방 중단 보상 약 150만 유로, 테렘 한크룸 군수공장 근로자 6개월 임금 체불(BTA 12/7~8).",
+            "우크라이나": "미 셧다운 시 지원 중단·유럽 미군 재배치 보도, 영국이 1월부터 신형 스톰섀도 공급, 에너지 시설 주간 150회 공격(에너지부), 1,000명 넘는 포로 교환 희망(12/7~8, Kyiv Independent).",
+            "벨라루스": "최근 48시간 내 벨라루스 단독 신규 기사는 확인되지 않음. 12/8 LRT는 리투아니아가 민스크의 석방 제스처를 기대한다고 전함.",
+            "몰도바": "최근 48시간 내 새 주요 보도 확인되지 않음. 직전 보도는 최대 항공사 플라이원의 소유구조·자금세탁 의혹(12/7, BIRN).",
+            "루마니아": "부쿠레슈티 학생 수백 명 교육 예산·장학금 삭감 반대 시위(BTA 12/8), 정부가 겨울 가스·전력 충분하다고 발표(RRI 12/7)."
+        },
+        "note": "작성 기준: 2026-12-08 저녁(한국시간). Kyiv Independent, RRI, LSM, LRT, ERR, Notes from Poland, Balkan Insight, BTA, European Western Balkans, Expats.cz, Total Croatia News, Telex English, N1 첫 화면을 확인했고 Sloveniatimes는 403으로 접근하지 못했습니다. 우크라이나 지원·미 셧다운 2건, 에스토니아 국경, 보스니아 가스, 리투아니아 국방장관 발언은 본문을 열어 확인했고 나머지는 헤드라인·요약 수준입니다. 한국 관련 검색(폴란드 방산, 체코 원전, 헝가리 배터리·루마니아 한화, 우크라이나 재건·북한군, 한화·현대로템 영문 검색)에서는 12월 첫 주의 새 사건이 확인되지 않았고 가장 최근은 11월 9일 폴란드가 2026년 마지막 한국산 중장비 인도분을 받았다는 보도와 11월 3일 한국-폴란드 경제공동위의 K2·K9·천무 현지생산 협력 합의였습니다. 연합뉴스·KOTRA는 직접 열지 못했습니다. 미 예산 처리와 셧다운 여부(12/11 시한), 라트비아의 국경 폐쇄 결정, 세르비아 NIS 면제 연장은 아직 결과가 나오지 않았습니다."
+    },
+    {
         "date": "2026-12-07",
         "home": [
             0,
@@ -6211,210 +6433,5 @@ window.NEWS_DATA=[
             "루마니아": "국경 인근 공중 표적 탐지로 F-16 2대 출격, 스네이크섬 인근에 스페인 F-18 투입(11/8, RRI). 8월 정부 부채 GDP 대비 61.1%, 월요일 ECOFIN 참석 예정."
         },
         "note": "이 브리핑은 서비스 장애로 누락된 2026-11-08자 분을 2026-11-11에 소급 작성한 것입니다. 사용한 매체는 노츠프롬폴란드, 유로뉴스, AP(미국 지역방송 전재), Kyiv Independent, RRI, LSM, LRT 첫 화면, ERR 첫 화면, BTA 목록 검색 결과, FrontPages.EU(현지 매체 요약 뉴스레터)입니다. 11월 8일자 기사는 날짜가 URL이나 본문에 확인되는 것만 사용했고, 이후 날짜 사건은 제외했습니다. 체코·슬로바키아·헝가리·세르비아·불가리아 내용은 FrontPages.EU의 요약을 통해 확인한 것으로 원문 기사는 열지 못했습니다. Wayback Machine은 접속이 차단됐고, 발칸인사이트·유럽웨스턴발칸스·BTA·ERR·LRT에서는 11/8자 기사를 직접 찾지 못했습니다. Telex·N1·Total Croatia News·Sloveniatimes·Expats.cz·한국 언론·KOTRA는 11/8자 기사를 확인하지 못했습니다. 슬로베니아·크로아티아·보스니아·몬테네그로·코소보·알바니아·벨라루스·몰도바·에스토니아는 배경 동향으로 대신했고, 북마케도니아는 BTA 제목만 확인했습니다. 우크라이나 일일 피해 집계는 기사 제목과 본문 수치가 달라 범위로 적었고, 크라쿠프 사건의 사망자 수와 동기는 보도에 따라 달라 확인된 수치만 적었습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
-    },
-    {
-        "date": "2026-11-07",
-        "home": [
-            1,
-            0,
-            5
-        ],
-        "overview": "폴란드 크라쿠프 구시가지에서 11월 7일 오후 무차별 총격으로 6명이 숨지고 16명이 다쳤으며, 총리와 국방장관은 테러로 규정했습니다. 우크라이나에서는 러시아가 밤사이 키이우 일대에 탄도미사일 36발을 쏴 4발만 요격됐고, 젤렌스키 대통령은 CNN 인터뷰에서 패트리엇 요격탄 부족을 언급했습니다. 루마니아에서는 가뭄으로 멈췄던 체르나보더 원전 1호기가 약 4개월 만에 계통에 다시 연결됐습니다. 발트 3국에서는 리투아니아 국방장관이 칼리닌그라드 국경 상황을, 에스토니아 국방부 관계자가 러시아의 민간 시설 공격 확대를 각각 언급했습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "러시아, 키이우 일대에 탄도미사일 36발…4발만 요격, 젤렌스키 “패트리엇 요격탄 크게 부족”",
-                "countries": [
-                    "우크라이나"
-                ],
-                "period": "2026-11-06 ~ 11-07",
-                "points": [
-                    "키이우인디펜던트에 따르면 젤렌스키 대통령은 11월 7일 밤사이 러시아가 키이우와 주변 지역에만 탄도미사일 36발을 발사했고, 우크라이나 공군이 요격한 것은 4발이라고 밝혔습니다. 대통령은 패트리엇 요격탄이 크게 부족하다고 말했습니다.",
-                    "젤렌스키 대통령은 CNN 제이크 태퍼와의 인터뷰(11월 7일)에서 올레시키 인도주의 휴전이 휴전은 긴 기술적 준비 없이도 빠르게 마련될 수 있음을 보여줬다고 말했고, 걸림돌은 기술이 아니라 푸틴의 정치적 의지라고 했습니다. 드론으로 위반 여부를 감시할 수 있다고도 했습니다.",
-                    "올레시키 휴전은 10월 27일부터 11월 1일까지 이어져 헤르손주 러시아 점령지 올레시키 주민이 대피할 수 있게 했고, 멜라니아 트럼프 여사가 중재했다고 합니다. 우크라이나 인권옴부즈맨 루비네츠는 11월 6일 워싱턴에서 휴전이 5일 19시간 59분간 유지됐다고 밝혔습니다.",
-                    "기사는 크렘린이 당분간 올레시키 같은 추가 인도주의 작전을 배제했다고 전했고, 미국·러시아·우크라이나 3자 협상이 11월 10일 아부다비에서 열릴 예정이라고 덧붙였습니다."
-                ],
-                "why": "대규모 탄도미사일 공격과 요격탄 부족이 겹치면서 방공 지원 문제가 협상 국면의 핵심 압박 요인이 되고 있습니다. 11월 10일 아부다비 3자 협상 결과가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Zelensky says Oleshky ceasefire shows Russia can halt fighting but Putin is unwilling",
-                        "url": "https://kyivindependent.com/zelensky-says-oleshky-ceasefire-shows-russia-can-halt-fighting-but-putin-is-unwilling/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "폴란드 크라쿠프 중심가 무차별 총격으로 6명 사망·16명 부상…수사당국 테러 수사 착수",
-                "countries": [
-                    "폴란드"
-                ],
-                "period": "2026-11-07",
-                "points": [
-                    "노츠프롬폴란드에 따르면 11월 7일 토요일 오후 3시 직후 24세 남성이 크라쿠프 구시가지, 관광객과 시민으로 붐비던 중앙시장광장 일대에서 차량 안에서 무작위로 총을 쐈습니다. 6명이 숨지고 16명이 다쳤으며, 사망자는 폴란드인 4명과 영국인 1명, 오스트리아인 1명입니다. 부상자 중에는 영국·오스트리아·독일·러시아·포르투갈 국적자가 있다고 내무부가 밝혔습니다.",
-                    "범인은 경찰관 2명과 총격전을 벌인 뒤 중상을 입은 채 붙잡혔고, 같은 날 경찰이 오스트로비에츠 시비엥토크시스키의 범인 집에서 부모와 여동생으로 보이는 시신 3구를 발견했습니다. 검찰은 테러 수사를 시작했습니다.",
-                    "검색 결과로 확인된 외신 보도에 따르면 투스크 총리는 이번 사건을 테러로 규정했고 코시니아크카미시 국방장관도 테러 행위라고 불렀습니다(발언 시점은 확인하지 못했습니다).",
-                    "노츠프롬폴란드는 폴란드가 유럽에서 총기 보유율이 가장 낮은 나라 가운데 하나이고, 이번 사건이 이런 형태로는 처음 발생한 대규모 공공장소 총격이라고 설명했습니다."
-                ],
-                "why": "폴란드에서 전례가 드문 대규모 총기 난사가 도심 관광지에서 일어나, 총기 허가 제도와 치안 대응이 곧바로 정치 쟁점이 될 전망입니다. 직전 주에는 헌법재판소 지도부를 둘러싼 정부와 대통령의 대립이 이어지던 시기였습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Notes from Poland – Perpetrator of Kraków terrorist attack dies of injuries in hospital (11/9 게재, 11월 7일 사건 경위 포함)",
-                        "url": "https://notesfrompoland.com/2026/11/09/perpetrator-of-krakow-terrorist-attack-dies-of-injuries-in-hospital/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Notes from Poland – Polish government ministers suggest tighter gun controls after deadly terrorist shooting (11/9 게재, 사건 배경)",
-                        "url": "https://notesfrompoland.com/2026/11/09/polish-government-ministers-suggest-tighter-gun-controls-after-deadly-terrorist-shooting/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Al Jazeera – At least six people killed in shooting in Poland's Krakow (검색 결과 제목 기준)",
-                        "url": "https://aljazeera.com/news/2026/11/7/casualties-reported-after-shooting-in-polands-krakow",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "리투아니아 국방장관 “칼리닌그라드 국경, 폴란드보다 안정”…에스토니아 당국 “러시아, 민간 시설 공격 확대”",
-                "countries": [
-                    "리투아니아",
-                    "라트비아",
-                    "에스토니아"
-                ],
-                "period": "2026-11-06 ~ 11-07",
-                "points": [
-                    "LRT에 따르면 카우나스 리투아니아 국방장관은 11월 6일 칼리닌그라드 접경 상황이 폴란드 쪽보다 안정적이라고 말했습니다. 10월 8일부터 군이 국경수비대를 지원해 왔고 파견은 10월 중순 11월 중순까지 연장됐으며, 추가 연장 가능성이 높지만 최신 정보 평가에 달려 있다고 했습니다. 투스크 폴란드 총리가 그 주 칼리닌그라드 국경의 잠재적 도발을 막았다고 밝힌 데 대한 언급입니다.",
-                    "ERR에 따르면 에스토니아 국방부 방위준비국 게르트 카유 국장은 금요일(11월 6일로 추정) 러시아가 전선이 정체된 가운데 장거리 공격을 늘리고 있고 주로 민간 시설이 표적이라고 말했습니다. 그는 아부다비 협상에서 큰 돌파구는 어려울 것으로 봤습니다.",
-                    "LSM에 따르면 라트비아 내각은 11월 6일 쿨베르그스 정부 행동계획 이행 보고를 검토했는데, 10월 15일 기준 우선 과제 61건 중 52건(85%), 행동계획 185건 중 132건(71%)이 완료됐습니다. 쿨베르그스 총리는 다음 주 다음 정부 구상을 발표할 것으로 예상됩니다.",
-                    "LSM은 11월 7일 라트비아 동부 라트갈레 지역에 올겨울 첫눈이 내렸다고 전했습니다."
-                ],
-                "why": "발트 국가들은 칼리닌그라드·러시아 국경 경계와 러시아의 장거리 공격 평가를 함께 점검하는 모습입니다. 리투아니아 군 파견 연장 여부가 11월 중순에 결정됩니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "LRT – Lithuania's border with Kaliningrad calmer than Poland's, defence minister says",
-                        "url": "https://www.lrt.lt/en/news-in-english/19/3106360/lithuania-s-border-with-kaliningrad-calmer-than-poland-s-defence-minister-says",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "ERR – Defense official: Russia is stepping up attacks on civilian infrastructure",
-                        "url": "https://news.err.ee/1610188570/defense-official-russia-is-stepping-up-attacks-on-civilian-infrastructure",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LSM – Latvian government judges itself to have done pretty well",
-                        "url": "https://eng.lsm.lv/article/politics/politics/06.11.2026-latvian-government-judges-itself-to-have-done-pretty-well.a670876/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LSM – First snow of winter falls in Latgale region",
-                        "url": "https://eng.lsm.lv/article/weather/weather/07.11.2026-first-snow-of-winter-falls-in-latgale-region.a670946/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "헝가리 정부, 스릅스카공화국 보조금 사업 중단(11/5)…11월 7일 당일 서발칸 주요 보도는 확인되지 않음",
-                "countries": [
-                    "보스니아 헤르체고비나"
-                ],
-                "period": "2026-11-05 ~ 11-07",
-                "points": [
-                    "Telex 영문판은 11월 5일 헝가리 정부가 스릅스카공화국 보조금 사업을 종료했다고 제목으로 전했습니다. 본문은 열어 확인하지 못했습니다.",
-                    "대상 날짜인 11월 7일에 보도된 슬로베니아·크로아티아·세르비아·보스니아 기사는 이번 조사에서 찾지 못했습니다. 발칸인사이트 첫 화면의 11월 6일 기사는 터키 관련 1건뿐이었고, 그 밖의 서발칸 기사는 11월 9일 이후 날짜여서 제외했습니다.",
-                    "이 항목은 서비스 장애로 빠졌던 날짜를 11월 11일에 소급해 채우는 과정에서 해당 날짜의 서발칸 기사를 충분히 확인하지 못해, 제목 수준으로 확인된 배경 동향으로 대신했습니다."
-                ],
-                "why": "헝가리 정부 교체 이후 스릅스카공화국에 대한 헝가리의 지원 기조가 바뀌는지가 보스니아 정국의 변수입니다. 세부 내용은 본문을 확인하지 못했습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Telex English – Hungarian government halts subsidy program for Republika Srpska",
-                        "url": "https://telex.hu/english/2026/11/05/hungarian-government-terminates-subsidy-program-for-republika-srpska",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "EU 보고서 “몬테네그로 진전 평가, 다수 발칸국 정체”…프랑스 선거가 확대에 변수라는 논평(배경, 11/4~5)",
-                "countries": [
-                    "몬테네그로",
-                    "북마케도니아",
-                    "코소보"
-                ],
-                "period": "2026-11-04 ~ 11-07",
-                "points": [
-                    "발칸인사이트는 11월 4일 EU가 몬테네그로의 개혁 진전을 평가하고 발칸 상당 지역의 정체를 안타깝게 여긴다고 제목으로 전했습니다. 검색 결과 요약에는 보스니아·북마케도니아·코소보·세르비아의 개혁 부진이 언급됐습니다. 본문은 열어 확인하지 못했습니다.",
-                    "11월 5일 발칸인사이트에는 프랑스 선거가 발칸으로의 EU 확대를 가로막을 수 있다는 논평이 실렸습니다(제목 기준).",
-                    "11월 7일 당일 몬테네그로·코소보·알바니아·북마케도니아·불가리아 관련 주요 보도는 이번 조사에서 확인하지 못했습니다."
-                ],
-                "why": "EU 확대 보고서 발표 직후여서 몬테네그로가 선두로 평가되고 나머지 국가는 정체로 평가되는 구도가 확인됩니다. 이 내용은 대상 날짜 기사가 아니라 직전 배경입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Balkan Insight – EU Hails Montenegro's Progress - Regrets Stagnation in Much of Balkans",
-                        "url": "https://balkaninsight.com/2026/11/04/eu-hails-montenegros-progress-regrets-stagnation-in-much-of-balkans/bi/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Balkan Insight – French Election Could Stymie EU Enlargement into Balkans",
-                        "url": "https://balkaninsight.com/2026/11/05/french-election-could-stymie-eu-enlargement-into-balkans/bi/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "루마니아 체르나보더 원전 1호기 4개월 만에 계통 복귀…EU 집행위원장 월요일 방문 예정, 몰도바 지원도 의제",
-                "countries": [
-                    "루마니아",
-                    "몰도바"
-                ],
-                "period": "2026-11-06 ~ 11-07",
-                "points": [
-                    "RRI 11월 7일자에 따르면 체르나보더 원전 1호기가 약 4개월 만에 계통에 다시 연결됐습니다. 도나우강 수위가 가뭄으로 낮아져 냉각이 어려워 멈췄으며, 원전 2개 호기는 루마니아 전력의 약 20%를 공급합니다. 니쿨레스쿠 총리와 키살리차 에너지장관이 현장을 찾았습니다.",
-                    "오프레아 국방장관은 부쿠레슈티에서 민자투 EU 집행위 부위원장을 만나 유럽 방위 역량과 흑해 안보, 흑해 해상안보 거점 구상을 논의했습니다. 오프레아 장관은 2028~2034년 EU 예산에 동부 측면의 안보 수요가 반영돼야 한다고 말했습니다.",
-                    "폰데어라이엔 EU 집행위원장은 루마니아·불가리아 인근 상업 선박에 대한 러시아 드론 공격 이후 월요일(11월 9일) 루마니아를 방문할 예정이며, 흑해 안보와 에너지, 몰도바 지원을 포함한 EU 확대, EU 예산을 논의한다고 RRI가 전했습니다.",
-                    "RRI는 같은 날 스웨덴이 6개월간 국경 검문을 도입하고, 금요일 유럽 곳곳 방송사에 가짜 폭탄 위협이 접수돼 대피와 방송 중단이 있었으나 폭발물은 발견되지 않았다고 전했습니다."
-                ],
-                "why": "에너지 공급 안정과 흑해 안보가 한 주 안에 겹치면서 루마니아가 EU 지원 논의의 중심에 서 있습니다. 월요일 폰데어라이엔 위원장 방문 결과가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "RRI – November 7, 2026 (Newsflash)",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-7-2026-id1078900.html",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "크라쿠프 중심가 무차별 총격으로 6명 사망·16명 부상, 테러 수사 착수(11/7, 노츠프롬폴란드).",
-            "체코": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "헝가리": "배경: 정부가 스릅스카공화국 보조금 사업을 종료했다고 Telex가 제목으로 전함(11/5). 본문 미확인.",
-            "에스토니아": "국방부 방위준비국장이 러시아가 민간 시설 공격을 늘리고 있다고 평가(11/6 추정, ERR).",
-            "라트비아": "내각이 쿨베르그스 정부 행동계획 이행 보고를 검토해 185건 중 132건 완료 확인(11/6), 동부 라트갈레에 첫눈(11/7, LSM).",
-            "리투아니아": "카우나스 국방장관이 칼리닌그라드 국경이 폴란드 쪽보다 안정적이라고 평가, 군 파견 추가 연장 가능성 언급(11/6, LRT).",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "크로아티아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "세르비아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "보스니아 헤르체고비나": "배경: 헝가리 정부의 스릅스카공화국 보조금 사업 종료(11/5, Telex 제목 기준). 11월 7일 당일 보도는 확인되지 않음.",
-            "몬테네그로": "배경: EU 보고서가 몬테네그로 진전을 평가했다고 발칸인사이트가 전함(11/4, 제목 기준).",
-            "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 EU 보고서의 발칸 정체 평가가 언급됨(11/4, 발칸인사이트).",
-            "알바니아": "최근 48시간 내 주요 보도 확인되지 않음.",
-            "북마케도니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 EU 보고서의 개혁 정체 평가가 언급됨(11/4).",
-            "불가리아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 11월 1일 대선 결선에서 요토바가 당선됨(이전 브리핑 기준).",
-            "우크라이나": "러시아가 키이우 일대에 탄도미사일 36발 발사, 4발만 요격, 젤렌스키는 패트리엇 요격탄 부족 언급(11/7, Kyiv Independent).",
-            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. LRT가 11월 6일 민스크-워싱턴 압박을 다룬 영상 프로그램을 게재(제목만 확인).",
-            "몰도바": "폰데어라이엔 위원장의 루마니아 방문 의제에 몰도바 지원을 포함한 EU 확대가 포함됨(11/7, RRI).",
-            "루마니아": "체르나보더 원전 1호기가 4개월 만에 계통 복귀, 국방장관이 EU 부위원장과 흑해 안보 논의(11/7, RRI)."
-        },
-        "note": "이 브리핑은 서비스 장애로 빠진 2026-11-07자(한국시간) 내용을 2026-11-11에 소급 작성한 것입니다. 확인한 매체는 Kyiv Independent, Radio Romania International, Notes from Poland, LRT, ERR, LSM, Balkan Insight, Telex 영문판이며, 웹 검색과 각 매체 첫 화면 및 기사 본문을 이용했습니다. Wayback Machine은 도구에서 접근이 막혀 쓰지 못했고, BTA·Radio Prague 첫 화면은 11월 6~7일 기사를 찾지 못했습니다. Expats.cz, Total Croatia News, Sloveniatimes, N1, 한국 언론·KOTRA는 조회하지 못했습니다. 우크라이나·폴란드·루마니아·리투아니아·라트비아는 기사 본문을 열어 확인했고, ERR 기사는 날짜 표기가 없어 본문의 요일 표현으로 11월 6일로 추정했습니다. 폴란드 기사 두 건은 11월 9일 게재분이며 11월 7일 사건 부분만 반영했습니다. 서발칸·남발칸은 대상 날짜 기사를 찾지 못해 11월 4~5일 배경 기사(제목 기준)로 대신했고, 체코·슬로바키아·슬로베니아·크로아티아·세르비아·알바니아·북마케도니아·코소보·불가리아·벨라루스는 확인된 주요 보도가 없습니다. 이후 날짜에 알려진 사건은 반영하지 않았습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];
