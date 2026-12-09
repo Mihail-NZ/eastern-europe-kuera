@@ -1,6 +1,232 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-09",
+        "home": [
+            0,
+            2,
+            3
+        ],
+        "overview": "미국 셧다운 시 우크라이나 지원 중단 경고(12월 11일 예산 시한)에 공화당 내에서도 비판이 나왔고, 러시아는 밤새 미사일·드론 76기로 루마니아·몰도바와 접한 체르니우치주를 포함한 우크라이나 곳곳을 공격했습니다. 라트비아는 12월 15일부터 러시아발 입국 차량 100% 검색을 도입하기로 했고, 유럽인민당(EPP)은 총선에서 패한 세르비아 진보당(SNS)의 당원 자격을 1년간 정지했습니다. 폴란드에서는 투스크 총리의 중국 방문과 스웨덴의 패트리엇 배치가 눈에 띄었습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "미 셧다운 시 우크라이나 지원 중단 경고에 공화당 틸리스 의원 ‘푸틴에게 주는 크리스마스 선물’ 비판…러시아, 체르니우치 등 대규모 공습",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-08 ~ 12-09",
+                "points": [
+                    "키이우인디펜던트에 따르면 공화당 틸리스 상원의원은 12월 8일 셧다운 시 우크라이나 지원 중단과 유럽 주둔 미군 철수를 시사한 트럼프 대통령의 발언을 위험하다고 비판하며 푸틴에게 주는 크리스마스 선물이라고 표현했습니다. 같은 매체는 하원의 피츠패트릭 의원이 셧다운이 오면 오히려 러시아 제재를 부과해야 한다고 주장했고, 존슨 하원의장은 예산 합의의 시급성을 강조하려는 발언이었다고 옹호했다고 전했습니다.",
+                    "젤렌스키 대통령은 12월 8일 미국이 지원을 유지하고 러시아에 대한 압박을 높여야 한다고 촉구했습니다. 12월 9일 기사 작성 시점까지 의회의 예산 합의 여부는 보도되지 않았습니다(시한 12월 11일).",
+                    "우크라이나 공군에 따르면 러시아는 12월 9일 밤 이스칸데르-M·S-400 탄도미사일, 지르콘 미사일과 드론 등 76기를 발사했습니다. 최근 24시간 동안 4명이 숨지고 41명이 다쳤고, 루마니아·몰도바와 접한 서부 체르니우치주에서는 대형 화재 6곳이 발생했습니다.",
+                    "총참모부는 지휘 체계 감사에 따라 지휘관 약 50명을 교체했다고 12월 8일 밝혔고, 우크라이나 정보기관은 러시아가 대규모 동원을 피하려고 외국인 병력 모집을 늘리고 있다고 주장했습니다."
+                ],
+                "why": "미국 국내 예산 갈등이 우크라이나 지원과 유럽 안보 공약으로 번질 수 있다는 우려가 여당 내부 비판으로 커졌습니다. 다만 예산 합의 여부와 실제 지원 중단 조치는 아직 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Republican senator slams Trump’s threat to cut Ukraine aid, withdraw US troops",
+                        "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Russian attacks kill 4, injure 41 across Ukraine as Chernivtsi Oblast targeted",
+                        "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Ukraine replaces around 50 military commanders amid leadership audit",
+                        "url": "https://kyivindependent.com/ukraine-replaces-around-50-military-commanders-amid-leadership-audit-general-staff-says/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "투스크 폴란드 총리 베이징 방문…농업·직항 등 3건 합의, 스웨덴은 제슈프에 패트리엇 배치",
+                "countries": [
+                    "폴란드"
+                ],
+                "period": "2026-12-08 ~ 12-09",
+                "points": [
+                    "Notes from Poland에 따르면 투스크 총리는 베이징에서 리창 총리, 시진핑 주석을 만나 중국을 믿을 만한 친구로 부르며 새 장을 열었다고 평가했습니다. 폴란드 총리의 중국 방문은 2017년 이후 처음입니다.",
+                    "합의는 농업 협력·시장 접근 확대, 정부 간 협력 강화, LOT의 바르샤바-상하이 직항 내년 재개 3건입니다. 투스크 총리는 이 합의가 문제를 해결하진 못하지만 기회를 만든다고 말했습니다.",
+                    "2025년 폴란드의 대중국 수출은 약 132억 즈워티, 수입은 약 2,465억 즈워티로 약 19배 차이이며, 중국은 7월 기준 폴란드 최대 수입국이 됐습니다. 투스크 총리는 무역 불균형 해소를 강조했습니다.",
+                    "키이우인디펜던트에 따르면 스웨덴군은 12월 8일 우크라이나 지원 물자 환적 거점인 폴란드 동부 제슈프에 패트리엇 방공 체계를 배치한다고 발표했습니다. 지난 1년간 네덜란드가 맡았던 임무를 이어받는 것이며 배치 규모는 공개되지 않았습니다."
+                ],
+                "why": "폴란드가 안보에서는 나토·미국에 기대면서 무역 불균형 해소를 위해 중국과 관계를 넓히는 모습입니다. 합의의 구체적 이행 규모는 아직 확인되지 않았습니다.",
+                "korea": "한국 관련 새 계약·사건은 확인되지 않았습니다. 딜사이트는 12월 8일자 기사에서 K9·천무를 폴란드에 파는 대신 폴란드 드론 등을 사들이는 상호구매(대응구매)가 K방산의 다음 과제로 떠올랐다고 짚었습니다(검색 결과 요약 수준). 한화에어로스페이스의 폴란드 천무 유도미사일 공장은 2028년 완공, 2030년 본격 양산 일정입니다.",
+                "sources": [
+                    {
+                        "name": "Notes from Poland – Tusk hails new chapter in relations with China on Beijing visit",
+                        "url": "https://notesfrompoland.com/2026/12/08/polish-pm-tusk-hails-new-chapter-in-relations-with-trusted-friend-china-on-beijing-visit/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub",
+                        "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "딜사이트 – K방산 상호구매 이슈",
+                        "url": "https://dealsite.co.kr/articles/174099",
+                        "lang": "KR"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "라트비아, 12월 15일부터 러시아발 입국 차량 100% 검색…에스토니아 국방장관 ‘유럽은 공중공격 일주일 버틸 정도’",
+                "countries": [
+                    "라트비아",
+                    "에스토니아"
+                ],
+                "period": "2026-12-08 ~ 12-09",
+                "points": [
+                    "LSM에 따르면 라트비아 내무부는 12월 8일 국가안보회의 결정에 따라 러시아 접경 통제를 강화한다고 밝혔습니다. 라트비아로 들어오는 모든 차량을 스캐너로 검사하는 것이 목표이며, 그레브녜바 검문소는 전환 기간을 거쳐 12월 15일부터 새 절차를 적용합니다.",
+                    "스캐너가 고장 나 검사를 못 하면 국경수비대가 해당 검문소 업무를 일시 중단할 수 있고, 국경수비대와 국가보안국은 입국자 면담·프로파일링을 강화합니다. 세관청장은 전량 검사 시 통과 시간이 20~30% 늘 수 있다고 했습니다.",
+                    "ERR는 에스토니아가 12월 1일 전후로 러시아 접경 도로 통과소를 6개월 이상 닫은 뒤 러시아발 통행이 라트비아로 몰렸고, 폐쇄 후 첫 러시아인 추방이 있었다고 전했습니다. 키이우인디펜던트는 12월 9일 에스토니아 국방장관이 유럽이 우크라이나 수준의 공중 공격을 약 일주일만 견딜 수 있다고 경고했다고 전했습니다(헤드라인 수준).",
+                    "LSM은 12월 9일 라트비아 의용군이 우크라이나에서 전사했다고 LTV가 보도했고, 발트·미국 당국자들이 대드론 협력을 논의했다고 전했습니다(헤드라인 수준)."
+                ],
+                "why": "에스토니아의 국경 폐쇄로 인접국에 통행이 몰리자 라트비아가 전량 검사로 대응해 접경 통제가 연쇄적으로 강화되고 있습니다. 통과 지연 등 실제 영향은 시행 이후에야 확인됩니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "LSM – Latvia to check all vehicles entering from Russia",
+                        "url": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – Estonia deports Russian citizen for first time since border closure",
+                        "url": "https://news.err.ee/1610218327/estonia-deports-russian-citizen-for-first-time-since-border-closure",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Europe could withstand Russian air attacks on scale seen in Ukraine for only one week, Estonian defense minister warns",
+                        "url": "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "유럽인민당, 세르비아 진보당(SNS) 당원 자격 1년 정지…친정부 매체 ‘인포메르’ 소유주 체포 조명",
+                "countries": [
+                    "세르비아"
+                ],
+                "period": "2026-12-08 ~ 12-09",
+                "points": [
+                    "발칸인사이트에 따르면 유럽인민당(EPP) 정치총회는 12월 8일 세르비아 진보당(SNS)의 당원 자격을 1년간 정지하기로 의결했습니다. 제명이 아니며 12개월 뒤 요구 사항 이행 여부를 보고 재평가합니다. SNS는 10월 25일 총선에서 야당 ‘학생명단’에 져 14년 집권이 끝났습니다.",
+                    "사유로는 민주주의 후퇴·법치 약화·언론 자유 침해와 함께 믈라디치 장례식에 정부 인사들이 참석한 점, 노비사드 기차역 차양 붕괴 등이 거론됐습니다. EPP는 러시아 여당·푸틴과의 협력 중단, 중국 공산당과의 관계 재검토, 극우 세르비아급진당과의 관계 단절, 평화적 정권 교체 수용을 요구했습니다.",
+                    "발칸인사이트는 12월 9일 분석 기사에서 친정부 타블로이드 인포메르의 소유주 드라간 부치체비치가 11월 말 공포·혼란 유발과 사법 방해 혐의로 체포된 사건을 다뤘습니다. 법원 결정문은 그가 시위대가 대량 학살이나 내전, 마이단을 준비한다고 주장했다고 적시했고, 부치치 전 대통령은 체포를 강하게 비판했다고 합니다.",
+                    "과거 EPP는 2019년 헝가리 피데스 자격을 정지했고 피데스는 2021년 3월 탈퇴했습니다."
+                ],
+                "why": "정권 교체 직후 옛 집권당이 유럽 정당 가족에서 압박을 받고 친정부 매체 인사가 수사받는 등 세르비아 정치 지형 변화가 이어지고 있습니다. 새 정부 구성과 SNS의 대응은 이번 자료에서 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – European People’s Party Bloc Suspends Serbia’s Former Ruling Party",
+                        "url": "https://balkaninsight.com/2026/12/08/european-peoples-party-bloc-suspends-serbias-former-ruling-party/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "European Western Balkans – EPP suspends SNS’s membership",
+                        "url": "https://europeanwesternbalkans.com/2026/12/08/epp-suspends-snss-membership/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – No Ordinary Tabloid: Serbian Media Owner’s Arrest Highlights Role as Vucic’s Cheerleader",
+                        "url": "https://balkaninsight.com/2026/12/09/no-ordinary-tabloid-serbian-media-owners-arrest-highlights-role-as-vucics-cheerleader/bi/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "알바니아 ‘청년의 날’ 시위서 경찰과 충돌…트럼프 연계 즈베르네츠 리조트 예비 공사가 보호구역 훼손 인정",
+                "countries": [
+                    "알바니아"
+                ],
+                "period": "2026-12-08 ~ 12-09",
+                "points": [
+                    "발칸인사이트는 12월 8일 알바니아 국가 청년의 날에 경찰과 시위대가 충돌했다는 사진 기사를, 12월 9일에는 폭력과 화염병이 변화를 앞당기지 못한다는 의견 기사를 실었습니다.",
+                    "같은 매체에 따르면 알바니아 당국은 유럽평의회 기구에 트럼프와 연관된 리조트의 예비 공사가 즈베르네츠 보호구역의 식생과 서식지를 훼손했다고 인정했습니다.",
+                    "12월 8일은 1990년 12월 공산 체제를 무너뜨린 학생 시위의 기념일로, 발칸인사이트가 당시 사진가의 회고를 실었습니다."
+                ],
+                "why": "정부에 대한 항의 시위가 격해지는 가운데 대형 외국인 투자 리조트의 환경 문제가 국제기구에서 공식 거론됐습니다. 시위의 구체적 쟁점과 규모는 헤드라인 수준으로만 확인됐습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Albanian Police and Protesters Clash on National Youth Day",
+                        "url": "https://balkaninsight.com/2026/12/08/albanian-police-and-protesters-clash-on-national-youth-day/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – Albania Admits Planned Resort Has Damaged Zvernec Protected Area",
+                        "url": "https://balkaninsight.com/2026/12/08/albania-admits-planned-resort-has-damaged-zvernec-protected-area/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – Violence at Albania’s Protests Won’t Bring Change Closer",
+                        "url": "https://balkaninsight.com/2026/12/09/violence-at-albanias-protests-wont-bring-change-closer/bi/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "루마니아 외무부 ‘동부 측면 동맹군 주둔은 주권적 결정’…3분기 성장률 약 2%",
+                "countries": [
+                    "루마니아"
+                ],
+                "period": "2026-12-07 ~ 12-08",
+                "points": [
+                    "RRI에 따르면 루마니아 외무부는 12월 8일 동부 측면의 동맹군 주둔이 주권적 결정의 결과라고 밝혔습니다. 미국의 유럽 주둔군 재배치 경고가 나온 시점이지만 RRI 헤드라인에는 계기가 적혀 있지 않습니다.",
+                    "RRI는 루마니아 경제가 3분기에 직전 분기 대비 약 2% 성장했다고 전했고, 정부는 12월 7일 이번 겨울 가스와 전력이 충분하다고 밝혔습니다.",
+                    "키이우인디펜던트에 따르면 루마니아·몰도바와 접한 우크라이나 체르니우치주가 12월 9일 밤 러시아 공격을 받았고 대형 화재가 났습니다. 이 기사에는 루마니아 정부 반응이 없었습니다."
+                ],
+                "why": "접경 지역 공습과 미군 재배치 우려 속에서 루마니아가 동맹군 주둔의 정당성을 강조하는 모습입니다. RRI 본문은 열지 못해 헤드라인 수준으로만 확인했습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "RRI – News and Current Affairs",
+                        "url": "https://www.rri.ro/en/news-and-current-affairs/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Russian attacks kill 4, injure 41 across Ukraine as Chernivtsi Oblast targeted",
+                        "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "투스크 총리 베이징 방문, 농업·직항 등 3건 합의(12/8), 선진국 이주자 체류허가 신속화 추진(12/9), 스웨덴 패트리엇 제슈프 배치(Notes from Poland, Kyiv Independent).",
+            "체코": "최근 48시간 내 주요 보도 확인되지 않음. 12/9 Expats.cz는 전국 실업률 5%, 프라하 수도요금 2027년 인상, 1월 9일부터 은행 유로 즉시결제 수용 의무를 전함.",
+            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 직전 보도는 12/7 펠레그리니 대통령의 사라예보 방문.",
+            "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 12/9 Telex는 유로바로미터에서 EU 조치에 대한 헝가리인 인식이 크게 개선됐다고 전함. 12/4 보도는 마자르 총리의 오르반 정보기관 정치적 이용 주장, 2027년 11월까지 러시아 가스 중단 가능 발언.",
+            "에스토니아": "국경 폐쇄 후 러시아발 통행 라트비아로 이동, 첫 러시아인 추방, 국방장관 ‘유럽은 공중공격 일주일 버틴다’ 경고(12/9), KAPO가 스레오드 관련 러시아 정보작전 지목(ERR, Kyiv Independent).",
+            "라트비아": "12/15부터 러시아발 입국 차량 100% 검색, 스캐너 고장 시 검문소 중단 가능, 통과 시간 20~30% 증가 예상(LSM 12/9). 물가상승률 3.5%로 상승(12/8).",
+            "리투아니아": "방공 시제품 개발팀 3곳 선정(12/8), 칼리닌그라드 국경경비대 군 지원 종료, 오를렌 리투아니아 대표가 초과이익세 시 해고 경고, 여당 사민당 지지율 3위로 하락(LRT 12/8~9).",
+            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 이번에도 확인하지 못했고 직전 보도는 교황의 내년 5월 방문 소식.",
+            "크로아티아": "미국 드론 시장 이니셔티브 가입과 수백만 달러 계약(12/7~8), 아동 정신과 입원 증가(12/9, Total Croatia News, 헤드라인 수준).",
+            "세르비아": "EPP가 SNS 당원 자격 1년 정지(12/8), 인포메르 소유주 부치체비치 체포 조명(12/9, BIRN), 세르비아 야당 의원의 선거날 전용기 의혹 조사 요구(N1 12/7). NIS 제재 면제(12/11 만료) 결과는 이번 자료에서 확인되지 않음.",
+            "보스니아 헤르체고비나": "미 상원이 론 존슨을 신임 주보스니아 대사로 인준(12/8), 헝가리가 통합 보스니아 지지 표명, 콜롬비아산 커피에 숨긴 코카인 혼합물 213kg 압수, 제니차 제철소 경매 추진(N1).",
+            "몬테네그로": "최근 48시간 내 주요 보도 확인되지 않음. 직전 보도는 불가리아의 EU 개혁 진전 평가(12/7).",
+            "코소보": "최근 48시간 내 새 보도는 확인되지 않음. 직전 보도는 북부 세르비아계 시장 부시장 미임명 제재 위기, 코스 집행위원의 후보국 지위 논의 촉구(12/7~8).",
+            "알바니아": "‘청년의 날’ 경찰·시위대 충돌(12/8), 즈베르네츠 리조트 예비공사 보호구역 훼손 인정(12/8), 시위 폭력 비판 의견 기사(12/9, BIRN).",
+            "북마케도니아": "최근 48시간 내 새 주요 보도 확인되지 않음.",
+            "불가리아": "BTA 접근이 403으로 막혀 이번에는 확인하지 못함. 직전 보도는 2027년 예산안 위원회 통과와 흑해 선박 공격 관련 발언.",
+            "우크라이나": "미 셧다운 지원 중단 경고에 틸리스 의원 비판, 러시아 76기 공습과 체르니우치 피해, 지휘관 약 50명 교체, 러시아 외국인 병력 모집 확대 주장(12/8~9, Kyiv Independent).",
+            "벨라루스": "최근 48시간 내 벨라루스 단독 신규 기사는 확인되지 않음. 12/8 LRT는 리투아니아가 민스크의 억류자 4명 석방 제스처를 기대한다고 전함.",
+            "몰도바": "최근 48시간 내 새 주요 보도 확인되지 않음. 12/9 키이우인디펜던트는 몰도바와 접한 체르니우치주가 공격받았다고 전함.",
+            "루마니아": "외무부 ‘동부 측면 동맹군 주둔은 주권적 결정’, 3분기 성장률 약 2%(RRI 12/8), 겨울 가스·전력 충분(12/7), 접경 체르니우치주 공습."
+        },
+        "note": "작성 기준: 2026-12-09 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, LSM, LRT, ERR, RRI, Expats.cz, Telex English, European Western Balkans, Total Croatia News, N1 첫 화면을 확인했고 BTA는 403으로, Sloveniatimes는 이번에 시도하지 않았습니다. 우크라이나 공습·틸리스 비판, 투스크 중국 방문, 스웨덴 패트리엇, 라트비아 검색 조치, 세르비아 EPP·인포메르 기사는 본문을 열어 확인했고 알바니아·루마니아·크로아티아 등은 헤드라인 수준입니다. 매체 페이지 일부에 한국어 지시문이 섞여 보인다는 응답이 있었으나 무시했습니다. 한국 관련 검색(폴란드 방산, 체코 원전, 헝가리 배터리·우크라이나 재건, 한화·현대로템 영문 검색)에서는 12월 들어 새 계약·사건이 확인되지 않았고, 딜사이트의 12/8 상호구매 기사(요약 수준)만 확인했습니다. 연합뉴스·KOTRA는 직접 열지 못했고 북한군·발트 한국 검색은 이번에 하지 않았습니다. 미 예산 처리와 셧다운 여부(12/11 시한), 세르비아 NIS 제재 면제 연장은 결과가 나오지 않았습니다."
+    },
+    {
         "date": "2026-12-08",
         "home": [
             0,
@@ -6209,229 +6435,5 @@ window.NEWS_DATA=[
             "루마니아": "폰데어라이엔이 부쿠레슈티에서 흑해 안보 지원 발표, 체르나보다 원전 재가동, 8일 국경 부근 공중 표적에 F-16 출격(11/8~9, RRI·발칸인사이트)."
         },
         "note": "이 브리핑은 서비스 장애로 빠진 11월 9일자를 2026-11-11에 소급 작성했습니다. 작성 시점에 보이는 매체 첫 화면과 날짜가 들어간 기사 주소를 근거로 했으며, 11월 8일 저녁~9일 사이(한국시간) 기사 위주로 골랐고 이후 날짜 사건은 제외했습니다. 사용한 매체는 Kyiv Independent, Notes from Poland, Balkan Insight, European Western Balkans, LSM, ERR, LRT, RRI, BTA, N1, Total Croatia News, Liga.net입니다. 웹아카이브(Wayback)는 접속이 막혀 쓰지 못했고, Sloveniatimes는 403 오류, Telex·Expats.cz·KOTRA·한국 언론은 대상 날짜 기사를 확인하지 못했습니다. 발칸인사이트 일부 기사는 유료 구간이 막혀 도입부만 확인했고, Total Croatia News 기사는 제목 기준입니다. Liga.net 기사는 연도 표기가 없으나 내용상 11월 9일자로 판단했습니다. 크라쿠프 사건 부상자 수와 동기 관련 설명은 매체별로 달라 병기했습니다. 체코·슬로바키아·헝가리·슬로베니아·알바니아·북마케도니아·벨라루스·몰도바는 새 주요 보도가 확인되지 않아 배경 동향이나 확인 불가로 대신했습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
-    },
-    {
-        "date": "2026-11-08",
-        "home": [
-            0,
-            5,
-            3
-        ],
-        "overview": "폴란드는 11월 7일 크라쿠프 중앙광장 총격으로 6명이 숨진 데 이어 용의자의 가족 3명이 집에서 숨진 채 발견돼 8일부터 이틀간 국가 애도기간에 들어갔고, 검찰은 테러 수사를 시작했습니다. 우크라이나에서는 러시아의 에너지 시설 공습으로 전국에서 85만 명 이상이 정전을 겪었습니다. 루마니아는 국경 인근에서 새 공중 표적이 탐지되자 F-16을 출격시켰고, 세르비아에서는 군 정보기관의 감청 의혹과 전 경찰 수뇌부 구금 결정이 보도됐습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "크라쿠프 총격 사망 6명에 가족 3명 사망 추가 확인…폴란드 이틀간 국가 애도, 검찰 테러 수사 착수",
-                "countries": [
-                    "폴란드"
-                ],
-                "period": "2026-11-07 ~ 11-08",
-                "points": [
-                    "AP에 따르면 11월 7일(토) 오후 3시경 24세 남성이 크라쿠프 중앙 시장광장에서 총격을 벌여 6명이 숨지고 15명이 다쳤습니다. 사망자 중에는 영국인 1명과 오스트리아 여성이 포함됐고, 부상자 가운데 5명은 영국·포르투갈·러시아·독일·오스트리아 국적 외국인입니다. 용의자는 경찰의 총에 맞아 중태입니다.",
-                    "노츠프롬폴란드에 따르면 용의자의 집(오스트로비에츠 시비엥토크시스키)에서 부모와 여동생으로 보이는 시신 3구가 발견돼 총 사망자는 9명으로 집계됐고, 국가검찰청은 일요일 크라쿠프 사건에 대해 공식 테러 수사를 시작했습니다. 키에르빈스키 내무장관은 용의자가 매우 급진적인 극우 성향이었다고 초기 조사 결과를 밝혔으나 동기는 확인 중입니다.",
-                    "나브로츠키 대통령과 투스크 총리가 서명한 대통령령으로 11월 8일부터 이틀간 국가 애도기간이 시작됐고, 크라쿠프 성모마리아 성당의 시간 알림 나팔 연주가 2차 대전 이후 처음으로 하룻밤 중단됐다고 AP가 전했습니다. 메르츠 독일 총리, 마크롱 프랑스 대통령, 폰데어라이엔 집행위원장, 젤렌스키 우크라이나 대통령 등이 애도와 연대를 표명했습니다(유로뉴스).",
-                    "별도로 S&P는 11월 7일 폴란드 신용등급 전망을 부정적으로 바꾸고 현지통화 장기등급을 A에서 A-로 낮췄습니다. 2027년 예산안 적자는 GDP의 7.1%로 EU 목표 3.7%를 크게 웃돕니다."
-                ],
-                "why": "총기 소지율이 유럽에서 가장 낮은 편인 폴란드에서 유례없는 대량 총격이 일어났고 극우 성향이 거론되면서, 총기 허가 제도와 온라인 폭력 선동에 대한 정치권 논쟁으로 이어질 수 있습니다. 공식 동기와 용의자 상태가 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Notes from Poland – Prosecutors launch terror investigation as Poland reels from fatal shootings",
-                        "url": "https://notesfrompoland.com/2026/11/08/prosecutors-launcher-terror-investigation-as-poland-reels-from-fatal-shootings/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "AP (Atlanta News First) – Poles mourn rare mass killing as authorities say attacker had far-right views",
-                        "url": "https://www.atlantanewsfirst.com/2026/11/08/poles-mourn-rare-mass-killing-authorities-say-attacker-had-far-right-views/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Euronews – Condolences and solidarity: European and world leaders react to Krakow shooting",
-                        "url": "https://euronews.com/2026/11/08/condolences-and-solidarity-european-and-world-leaders-react-to-krakow-shooting",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Notes from Poland – Rating agency S&P shifts Poland's credit outlook to negative and lowers currency rating",
-                        "url": "https://notesfrompoland.com/2026/11/07/rating-agency-sp-shifts-polands-credit-outlook-to-negative-and-lowers-currency-rating/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "체코 정부 로마 학교 5곳 폐쇄 추진·슬로바키아 연정 과반 상실 여진·헝가리 마자르 총리 예산 사용처 공개",
-                "countries": [
-                    "체코",
-                    "슬로바키아",
-                    "헝가리"
-                ],
-                "period": "2026-11-07 ~ 11-08",
-                "points": [
-                    "FrontPages.EU가 인용한 세즈남 즈프라비에 따르면 바비시 총리 정부는 로마(집시) 학교 5곳을 폐쇄하고 다른 학교의 운영 방식을 크게 바꿀 계획입니다. 엑스팻츠닷체코는 콘네치나 유럽의회 의원이 공산당(KSČM)을 21년 만에 탈당했다고 전했습니다.",
-                    "FrontPages.EU 슬로바키아 요약(11월 7일자)에 따르면 11월 3일 의원 1명이 이탈하면서 피초 총리 연정의 의석이 150석 중 75석(76석이라는 보도도 있음)으로 줄었고, 야당은 조기 총선을 요구하고 있습니다.",
-                    "헝가리에서는 텔렉스·24.hu 보도로 비테지 교통투자장관이 잘라에게르세그의 M76 고속도로 접속을 불허한다고 밝혔고, 마자르 총리가 578억 포린트의 사용처를 공개했습니다. 헝가리의 아니타 오르반 외무장관은 크라쿠프 총격에 애도를 표했습니다(유로뉴스).",
-                    "FrontPages.EU 체코 요약에 따르면 트르제비치 인근 우회 비포장도로에 누군가 금속 못 등을 깔아 약 20대의 차량이 파손됐습니다."
-                ],
-                "why": "슬로바키아는 과반이 무너진 소수 정부 상태가 이어지고, 체코는 교육·소수민족 정책이 쟁점이 되며, 헝가리는 정권 교체 이후 예산 재편이 진행 중입니다. 3국 모두 국내 정치 현안 위주의 하루였습니다. 이 요약은 FrontPages.EU 기사 정리를 통해 확인한 것으로 원문 기사를 직접 열지는 못했습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "FrontPages.EU – Czechia: Spikes hidden in a muddy detour (11/8)",
-                        "url": "https://buttondown.com/frontpageseu/archive/czechia-spikes-hidden-in-a-muddy-detour/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "FrontPages.EU – Slovakia: New highway opens without gas stations (11/7)",
-                        "url": "https://buttondown.com/frontpageseu/archive/slovakia-new-highway-opens-without-gas-stations/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "FrontPages.EU – Hungary: The sixteen-year departure from normal (11/8)",
-                        "url": "https://buttondown.com/frontpageseu/archive/hungary-the-sixteen-year-departure-from-normal/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "라트비아·리투아니아 정상, 크라쿠프 총격에 폴란드와 연대 표명…라트비아 동부 올겨울 첫눈",
-                "countries": [
-                    "라트비아",
-                    "리투아니아"
-                ],
-                "period": "2026-11-07 ~ 11-08",
-                "points": [
-                    "유로뉴스에 따르면 라트비아 린케비치스 대통령은 폴란드의 친구이자 동맹으로서 연대한다며 애도를 전했고, 리투아니아 나우세다 대통령은 나브로츠키 대통령과 폴란드 국민에게 전적인 연대를 표명했습니다.",
-                    "LSM에 따르면 11월 7일 오전 라트비아 동부 레제크네 관측소에서 올해 첫눈이 관측됐지만 눈은 쌓이지 않았고, 기온은 영상 1도였습니다. 다음 주에는 영하로 떨어지는 날이 있을 것으로 예보됐습니다.",
-                    "유로뉴스에 따르면 EU 기관들은 조기를 게양했고, 에스토니아 출신인 칼라스 EU 외교안보 고위대표는 이번 비극의 여파가 폴란드 국경 너머까지 느껴질 것이라고 밝혔습니다."
-                ],
-                "why": "폴란드와 안보·정치적으로 밀접한 발트 국가들이 즉각 연대 메시지를 냈습니다. 이날 발트 3국 영문 매체에서는 이 밖에 11월 8일자 주요 정치·안보 기사가 확인되지 않았습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Euronews – Condolences and solidarity: European and world leaders react to Krakow shooting",
-                        "url": "https://euronews.com/2026/11/08/condolences-and-solidarity-european-and-world-leaders-react-to-krakow-shooting",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LSM – First snow of winter falls in Latgale region",
-                        "url": "https://eng.lsm.lv/article/weather/weather/07.11.2026-first-snow-of-winter-falls-in-latgale-region.a670946/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "세르비아, 군 정보기관 감청 의혹·전 경찰 수뇌부 구금 결정·알타은행 파산 파장",
-                "countries": [
-                    "세르비아"
-                ],
-                "period": "2026-11-07 ~ 11-08",
-                "points": [
-                    "FrontPages.EU가 인용한 브레메·N1에 따르면 군경 노조 전 위원장 노비차 안티치는 군사보안정보국(VBA) 국장 주라 요바노비치가 언론인과 정치·야권 활동가를 감시·도청하도록 조직했다고 주장했습니다.",
-                    "브레메·인사이더 보도로 베오그라드 상급법원은 검찰의 항고를 받아들여 마르코 크리차크 전 형사경찰국장과 네젤코 세쿨로비치 범죄대응국장의 구금을 명령했습니다.",
-                    "인사이더에 따르면 알타은행의 영업 허가가 취소된 뒤 세르비아로 이주한 러시아인 예금자들이 저축을 잃었고, 브레메는 국립은행이 훨씬 일찍 조사에 나설 근거가 있었다는 문서가 있다고 전했습니다.",
-                    "N1 보도로 영국 대사는 선거가 흥미로웠다고 평가했고, 브레메에서 밀로라드 푸포바츠는 정권 교체로 베오그라드와 자그레브의 관계가 나아질 것으로 전망했습니다."
-                ],
-                "why": "선거 이후 세르비아에서는 수사·구금 조치와 과거 정보기관 활동에 대한 폭로가 잇따르고 있습니다. 이 요약은 FrontPages.EU의 현지 매체 정리를 통해 확인한 것이어서 개별 기사 본문은 직접 확인하지 못했습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "FrontPages.EU – Serbia: Military bot centers and wiretapping claims (11/8)",
-                        "url": "https://buttondown.com/frontpageseu/archive/serbia-military-bot-centers-and-wiretapping-claims/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "불가리아 판사 총회, 최고사법위원회 위원 1차 선출 실패…흑해 선박 드론 피격 관련 3국 국방장관 회의",
-                "countries": [
-                    "불가리아"
-                ],
-                "period": "2026-11-07 ~ 11-08",
-                "points": [
-                    "FrontPages.EU가 인용한 세가·메디아풀에 따르면 판사 총회가 최고사법위원회(VSS) 사법위원 선거를 마쳤으나 필요한 과반을 얻은 후보가 없어 첫 시도에서 선출에 실패했습니다.",
-                    "같은 정리에서 메디아풀은 샤블라 해안 앞 선박을 타격한 드론이 러시아제 무레나-300S 계열로 보이며, 불가리아·튀르키예·루마니아 국방장관이 소피아에서 흑해 안보를 논의했다고 전했습니다. 행사 날짜는 요약에 나와 있지 않습니다.",
-                    "RRI는 11월 7일 폰데어라이엔 집행위원장이 월요일 루마니아에 이어 화요일 불가리아 바르나를 방문한다고 전했습니다. 루마니아·불가리아 해안 인근 상선에 대한 러시아 드론 공격이 최근 이어진 데 따른 일정입니다."
-                ],
-                "why": "사법부 수장 선출 난항과 흑해 안보 위협이 겹친 가운데 유럽연합 집행위원장의 방문이 예정돼 있어, 흑해 안보 협력과 사법 개혁이 다음 주 의제가 될 것입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "FrontPages.EU – Bulgaria: Judges fail to elect their own leaders (11/8)",
-                        "url": "https://buttondown.com/frontpageseu/archive/bulgaria-judges-fail-to-elect-their-own-leaders/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – November 7, 2026 UPDATE",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-7-2026-update-id1080986.html",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "러시아 공습으로 우크라이나 85만 명 정전…루마니아 국경 인근 새 공중 표적에 F-16 긴급 출격",
-                "countries": [
-                    "우크라이나",
-                    "루마니아"
-                ],
-                "period": "2026-11-07 ~ 11-08",
-                "points": [
-                    "유로뉴스에 따르면 11월 8일 러시아의 야간 공습으로 우크라이나 전역에서 85만 명 이상이 정전을 겪었습니다. 드니프로페트롭스크주에서는 DTEK 발표로 60만 명 이상, 하르키우에서는 약 25만 가구가 정전됐다가 복구됐고, 젤렌스키 대통령은 지토미르에서 아파트 140개 동의 난방이 끊겼다고 말했습니다.",
-                    "젤렌스키 대통령은 러시아가 지난 한 주 동안 미사일 115발, 유도폭탄 약 1,900발, 공격 드론 3,000대 이상을 사용했다고 밝히고, 아부다비에서 예정된 우크라이나·러시아·미국 3자 회담을 앞두고 크렘린이 협상 입장을 압박하려 공습을 강화하고 있다고 비판했습니다.",
-                    "키이우인디펜던트의 11월 8일자 일일 집계에 따르면 최근 하루 동안 7~8명이 숨지고 19명이 다쳤습니다(기사 제목과 본문 수치가 다름). 도네츠크주에서는 5명이 숨졌고 자포리자주에서는 53개 마을에 725차례 공격이 있었으며, 코미슈바하는 11월 2일 55명이 숨진 데 이어 다시 공격받았습니다.",
-                    "RRI에 따르면 11월 8일 루마니아 국경 인근에서 또 다른 공중 표적이 탐지돼 페테슈티 86공군기지의 F-16 2대가 출격했고, 스네이크섬 인근 표적 2건에는 스페인 공군 F-18 2기와 NH-90 헬기 2대가 투입돼 RO-ALERT 경보가 발령됐습니다. 루마니아 정부 부채는 8월 말 GDP의 61.1%로 늘었습니다."
-                ],
-                "why": "겨울을 앞두고 우크라이나의 에너지·난방 취약성이 커지고 있으며, 루마니아는 흑해 접경 영공 방어 부담이 지속되고 있습니다. 월요일 예정된 폰데어라이엔 집행위원장의 루마니아 방문에서 흑해 안보가 주요 의제로 거론될 예정입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Euronews – Russian strikes on Ukraine leave 850,000 without power as Zelenskyy reports drone attack on Komyshuvakha",
-                        "url": "https://www.euronews.com/2026/11/08/russian-strikes-on-ukraine-leave-850000-without-power-as-zelenskyy-reports-drone-attack-on",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Russian attacks kill 7, injure 19 in Ukraine over the past day, striking Zaporizhzhia Oblast over 700 times",
-                        "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-10-in-ukraine-over-the-past-day-striking-zaporizhzhia-oblast-over-700-times/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – November 8, 2026 UPDATE",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-8-2026-update-id1081259.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – November 8, 2026",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-8-2026-id1081163.html",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "크라쿠프 총격 사망 6명에 용의자 가족 3명 사망 확인, 11월 8일부터 이틀간 국가 애도·검찰 테러 수사(11/8, 노츠프롬폴란드·AP). S&P는 신용등급 전망을 부정적으로 하향(11/7).",
-            "체코": "정부가 로마 학교 5곳 폐쇄 추진, 콘네치나 의원이 공산당 탈당(11/8, FrontPages.EU가 인용한 세즈남 즈프라비·엑스팻츠닷체코).",
-            "슬로바키아": "연정이 11월 3일 의원 이탈로 의석 75~76석에 그쳐 소수 정부 상태, 야당은 조기 총선 요구(11/7, FrontPages.EU 요약). 브라티슬라바 경찰은 드론 탐지 시스템 도입.",
-            "헝가리": "마자르 총리가 578억 포린트 사용처 공개, 비테지 장관이 M76 고속도로 접속 불허 발표(11/8, 텔렉스·24.hu를 인용한 FrontPages.EU). 아니타 오르반 외무장관은 크라쿠프 총격에 애도(유로뉴스).",
-            "에스토니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 사민당 위원회가 브세비오프 총리 도전 지지(11/2, ERR).",
-            "라트비아": "린케비치스 대통령이 크라쿠프 총격에 애도 표명(유로뉴스), 동부 레제크네에서 올겨울 첫눈 관측(11/7, LSM).",
-            "리투아니아": "나우세다 대통령이 폴란드 국민에게 전적인 연대 표명(11/8, 유로뉴스). LRT 첫 화면에서는 11/8자 주요 기사를 확인하지 못했음.",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes 등에서 11/8자 기사를 찾지 못했음.",
-            "크로아티아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 세르비아 정권 교체 이후 자그레브-베오그라드 관계 개선 전망(11/8, FrontPages.EU가 인용한 브레메)과 밀라노비치 대통령의 EU 초국가 비판(11/2, Total Croatia News).",
-            "세르비아": "VBA 감청 의혹 주장, 전 경찰 수뇌부 2명 구금 명령, 알타은행 파산 파장(11/8, 브레메·인사이더·N1을 인용한 FrontPages.EU).",
-            "보스니아 헤르체고비나": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 미국이 선거 승자들에 신속한 정부 구성 촉구(10/31, N1).",
-            "몬테네그로": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 EU가 선두 후보국에 확대 일정표를 제시하되 보장은 없다는 EWB 11/6자 보도 제목.",
-            "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 프리슈티나에서 반파시즘 전시가 독일 밖 첫 개최(11/2, 발칸인사이트).",
-            "알바니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 EU가 선두 후보국(몬테네그로·알바니아 등)에 확대 일정표를 제시(EWB 11/6자 보도 제목).",
-            "북마케도니아": "불가리아-북마케도니아 역사·교육 공동위원회가 성과 없이 종료(11/7, BTA 보도 제목 기준, 본문 미확인).",
-            "불가리아": "판사 총회가 최고사법위원회 위원 1차 선출에 실패, 흑해 선박 드론 피격 관련 3국 국방장관 회의 보도(11/8, 세가·메디아풀을 인용한 FrontPages.EU).",
-            "우크라이나": "러시아 야간 공습으로 85만 명 이상 정전, 드니프로페트롭스크 60만 명, 최근 하루 7~8명 사망·19명 부상(11/8, 유로뉴스·Kyiv Independent).",
-            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 미국의 벨라루스 칼륨 항만 재개방 압박 보도(10/30, LRT).",
-            "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 폰데어라이엔 집행위원장의 루마니아 방문 의제에 몰도바 지원이 포함(11/7, RRI).",
-            "루마니아": "국경 인근 공중 표적 탐지로 F-16 2대 출격, 스네이크섬 인근에 스페인 F-18 투입(11/8, RRI). 8월 정부 부채 GDP 대비 61.1%, 월요일 ECOFIN 참석 예정."
-        },
-        "note": "이 브리핑은 서비스 장애로 누락된 2026-11-08자 분을 2026-11-11에 소급 작성한 것입니다. 사용한 매체는 노츠프롬폴란드, 유로뉴스, AP(미국 지역방송 전재), Kyiv Independent, RRI, LSM, LRT 첫 화면, ERR 첫 화면, BTA 목록 검색 결과, FrontPages.EU(현지 매체 요약 뉴스레터)입니다. 11월 8일자 기사는 날짜가 URL이나 본문에 확인되는 것만 사용했고, 이후 날짜 사건은 제외했습니다. 체코·슬로바키아·헝가리·세르비아·불가리아 내용은 FrontPages.EU의 요약을 통해 확인한 것으로 원문 기사는 열지 못했습니다. Wayback Machine은 접속이 차단됐고, 발칸인사이트·유럽웨스턴발칸스·BTA·ERR·LRT에서는 11/8자 기사를 직접 찾지 못했습니다. Telex·N1·Total Croatia News·Sloveniatimes·Expats.cz·한국 언론·KOTRA는 11/8자 기사를 확인하지 못했습니다. 슬로베니아·크로아티아·보스니아·몬테네그로·코소보·알바니아·벨라루스·몰도바·에스토니아는 배경 동향으로 대신했고, 북마케도니아는 BTA 제목만 확인했습니다. 우크라이나 일일 피해 집계는 기사 제목과 본문 수치가 달라 범위로 적었고, 크라쿠프 사건의 사망자 수와 동기는 보도에 따라 달라 확인된 수치만 적었습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];
