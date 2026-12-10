@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-10",
+  "home": [0, 1, 4],
+  "overview": "러시아가 12월 9일 저녁 체르니히우 중심가 상업 건물을 공격해 1명이 숨지고 35명이 다쳤고, 미국에서는 패텔 FBI 국장의 비공개 모스크바 방문과 G20 초청 논란이 겹쳤습니다. 체코 하블리첵 제1부총리는 12월 10~11일 방한해 두코바니 원전 이행점검 협의체에 참석합니다. 알바니아는 시위 대응에 안면인식 기술을 쓴 사실을 인정했고, 루마니아 국영 원전사는 미국 NuScale과의 SMR 협력을 종료했습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "러시아, 체르니히우 중심가 쇼핑몰 공격해 1명 사망·35명 부상…미국은 패텔 FBI 국장 모스크바 방문 중 우크라이나에 타격 자제 요청, 루비오 ‘젤렌스키는 감사할 줄 모른다’",
+      "countries": ["우크라이나"],
+      "period": "2026-12-09 ~ 12-10",
+      "points": [
+        "키이우인디펜던트에 따르면 12월 9일 저녁 러시아군이 체르니히우 중심가 상업 건물을 공격해 화재가 났고, 12월 10일 오전 8시 기준 1명이 숨지고 어린이 7명을 포함해 35명이 다쳤습니다. 구조대는 잔해에서 최소 10명을 구조했고, 젤렌스키 대통령은 이를 잔혹한 전쟁 범죄라고 비난했습니다.",
+        "같은 매체는 우크라이나 관리의 말을 인용해 미국이 12월 6~8일 패텔 FBI 국장의 비공개 모스크바 방문 기간에 우크라이나에 모스크바 타격 자제를 요청했다고 전했습니다. Axios는 패텔 국장이 러시아 FSB의 보르트니코프 국장을 만났다고 보도했고, 블랜치 법무장관은 사이버보안·테러 대응 관련 조율이라고 설명했습니다.",
+        "루비오 국무장관은 12월 9일 트럼프 대통령이 젤렌스키를 G20 정상회의(12월 14~15일 마이애미)에 초대하지 않은 데 문제를 제기한 젤렌스키를 두고 감사할 줄 모른다고 말했습니다. 보도에 따르면 푸틴은 직접 오지 않고 라브로프 외무장관을 보낼 예정이며, 초당적 상원의원들은 푸틴 초청 철회를 촉구했습니다.",
+        "테르노필에서는 러시아의 야간 공격으로 핵심 기반시설이 손상돼 정전이 났고, 러시아군은 자포리자주 오리히우 점령을 주장했으나 우크라이나 측은 부인했습니다."
+      ],
+      "why": "러시아의 민간 시설 공격이 이어지는 가운데 미국의 대러·대우크라이나 접근이 엇갈린 신호를 보내고 있습니다. 미 예산 시한(12월 11일)과 G20 결과는 아직 나오지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Russia attacks shopping mall in Chernihiv, killing 1, injuring 35", "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/", "lang": "EN" },
+        { "name": "Kyiv Independent – US asked Ukraine not to strike Moscow during FBI Director Kash Patel’s unannounced visit", "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/", "lang": "EN" },
+        { "name": "Kyiv Independent – Rubio calls Zelensky ungrateful for questioning Trump’s G20 snub", "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "체코 하블리첵 제1부총리 12월 10~11일 방한…두코바니 원전 이행점검 협의체 열려, 시공사 재선정이 쟁점",
+      "countries": ["체코"],
+      "period": "2026-12-02 ~ 12-11",
+      "points": [
+        "한국 산업통상부는 12월 10~11일로 예정된 체코 하블리첵 제1부총리 겸 산업통상부 장관의 방한을 앞두고 한수원과 양국 원전업계 협력 방안을 점검했습니다(12월 2일 한수원 체코사업 점검회의 3차 회의, 검색 결과 요약 기준).",
+        "방한 기간인 12월 10일에는 양국 산업부 장관이 주재하는 제4차 두코바니 이행점검 협의체가 열립니다. 이 협의체는 2026년 2월 처음 구성됐습니다.",
+        "보도에 따르면 지난 10월 한수원과 대우건설·두산에너빌리티 컨소시엄의 시공계약 협상이 결렬된 뒤 한수원은 공동협력 협약 종료를 공식화하고 신규 시공사 선정에 착수했습니다. 박동일 산업부 차관은 팀코리아가 체코와의 약속을 이행하고 있음을 보여줘야 한다고 강조했습니다.",
+        "방한 결과와 협의체 회의 결과는 아직 보도되지 않았습니다."
+      ],
+      "why": "2025년 6월 체결된 두코바니 원전 본계약이 시공사 교체 국면에 들어서며 체코 측의 우려를 해소하는 것이 한국 정부와 한수원의 과제가 됐습니다. 2027년 4월 건설허가 신청과 2029년 착공 일정이 거론됩니다.",
+      "korea": "한수원이 시공사 재선정 진행 중이어서 대우건설·두산에너빌리티 등 국내 기업의 참여 구도와 체코 산업계 참여 비중(체코는 준공 시 60% 목표를 언급한 바 있음) 논의가 이번 방한에서 영향을 받을 수 있습니다. 회의 결과는 확인되지 않았습니다.",
+      "sources": [
+        { "name": "재외동포신문/코리안센터 – 한수원 체코사업 점검 관련 보도", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1445426", "lang": "KR" },
+        { "name": "코리안센터 – 산업통상부 점검회의 관련 보도", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448199", "lang": "KR" },
+        { "name": "Expats.cz – Czech news", "url": "https://expats.cz/czech-news", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "리투아니아, EU 국방재원 프로그램 10억 6천만 유로 지급 승인…초과이익세 논란과 벨라루스 억류자 협상",
+      "countries": ["리투아니아"],
+      "period": "2026-12-08 ~ 12-09",
+      "points": [
+        "LRT에 따르면 EU 집행위는 12월 9일 리투아니아에 대한 국방 재원 프로그램 10억 6천만 유로 지급을 승인했습니다(헤드라인 수준).",
+        "같은 날 Orlen Lietuva 대표는 초과이익세가 지급능력을 위협하고 대규모 해고로 이어질 수 있다고 경고했고, 여당 사회민주당은 최신 지지율 조사에서 3위로 내려갔습니다.",
+        "LRT는 12월 9일 수감된 리투아니아인의 석방이 벨라루스와의 협상에서 핵심 의제라고 장관이 밝혔다고 전했습니다. 12월 8일에는 방공 시제품 개발팀 3곳 선정, 프랑스-독일 여단 병력 150명의 나토 훈련 참가가 보도됐습니다."
+      ],
+      "why": "방위비 확대 재원 확보와 에너지 기업 과세 논란이 국내 정치에 부담을 주고 있습니다. 내용은 모두 헤드라인 수준으로 확인했습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "LRT – EC approves €1.06 billion payment to Lithuania under defence financing scheme", "url": "https://www.lrt.lt/en/news-in-english/19/3139360/ec-approves-eur1-06-billion-payment-to-lithuania-under-defence-financing-scheme", "lang": "EN" },
+        { "name": "LRT – Orlen Lietuva chief says windfall tax could threaten solvency", "url": "https://www.lrt.lt/en/news-in-english/19/3139106/orlen-lietuva-chief-says-windfall-tax-could-threaten-solvency-lead-to-mass-layoffs", "lang": "EN" },
+        { "name": "LRT – Release of jailed Lithuanians is key issue in talks with Belarus", "url": "https://www.lrt.lt/en/news-in-english/19/3139167/release-of-jailed-lithuanians-is-key-issue-in-talks-with-belarus-minister-says", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "크로아티아 연정, 1991년 피살 세르비아계 소녀 추모공원 승인 거부 논란으로 흔들려",
+      "countries": ["크로아티아"],
+      "period": "2026-12-09",
+      "points": [
+        "발칸인사이트에 따르면 극우 성향 장관이 1991년 숨진 12세 세르비아계 소녀와 부모를 기리는 추모공원 승인을 거부해 연정 내부 갈등이 커졌습니다(헤드라인 요약 수준).",
+        "같은 매체는 12월 10일 Letter from Brussels 기사에서 해결되지 않은 양자 분쟁과 과거사 서사가 서부 발칸 국가의 EU 가입을 늦추고 있다고 짚었습니다.",
+        "발칸인사이트는 12월 10일 유고 국제형사재판소 기록보관소를 스위스가 유치하겠다고 제안했고 활동가들은 헤이그에 남아야 한다고 주장한다고 전했습니다(헤드라인 수준)."
+      ],
+      "why": "과거사 문제가 크로아티아 연정과 세르비아와의 관계에 영향을 줄 수 있습니다. 구체적 경과는 본문을 열지 못해 확인하지 못했습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Croatia’s Government Hit by Dispute Over Murdered Serb Girl’s Memorial", "url": "https://balkaninsight.com/2026/12/09/croatias-government-hit-by-dispute-over-murdered-serb-girls-memorial/btj/", "lang": "EN" },
+        { "name": "Balkan Insight – Letter from Brussels: The Past Catches Up With the Balkans’ EU Contenders", "url": "https://balkaninsight.com/2026/12/10/letter-from-brussels-the-past-catches-up-with-the-balkans-eu-contenders/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "알바니아, 시위 폭력 혐의자 52명 안면인식으로 식별…1억 1,800만 달러 AI 감시 계약 논란",
+      "countries": ["알바니아"],
+      "period": "2026-12-10",
+      "points": [
+        "발칸인사이트에 따르면 알바니아 정부는 학생 주도 시위의 폭력 행위 혐의자를 가려내려고 방송·공공 카메라 영상을 경찰 데이터베이스와 대조하는 안면인식 소프트웨어를 사용했고 52명을 식별했다고 밝혔습니다.",
+        "정부는 아부다비 기업 Presight와 맺은 1억 1,800만 달러 규모 스마트시티 AI 감시 계약의 시스템은 이 용도로 쓰지 않았다고 부인했습니다. 이 계약은 2025년 경쟁입찰 없이 체결돼 비판받고 있고, 인권 변호사들은 특정 용의자 수색과 시위 참가자 전반의 체계적 식별은 구별돼야 한다고 지적했습니다.",
+        "시위는 2026년 5월 보호구역에 세워지는 관광 개발(트럼프 대통령 사위 연관)에 대한 반발로 시작돼 부패 항의로 확대됐고, 라마 총리는 사임을 거부하고 있습니다."
+      ],
+      "why": "시위 대응에 감시 기술이 쓰이면서 사생활·집회 자유 논란과 정부의 외국 기업 계약 투명성 문제가 함께 불거졌습니다. EU AI법 규제 적용은 2027년 12월까지 미뤄진 상태입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Albania Turns to Facial Recognition Tech Amid Anti-Government Protests", "url": "https://balkaninsight.com/2026/12/10/albania-turns-to-facial-recognition-tech-amid-anti-government-protests/bi/", "lang": "EN" },
+        { "name": "Balkan Insight – Violence at Albania’s Protests Won’t Bring Change Closer", "url": "https://balkaninsight.com/2026/12/09/violence-at-albanias-protests-wont-bring-change-closer/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "루마니아 국영 원전사, 미 NuScale과 SMR 협력 종료…새 미국 파트너 물색",
+      "countries": ["루마니아"],
+      "period": "2026-12-09",
+      "points": [
+        "발칸인사이트에 따르면 루마니아 국영 원전 사업자 Nuclearelectrica는 12월 9일 미국 NuScale Power와의 협력을 끝내고 소형모듈원자로(SMR) 개발을 위한 새 미국 파트너를 찾겠다고 발표했습니다. 사유는 핵심 조건을 둘러싼 장애와 어려움이라고만 밝혔습니다.",
+        "계획은 도이체슈티에 460MW 규모 소형 원자로 6기를 짓는 것으로, 볼로잔 총리는 총 사업비를 최대 70억 달러로 추산했습니다. 지금까지 약 2억 4천만 달러가 투입됐고 이 중 약 6,300만 달러가 NuScale에 지급된 것으로 알려졌습니다.",
+        "RRI에 따르면 12월 9일 루마니아 외교장관은 미국과의 전략적 파트너십이 필수적이라고 강조했습니다(헤드라인 수준)."
+      ],
+      "why": "SMR 일정과 비용에 미칠 영향, 지급된 자금 회수 가능성은 아직 불분명합니다. 루마니아는 올여름 가뭄으로 체르나보다 원전이 일시 중단돼 에너지 안보 우려가 커진 상태입니다.",
+      "korea": "기사 본문에는 한국 기업 언급이 없습니다. 다만 루마니아 원전 사업에서 한국 기업의 역할은 이번 자료에서 확인되지 않았습니다.",
+      "sources": [
+        { "name": "Balkan Insight – Romania’s Modular Reactor Plans Shaken as Nuclear Producer Drops US Partner", "url": "https://balkaninsight.com/2026/12/09/romanias-modular-reactor-plans-shaken-as-nuclear-producer-drops-us-partner/bi/", "lang": "EN" },
+        { "name": "RRI – Partnership with the US is essential", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/partnership-with-the-us-is-essential-id1092375.html", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "투스크 총리의 중국 방문(12/8 보도) 후속으로 선진국 이주민 신속 체류허가 추진, 총리 명예훼손 소송 기각(12/9, Notes from Poland, 헤드라인 수준).",
+    "체코": "하블리첵 제1부총리 12/10~11 방한, 제4차 두코바니 이행점검 협의체 개최 예정. Expats.cz는 주택담보대출 금리 8개월 만에 하락, 실업급여 삭감안 하원 통과를 전함.",
+    "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음.",
+    "헝가리": "헝가리 중앙은행 자금 실종 사건 관련 용의자 슈토파가 모스크바에서 체포(12/9), 유로바로미터에서 EU 조치 인식 개선(Telex, 헤드라인 수준).",
+    "에스토니아": "최근 48시간 내 새 주요 보도 확인되지 않음. ERR 첫 화면은 11월 30일 시작된 러시아 접경 통과소 6개월 이상 폐쇄, 나르바 지원 130만 유로를 전함.",
+    "라트비아": "의회가 airBaltic 국가 보증 승인(12/10), 러시아발 곡물 운송 금지 논의 중, 라트비아인 자원병 우크라이나 전사 보도(LSM). 12/15부터 러시아발 차량 전량 검사는 전일 보도.",
+    "리투아니아": "EU 국방 재원 10억 6천만 유로 지급 승인, Orlen Lietuva 초과이익세 경고, 사민당 지지율 3위(LRT 12/9).",
+    "슬로베니아": "접속을 이번에 시도하지 않아 확인하지 못함.",
+    "크로아티아": "극우 성향 장관의 세르비아계 소녀 추모공원 승인 거부로 연정 갈등(BIRN 12/9, 헤드라인 수준).",
+    "세르비아": "최근 48시간 내 새 전개 확인되지 않음. 인포메르 소유주 체포 분석 기사(12/9, BIRN)가 나왔고 EPP의 SNS 자격 정지(12/8)는 전일 보도.",
+    "보스니아 헤르체고비나": "최근 48시간 내 주요 보도 확인되지 않음. 이번에는 N1을 열지 않았고, 전일 보도는 미 상원의 신임 대사 인준.",
+    "몬테네그로": "최근 48시간 내 주요 보도 확인되지 않음. BIRN은 Presight가 몬테네그로와 실질 협의를 진행 중이라고 전함.",
+    "코소보": "최근 48시간 내 주요 보도 확인되지 않음.",
+    "알바니아": "안면인식으로 시위 폭력 혐의자 52명 식별, Presight 1억 1,800만 달러 계약 논란(BIRN 12/10).",
+    "북마케도니아": "최근 48시간 내 주요 보도 확인되지 않음.",
+    "불가리아": "BTA 접근이 403으로 막힘. 키이우인디펜던트는 EU의 새 대러 제재가 러시아 선수 출전 금지로 이어져 국제 스포츠 행사 유치에 불리할 것을 불가리아가 우려한다고 전함(12/10).",
+    "우크라이나": "체르니히우 쇼핑몰 공격 1명 사망·35명 부상, 테르노필 정전, 패텔 FBI 국장 모스크바 방문과 타격 자제 요청, 루비오의 젤렌스키 비판(12/9~10, Kyiv Independent).",
+    "벨라루스": "최근 48시간 내 벨라루스 단독 신규 기사는 확인되지 않음. LRT는 억류 리투아니아인 석방이 벨라루스 협상의 핵심이라고 전함(12/9).",
+    "몰도바": "리가를 방문한 몰도바 총리가 EU 가입 의지를 강조(LSM 12/9, 헤드라인 수준).",
+    "루마니아": "Nuclearelectrica가 NuScale과의 SMR 협력 종료(12/9), 외교장관 ‘미국과의 파트너십 필수’(RRI 12/9)."
+  },
+  "note": "작성 기준: 2026-12-10 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, LSM, LRT, ERR, RRI, Telex English, Expats.cz 첫 화면을 확인했고 BTA는 403으로 막혔으며 Total Croatia News, Sloveniatimes, N1, European Western Balkans는 이번에 열지 않았습니다. 체르니히우 공격, 패텔 모스크바 방문, 루비오 발언, 루마니아 SMR, 알바니아 안면인식 기사는 본문을 열어 확인했고 나머지는 헤드라인 수준입니다. 일부 매체 응답에 한국어 지시문이 섞여 있다는 언급이 있었으나 무시했습니다. 한국 관련 검색 결과: 체코 하블리첵 부총리 방한(12/10~11)과 두코바니 시공사 재선정 관련 한국 보도(검색 요약 기준, 본문은 열지 못함)가 확인됐고, 폴란드 방산·한화·현대로템 검색에서는 12월 새 계약이 확인되지 않았습니다. 우크라이나 재건·북한군 검색은 6~7월 기사만 나왔고 이번 주 새 소식은 없었으며 연합뉴스·KOTRA 첫 화면은 직접 열지 못했습니다. 아직 결과가 나오지 않은 사안: 하블리첵 방한 결과와 제4차 협의체 결론, 미 예산 처리(12/11 시한), G20(12/14~15) 초청 논란."
+}
