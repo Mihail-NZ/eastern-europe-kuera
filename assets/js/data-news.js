@@ -1,6 +1,227 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-11",
+        "home": [
+            1,
+            0,
+            4
+        ],
+        "overview": "12월 10일 서울에서 열린 제4차 한-체코 두코바니 이행점검 협의체에서 양국이 공동선언을 내고 협의 주기를 매월로 바꾸기로 했으며, 한수원은 신규 시공사 선정 절차에 들어갔습니다. 러시아는 12월 10~11일 밤 키이우에 탄도미사일을 쏴 수도 시설을 타격했고, 우크라이나 중앙은행 총재는 대통령실과의 불신을 이유로 사임을 발표했습니다. 몬테네그로와 크로아티아의 국경·과거사 갈등은 몬테네그로의 EU 가입 협상 막바지에 격화됐습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "러시아, 키이우에 탄도미사일 공습해 수도 시설 타격…우크라이나 중앙은행 총재는 대통령실과의 불신 이유로 사임 발표",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-10 ~ 12-11",
+                "points": [
+                    "키이우인디펜던트에 따르면 12월 10일 저녁부터 12월 11일 새벽까지 러시아가 키이우에 탄도미사일을 여러 차례 발사했습니다. 젤렌스키 대통령은 키이우와 드니프로에 1시간 안에 16발이 날아왔고 민간 기반시설을 노렸다고 말했습니다.",
+                    "키이우 상수도 업체 시설이 피해를 입어 중심가 일부(주로 드니프로강 좌안)에 단수가 생겼고, 남부 다리 부근 타격으로 교통이 한때 중단됐으며 지하철 운행도 차질을 빚었습니다. 클리치코 시장은 키이우에서 최소 4명이 다쳤다고 밝혔고, 키이우 서쪽 마카리우에서는 2명이 숨지고 6명이 다쳤습니다.",
+                    "우크라이나 중앙은행 피시니 총재는 12월 10일 페이스북에서 대통령실과 중앙은행 사이에 상호 신뢰가 없다며 사임을 발표했고, 사임은 12월 22일 발효됩니다. 후임은 기사에서 확인되지 않았습니다.",
+                    "같은 매체는 우크라이나가 탄도미사일을 막을 패트리엇 요격탄이 부족하다고 전했고, 마크롱과 젤렌스키는 파리에서 탄도미사일 방어 연합을 소집하기로 합의했습니다(젤렌스키 12월 16일 방문 예정으로 알려짐, 헤드라인 수준)."
+                ],
+                "why": "겨울철 수도 기반시설 공격과 방공 자원 부족이 겹쳤고, 중앙은행 수장 교체로 금융 당국의 독립성 논란도 불거졌습니다. 후임 인선과 파리 회의 결과는 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Russian ballistic missiles rock Kyiv, damage critical water infrastructure",
+                        "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Ukraine National Bank governor resigns, citing strained relationship with Zelensky",
+                        "url": "https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Macron, Zelensky agree to convene ballistic missile defense coalition in Paris",
+                        "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "한-체코 제4차 두코바니 이행점검 협의체 서울 개최…공동선언·13건 협약, 협의 주기 월 1회로 단축, 한수원 신규 시공사 선정 착수",
+                "countries": [
+                    "체코"
+                ],
+                "period": "2026-12-10",
+                "points": [
+                    "12월 10일 서울 롯데호텔에서 김정관 산업통상부 장관과 하블리첵 체코 제1부총리 겸 산업통상부 장관이 제4차 장관급 두코바니 이행점검 협의체를 열고 공동선언을 발표했습니다. 10월 시공계약 협상 종료 뒤 양국 장관이 대면한 첫 자리로 보도됐습니다.",
+                    "체코 측은 한국 정부의 사업 이행 감독과 팀코리아 협업을 통해 사업이 차질 없이 추진될 것이라는 신뢰를 공동선언으로 표명했고, 하블리첵 부총리는 한수원과 한국 정부를 신뢰한다고 말했습니다. 양측은 내년 4월 건설허가 등 인허가 신청을 제때 할 수 있음을 확인했고 협의체를 분기별에서 매월 대면 또는 화상으로 열기로 했습니다.",
+                    "양국 기업·단체는 원전 공급망 강화 등을 담은 협약 12건과 한수원-한전KPS 시운전 정비 협력계약을 합쳐 13건을 체결했습니다. 이 중 협력의향서 등 5건의 예상 협력 규모는 약 1조 1,500억원입니다. 보도에 따르면 한국 측은 현지화율 60%에 동의했고, 테믈린 추가 원전과 베트남·미국 등 제3국 시장 협력도 논의하기로 했습니다.",
+                    "한수원은 같은 날 5·6호기 신규 시공사 선정을 위한 첫 사전설명회를 열었습니다. 삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 6곳이 참석했고, 한수원은 사전설명회 3차례와 제한경쟁입찰을 거쳐 2027년 7월까지 선정할 방침입니다."
+                ],
+                "why": "10월 시공계약 무산 이후 일정 차질 우려가 커졌으나 양국이 협의 주기를 단축하고 인허가 일정(2027년 4월 건설허가 신청)을 재확인했습니다. 신규 시공사 선정 결과와 체코 측의 추가 요구는 앞으로 지켜볼 대목입니다.",
+                "korea": "한수원과 국내 건설·기자재 기업(삼성물산·현대건설·대우건설·두산에너빌리티 등)에게 직접 영향이 있습니다. 시공사 재선정이 2027년 7월까지 진행되고, 현지화율 60% 합의로 체코 업체 참여 비중이 사업 조건으로 굳어지는 점이 기업들의 입찰 전략에 반영될 것입니다. 대우건설 재선정 여부는 한수원 소관이라는 것이 정부 입장입니다.",
+                "sources": [
+                    {
+                        "name": "헤럴드경제 – 한·체코 두코바니 원전 차질없이…1조원대 기업 협력도",
+                        "url": "https://biz.heraldcorp.com/article/10965000",
+                        "lang": "KR"
+                    },
+                    {
+                        "name": "세계일보 – 체코 부총리 한국 정부 무한한 신뢰…두코바니 원전 정상 추진 재확인",
+                        "url": "https://www.segye.com/newsView/20261210514158",
+                        "lang": "KR"
+                    },
+                    {
+                        "name": "서울경제 – 한·체코 장관, 매달 원전 점검…AI·우주·배터리 협력도 강화",
+                        "url": "https://www.sedaily.com/article/20125259",
+                        "lang": "KR"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "발트 3국 총리, 12월 11일 탈린서 안보 회담…에스토니아 의장국 임기 마무리",
+                "countries": [
+                    "에스토니아",
+                    "라트비아",
+                    "리투아니아"
+                ],
+                "period": "2026-12-10 ~ 12-11",
+                "points": [
+                    "LRT에 따르면 리투아니아 신케비추스 총리가 12월 11일 탈린에서 에스토니아 미할 총리, 라트비아 쿨베르그스 총리와 만나 지역 안보·방위 협력, 우크라이나 지원, 공동 인프라 사업을 논의합니다. 에스토니아의 1년 발트각료회의 의장국 임기를 마무리하는 자리로, 오후 공동 기자회견이 예정돼 있습니다.",
+                    "ERR는 체코 방산그룹 CSG가 국영 Hexest Materials 지분 49%를 5,100만 유로에 인수하는 계약을 12월 10일 맺었다고 전했습니다. 뢰네주에 RDX 폭약 공장을 짓고 2028년 생산 개시를 목표로 하며, 착공은 건설허가와 임대계약을 전제로 내년 3~4월로 계획돼 있습니다.",
+                    "ERR는 같은 날 에스토니아 법원이 러시아 FSB 협력자에게 징역 8년을 선고했고, 나르바 기업인들이 정부 지원책에 실망을 표했다고 보도했습니다(헤드라인 수준). 리투아니아 정부는 2027년 외국인 노동자 쿼터를 2만 5,500명으로 올렸습니다."
+                ],
+                "why": "발트 3국이 국방·안보 협력과 방위산업 투자를 함께 키우는 흐름입니다. 회담 결과와 공동성명은 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "LRT – Lithuanian PM to meet Baltic counterparts in Tallinn for security talks",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3141058/lithuanian-pm-to-meet-baltic-counterparts-in-tallinn-for-security-talks",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – Czech defense group to invest €51 million in Estonian explosives plant",
+                        "url": "https://news.err.ee/1610220667/czech-defense-group-to-invest-51-million-in-estonian-explosives-plant",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "ERR – Estonian court sentences FSB collaborator to 8 years in prison",
+                        "url": "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "보스니아, UN·EU의 인권 후퇴 경고 속 EU 홍수복구 보조금 4,567만 유로 협정 승인",
+                "countries": [
+                    "보스니아 헤르체고비나"
+                ],
+                "period": "2026-12-09 ~ 12-11",
+                "points": [
+                    "N1에 따르면 보스니아가 EU 홍수 복구 보조금 4,567만 유로 협정을 승인했고, UN과 EU는 새로 선출된 당국에 인권 후퇴를 막으라고 촉구했습니다(헤드라인 수준).",
+                    "미국 대사관은 12월 9일 도디크가 임시 상급대표 루이 크리쇼크의 지위를 문제 삼은 발언을 비판했습니다(헤드라인 수준).",
+                    "스타링크는 합법 감청 규정 미비 등으로 보스니아에서 상업 서비스를 시작하지 못하고 있다고 규제기관과 장관이 밝혔습니다. 사라예보 대기오염 심각 수준도 보도됐습니다."
+                ],
+                "why": "선거 이후 새 당국이 인권·법치 요구와 EU 자금 집행을 함께 처리해야 합니다. 내용은 모두 헤드라인 수준으로만 확인했습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "N1 – Bosnia approves agreement for €45.67 million EU flood recovery grant",
+                        "url": "https://n1info.ba/english/news/bosnia-approves-agreement-for-4567-million-eu-flood-recovery-grant/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "N1 – UN and EU warn of backsliding on human rights in Bosnia",
+                        "url": "https://n1info.ba/english/news/un-and-eu-warn-of-backsliding-on-human-rights-in-bosnia-urge-newly-elected-authorities-to-act/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "N1 – US Embassy rebukes Dodik over remarks questioning acting High Representative",
+                        "url": "https://n1info.ba/english/news/us-embassy-rebukes-dodik-over-remarks-questioning-acting-high-representative-louis-crishock/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "몬테네그로 대통령 ‘한 치도 양보 못 해’…크로아티아와 국경·과거사 갈등 격화, EU 가입협상 막바지 변수로",
+                "countries": [
+                    "몬테네그로"
+                ],
+                "period": "2026-12-10 ~ 12-11",
+                "points": [
+                    "발칸인사이트에 따르면 몬테네그로 밀라토비치 대통령은 12월 10일 더 이상 양보하지 말아야 한다며 크로아티아가 최후통첩을 하고 있다고 비판했고, 모든 EU 회원국 정상에게 서한을 보내겠다고 밝혔습니다.",
+                    "크로아티아는 12월 11일 포드고리차에서 열릴 예정이던 국경 획정 회의에 협상단을 보내지 않겠다고 밝혔습니다. 플렌코비치 총리는 실종자, 전쟁포로 보상, 몰수 재산 반환, 육상 국경 확정 등 1991년 이래 현안이 조약 서명 전에 해결돼야 한다고 말했습니다.",
+                    "몬테네그로는 협상 33개 장 중 25개를 잠정 종결했고, 2026년 말 협상 마무리와 2028년 가입을 목표로 하고 있습니다. 밀라토비치 대통령은 다음 주 브뤼셀의 신호를 기대한다고 했습니다.",
+                    "크로아티아 쪽에서는 극우 성향 장관의 추모공원 승인 거부 논란과 EU 확대 병목을 짚는 발칸인사이트 분석(12월 10~11일)이 이어졌으나 이번에는 본문을 열지 못했습니다."
+                ],
+                "why": "EU가 15년 만에 첫 가입협상 종결 사례를 만들 수 있는지 시험대인 가운데, 회원국의 양자 분쟁이 확대 과정을 막을 수 있다는 우려가 커졌습니다. 다음 주 EU 측 신호는 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Montenegro-Croatia Dispute Escalates as Accession Talks Near Closure",
+                        "url": "https://balkaninsight.com/2026/12/10/montenegro-croatia-dispute-escalates-as-accession-talks-near-closure/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "European Western Balkans – EU enlargement faces a crucial year-end test",
+                        "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – Balkan Bilateral Battles Risk Gridlocking EU Enlargement Process",
+                        "url": "https://balkaninsight.com/2026/12/11/balkan-bilateral-battles-risk-gridlocking-eu-enlargement-process/bi/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "루마니아, EU SAFE 1차 방위 재원 약 10억 유로 수령 확정…겨울 가스·전력 비축 충분 발표",
+                "countries": [
+                    "루마니아"
+                ],
+                "period": "2026-12-09 ~ 12-10",
+                "points": [
+                    "RRI에 따르면 12월 10일 루마니아가 유럽위원회로부터 방위용 SAFE 1차분으로 10억 유로에 가까운 자금을 받게 됐습니다(헤드라인 수준).",
+                    "당국은 루마니아의 가스와 전력 비축이 겨울을 나기에 충분하다고 밝혔습니다.",
+                    "12월 9일 외교장관은 미국과의 전략적 파트너십이 필수라고 강조했고, 전일 보도된 Nuclearelectrica의 NuScale 협력 종료 후 새 미국 파트너 물색이 이어지고 있습니다."
+                ],
+                "why": "방위 재원 확보와 에너지 안보가 동시에 추진됩니다. 구체적 사용처와 SMR 새 파트너는 아직 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "RRI – News and current affairs (12월 9~10일 헤드라인)",
+                        "url": "https://www.rri.ro/en/news-and-current-affairs/",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "투스크 총리 중국 방문 후 우크라이나 문제 설명 보도(BIRN), 우크라이나 지지 여론 55%로 하락, 러시아 간첩망 연계 우크라이나 10대 체포(Notes from Poland 12/10).",
+            "체코": "12/10 서울에서 제4차 두코바니 이행점검 협의체와 공동선언, 13건 협약, 한수원 신규 시공사 사전설명회. 체코 CSG는 에스토니아 폭약 공장에 5,100만 유로 투자(ERR). 인도 총리 체코 방문은 BIRN 요약만 확인.",
+            "슬로바키아": "슬로바키아가 EU 22번째 대러 제재 패키지 처리를 지연시켰다는 BIRN 요약(12/11, 헤드라인 수준) 외 직접 확인한 보도 없음.",
+            "헝가리": "중앙은행 자금 실종 사건 용의자 슈토파 모스크바 체포(12/9), 유로바로미터에서 EU 조치 인식 개선(Telex). BIRN은 오르반 시절 비밀 임무 조사를 전함(헤드라인 수준).",
+            "에스토니아": "12/9 2027년 국가예산 의회 통과, FSB 협력자 징역 8년, 체코 CSG의 폭약 공장 투자, 나르바 지원책 실망(ERR). 12/11 탈린에서 발트 총리 회담.",
+            "라트비아": "통신사 LMT 고위 경영진 돌연 해임, 내무장관의 망명 신청자 시설 규정 강화 요구, 러시아산 곡물 운송 금지 논의 계속(LSM). 12/11 탈린 회담 참석.",
+            "리투아니아": "12/11 탈린 발트 총리 회담, 2027 EU 의장국 우선순위(우크라이나 가입·안보), 대만 대표처 관련 갈등, 이주민 120명 라트비아로 송환(LRT).",
+            "슬로베니아": "Sloveniatimes 접근이 403으로 막혀 확인하지 못함.",
+            "크로아티아": "몬테네그로와 국경 회의 불참 통보, 플렌코비치 1991년 현안 해결 요구(BIRN 12/10). 펠레샤츠 다리 하중 우려 보도, OECD 가입이 미국에 막혔다는 보도(Total Croatia News, 헤드라인 수준).",
+            "세르비아": "최근 48시간 내 새 전개 확인되지 않음. EPP의 SNS 자격 정지(12/8)는 전일 보도.",
+            "보스니아 헤르체고비나": "EU 홍수복구 보조금 4,567만 유로 협정 승인, UN·EU 인권 후퇴 경고, 도디크 발언 논란, 스타링크 출시 지연(N1, 헤드라인 수준).",
+            "몬테네그로": "크로아티아와의 국경 분쟁 격화, 밀라토비치 대통령 ‘양보 불가’(BIRN 12/10). 33개 장 중 25개 잠정 종결.",
+            "코소보": "최근 48시간 내 주요 보도 확인되지 않음.",
+            "알바니아": "경찰이 시위대에 불법적 물리력을 썼다는 인권단체 결론, 안면인식 활용 논란(BIRN 12/10, 헤드라인 수준).",
+            "북마케도니아": "도주한 교통사고 피의자를 둘러싼 불가리아와의 새 마찰(BIRN 12/11), 여성살해 대응 촉구(12/10, 헤드라인 수준).",
+            "불가리아": "BTA 접근이 403으로 막힘. BIRN은 북마케도니아 여성 도주 사건으로 불가리아 보안기관을 둘러싼 의문이 커졌다고 전함(12/11).",
+            "우크라이나": "12/10~11 키이우 탄도미사일 공습으로 수도 시설 피해, 중앙은행 총재 사임 발표(12/22 발효), 키이우 도심 차량 폭발로 4명 사망(시장은 공습과 무관하다고 밝힘), 자포리자 원전 외부 전력 재차 상실(Kyiv Independent).",
+            "벨라루스": "최근 48시간 내 벨라루스 단독 신규 기사는 확인되지 않음. LRT는 억류 리투아니아인 석방이 벨라루스 협상의 핵심이라고 전함(12/9).",
+            "몰도바": "토판 총리가 리가를 방문해 인터뷰(LSM 12/10, 헤드라인 수준).",
+            "루마니아": "SAFE 1차 방위 재원 약 10억 유로, 겨울 가스·전력 비축 충분, 외교장관 ‘미국과의 파트너십 필수’(RRI 12/9~10)."
+        },
+        "note": "작성 기준: 2026-12-11 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, LSM, LRT, ERR, RRI, Expats.cz, Telex English, European Western Balkans, N1, Total Croatia News 첫 화면을 확인했고, BTA와 Sloveniatimes는 403으로 막혀 읽지 못했습니다. 키이우 공습, 중앙은행 총재 사임, 몬테네그로-크로아티아 갈등, 탈린 회담, CSG 투자 기사와 한국 매체의 두코바니 회의 기사는 본문을 열어 확인했고 나머지는 헤드라인 수준입니다. 일부 매체 응답에 한국어 지시문과 스팸 링크가 섞여 있다는 언급이 있었으나 무시했습니다. 한국 관련 검색 결과: 12/10 서울에서 열린 제4차 두코바니 이행점검 협의체(헤럴드경제·세계일보·서울경제 등)를 확인했습니다. 폴란드 방산(한화·현대로템)은 12월 새 계약이 확인되지 않았고 11월에 2026년 마지막 K9·K2 인도분이 도착했다는 보도만 검색 요약에 나왔습니다. 헝가리 삼성SDI·SK온은 환경규제·과징금 관련 기사가 있으나 이번 주 새 소식은 확인하지 못했고, 우크라이나 재건·북한군 검색은 12월 새 기사가 없었으며 한화 루마니아·KOTRA·연합뉴스 12월 기사도 찾지 못했습니다. 아직 결과가 나오지 않은 사안: 탈린 총리 회담 결과, 우크라이나 중앙은행 후임, 파리 탄도미사일 방어 회의(12/16), 몬테네그로 EU 가입협상 장 종결 여부, 미 예산 처리와 G20(12/14~15) 초청 논란."
+    },
+    {
         "date": "2026-12-10",
         "home": [
             0,
@@ -6150,241 +6371,5 @@ window.NEWS_DATA=[
             "루마니아": "나자레 재무장관이 유로그룹에서 최전선 국가 지원과 흑해 항행 위험 지적, 폰 데어 라이엔 방문 중 수색·구조에 1,000만 유로 추가 배정(11/10, RRI)."
         },
         "note": "작성 기준: 2026-11-11 저녁(한국시간). Kyiv Independent, Radio Romania International, LSM, LRT, ERR, Notes from Poland, Balkan Insight, BTA, European Western Balkans, Total Croatia News, N1, KOTRA 해외시장뉴스 첫 화면을 확인했고 아부다비 협상, 트라키아 사고, 발트 드론 경보, 크라쿠프 수사, 루마니아 기사는 본문을 열어 확인했습니다. Expats.cz(503), Sloveniatimes·Telex(403)는 읽지 못했고 한국 언론은 조회하지 않았습니다. ERR 기사는 홈페이지 요약만 확인했고 발칸인사이트 크로아티아 기사는 유료 구간이 있어 공개 부분만 확인했습니다. 리투아니아 드론 대수는 매체·발표 시점별로 달라 총리 발언과 군 발표를 구분해 적었습니다. 아부다비 협상 2일차 결과는 아직 나오지 않았습니다. 체코·슬로바키아·헝가리·슬로베니아·벨라루스·몰도바·몬테네그로·코소보는 새 주요 보도가 확인되지 않았습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
-    },
-    {
-        "date": "2026-11-10",
-        "home": [
-            0,
-            1,
-            4
-        ],
-        "overview": "우크라이나 대표단이 11월 10~11일 아부다비 3자 협상을 위해 출발했고, 11월 2일 자포리자주 코미슈바하 공습 희생자 수습이 이어지고 있습니다. 폴란드에서는 11월 7일 크라쿠프 중앙광장 총격으로 6명이 숨지고 용의자 가족 3명도 숨진 채 발견돼 국가 애도 기간이 선포됐습니다. 폰 데어 라이엔 집행위원장은 부쿠레슈티에서 불가리아·루마니아가 추진하는 흑해 해상안보 허브에 5,000만 유로를 배정한다고 밝혔습니다. 몰도바는 러시아산 가스를 사지 않는다고 발표하고 EU 연결 송전선을 개통했습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "우크라이나 대표단 아부다비로…11월 10~11일 3자 협상, 코미슈바하 공습 희생자 신원 확인 계속",
-                "countries": [
-                    "우크라이나"
-                ],
-                "period": "2026-11-08 ~ 11-09",
-                "points": [
-                    "키이우인디펜던트에 따르면 아부다비 협상은 11월 10~11일 열릴 예정이며, 루스템 우메로프가 이끄는 우크라이나 대표단이 이미 이동 중입니다. 크렘린은 미국이 중재하는 러시아·우크라이나 3자 협상이라고 강조했고, EU·NATO와 영국·프랑스·독일 안보보좌관의 참석 형식은 불분명한 상태입니다.",
-                    "11월 2일 코미슈바하 공습 현장에서 수습된 시신 55구 가운데 30명의 신원이 확인됐고, 잔해 속에 19구가 더 있을 수 있다고 경찰이 밝혔습니다.",
-                    "EU는 2027년 우크라이나에 450억 유로를 추가 지원할 계획이며, 에너지 위기가 심해지자 긴급 자금 지원 장치를 가동할 예정이라고 보도됐습니다. 11월 9일 현재 12개 주에서 정전이 보고됐습니다.",
-                    "젤렌스키 대통령은 모디 인도 총리와 통화해 평화 노력 지원을 요청했고, 폴란드를 중심으로 11개국 약 2,800명이 참여하는 전후 파견 대비 훈련이 11월 22일까지 시작됐습니다."
-                ],
-                "why": "협상이 이틀 앞으로 다가온 가운데 유럽의 참여 방식을 둘러싼 이견이 남아 있고, 민간 피해와 에너지 설비 공격은 계속되고 있습니다. 협상 결과는 아직 나오지 않았습니다.",
-                "korea": "겨울철 전력난으로 에너지 설비 복구 수요가 커지고 있어, 현지 진출 기업은 협상과 EU 지원 집행 동향을 지켜볼 필요가 있습니다.",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Europe to attend Ukraine peace talks as Kyiv's delegation heads to Abu Dhabi",
-                        "url": "https://kyivindependent.com/europes-attendance-at-abu-dhabi-peace-talks-clarified/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Police identify 30 of 55 bodies recovered from Komyshuvakha airstrike",
-                        "url": "https://kyivindependent.com/police-identify-30-of-55-bodies-recovered-from-komyshuvakha-airstrike/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – EU plans to send a new 45 billion euros to Kyiv in 2027",
-                        "url": "https://kyivindependent.com/eu-plans-to-send-a-new-45-billion-euros-to-kyiv-in-2027/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Zelensky seeks India's assistance in peace efforts ahead of Russia talks",
-                        "url": "https://kyivindependent.com/zelensky-seeks-indias-assistance-in-peace-efforts-ahead-of-russia-talks/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "크라쿠프 중앙광장 총격으로 6명 사망…용의자 가족 3명도 숨져, 폴란드 이틀간 국가 애도",
-                "countries": [
-                    "폴란드"
-                ],
-                "period": "2026-11-07 ~ 11-09",
-                "points": [
-                    "노츠프롬폴란드에 따르면 11월 7일(토) 오후 3시 직후 24세 남성이 차를 몰고 크라쿠프 중앙 시장 광장에 들어가 총격을 가해 6명이 숨졌습니다. 피해자는 폴란드인 4명, 영국인 1명, 오스트리아인 1명이며 부상자는 15~16명입니다. 용의자는 경찰과 교전 중 중상을 입고 11월 9일 병원에서 숨졌습니다.",
-                    "용의자의 부모와 누나 등 가족 3명이 오스트로비에츠 시비엔토키스키 자택에서 숨진 채 발견됐고, 검찰은 그가 범행 전 가족을 살해한 것으로 보고 있습니다. 이를 합치면 그가 숨지게 한 사람은 9명입니다.",
-                    "발칸인사이트에 따르면 검찰은 현재까지 정치적·극단주의 활동의 증거를 찾지 못했다고 밝혔고, 동기는 불분명합니다. 내무장관은 처음 극우 이념에 끌렸을 가능성을 언급했다가 초기 가설이라고 물러섰습니다.",
-                    "용의자는 유효한 총기 면허로 민간용 소총을 사용했고, 일부 장관은 총기 규제 강화를 제안했습니다. 정부는 11월 8~9일을 국가 애도 기간으로 선포했습니다."
-                ],
-                "why": "폴란드 전후 최악 수준의 총기 난사로, 합법 소지 총기 관리와 면허자 심리 검증 체계가 정책 논쟁으로 떠올랐습니다. 동기와 총기 규제 법안의 향방이 다음 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Notes from Poland – Perpetrator of Kraków terrorist attack dies of injuries in hospital",
-                        "url": "https://notesfrompoland.com/2026/11/09/perpetrator-of-krakow-terrorist-attack-dies-of-injuries-in-hospital/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Notes from Poland – Polish government ministers suggest tighter gun controls after deadly terrorist shooting",
-                        "url": "https://notesfrompoland.com/2026/11/09/polish-government-ministers-suggest-tighter-gun-controls-after-deadly-terrorist-shooting/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Balkan Insight – Polish Mass Shooter Dies of Injuries; Motive Remains Unclear",
-                        "url": "https://balkaninsight.com/2026/11/09/polish-mass-shooter-dies-of-injuries-motive-remains-unclear/rd/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "라트비아, 안보리 의장국으로 우크라이나 긴급회의 주재…에스토니아 외무 “아부다비 최선은 휴전”",
-                "countries": [
-                    "라트비아",
-                    "에스토니아"
-                ],
-                "period": "2026-11-09",
-                "points": [
-                    "LSM에 따르면 라트비아는 11월 9일 우크라이나의 요청으로 소집된 유엔 안보리 긴급회의를 의장국으로서 주재했습니다. 덴마크·프랑스·그리스·영국이 소집을 지지했습니다.",
-                    "라트비아 외교부는 브라줴 외교장관이 민간인 공격 중단, 국제범죄 책임 규명, 즉각적이고 완전한 무조건 휴전을 요구할 계획이라고 밝혔습니다.",
-                    "ERR 헤드라인에 따르면 차흐나 에스토니아 외교장관은 아부다비 협상에서 가능한 최선의 결과는 휴전이라고 말했습니다(본문은 확인하지 못했습니다).",
-                    "ERR에 따르면 에스토니아 셀버 슈퍼마켓 냉장고가 사이버 공격으로 50도까지 올라갔고, 유럽 11개국에서 비슷한 사례가 보고됐습니다."
-                ],
-                "why": "발트 국가들이 아부다비 협상을 앞두고 유엔과 유럽 무대에서 휴전과 책임 규명을 강하게 요구하고 있으며, 사이버·하이브리드 위협도 일상 인프라로 번지고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "LSM – Latvia chairs emergency UN meeting on Ukraine",
-                        "url": "https://eng.lsm.lv/article/politics/diplomacy/09.11.2026-latvia-chairs-emergency-un-meeting-on-ukraine.a671081/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "ERR – FM on Abu Dhabi talks: Best possible outcome would be a ceasefire",
-                        "url": "https://news.err.ee/1610190274/estonian-foreign-minister-on-abu-dhabi-talks-best-possible-outcome-would-be-a-ceasefire",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "ERR – How is Estonia protecting itself against intensifying cyberthreats?",
-                        "url": "https://news.err.ee/1610190514/how-is-estonia-protecting-itself-against-intensifying-cyberthreats",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "도디크, 미국 방문 뒤 스르프스카 헌법 개정 시사…세르비아에서는 사회당 의석 상실",
-                "countries": [
-                    "보스니아 헤르체고비나",
-                    "세르비아"
-                ],
-                "period": "2026-11-08 ~ 11-09",
-                "points": [
-                    "N1(Hina)에 따르면 도디크 SNSD 대표는 11월 8일 플로리다 마러라고 행사에서 돌아와, 스르프스카 공화국 의회가 다음 주 구성되며 헌법 개정에 필요한 3분의 2 의석을 확보할 수 있다고 자신했습니다.",
-                    "도디크는 고위대표부의 역할이 트럼프 임기 남은 2년 동안 약화될 것으로 내다봤고, 10월 세르비아 총선에서 학생 명단이 부치치 진영을 꺾은 뒤에도 세르비아 새 지도부와 좋은 관계를 유지하겠다고 말했습니다.",
-                    "발칸인사이트 11월 9일 칼럼에 따르면 세르비아 사회당(SPS)이 처음으로 의회 의석을 잃었고 존속이 불투명합니다.",
-                    "BTA에 따르면 브라니슬라프 루지치 전 사회당 부대표가 새 정당 창당 청원을 시작했고, 세르비아 불가리아 소수민족위원회 선거에서는 자하리예프 명단이 앞선 것으로 잠정 집계됐습니다."
-                ],
-                "why": "세르비아는 총선 이후 정치 지형이 재편되고 있고, 보스니아에서는 스르프스카 지도부가 미국 정책 변화를 헌법 개정 시도에 활용하려는 움직임이 나타나고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "N1 – Dodik returns from US, claims popularity among Trump supporters and plans constitutional changes in Republika Srpska",
-                        "url": "https://n1info.ba/english/news/dodik-returns-from-us-claims-popularity-among-trump-supporters-and-plans-constitutional-changes-in-republika-srpska/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Balkan Insight – Bye-Bye Serbia's SPS, the Socialists Who Weren't",
-                        "url": "https://balkaninsight.com/2026/11/09/bye-bye-serbias-sps-the-socialists-who-werent/bi/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "European Western Balkans – Analysis: EU's divergent responses to political crises in Serbia and Georgia",
-                        "url": "https://europeanwesternbalkans.com/2026/11/09/analysis-eus-divergent-responses-to-political-crises-in-serbia-and-georgia-exposed-a-lack-of-strategic-consistency/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "EU, 불가리아·루마니아 흑해 해상안보 허브에 5,000만 유로…몬테네그로 협상 장 2개 추가 종료",
-                "countries": [
-                    "불가리아",
-                    "몬테네그로"
-                ],
-                "period": "2026-11-06 ~ 11-09",
-                "points": [
-                    "BTA에 따르면 폰 데어 라이엔 집행위원장은 11월 9일 부쿠레슈티에서 니쿠쇼르 단 루마니아 대통령을 만나 흑해 해상안보 허브에 5,000만 유로를 배정한다고 밝혔고, 절차를 앞당기겠다고 했습니다.",
-                    "허브는 바르나(불가리아)와 콘스탄차(루마니아)의 상호 보완 센터로 구성되며, 불가리아 쪽은 상황 인식, 핵심 인프라 보호, 사이버안보, 하이브리드 위협 대응에 중점을 둡니다.",
-                    "BTA는 프랑스 해운사가 흑해 운송에 추가 요금을 부과했고, 경쟁보호위원회가 카우플란트 불가리아에 7,600만 유로 과징금을 물렸다고 전했습니다.",
-                    "유럽웨스턴발칸스에 따르면 몬테네그로는 11월 6일 브뤼셀 정부간회의에서 상품 자유 이동과 식품안전·수의·식물위생 장을 잠정 종료해 33개 장 중 23개를 마쳤습니다."
-                ],
-                "why": "흑해 하이브리드 위협에 대한 EU의 지원이 예산으로 구체화됐고, 몬테네그로는 EU 가입 협상에서 앞서 나가고 있습니다.",
-                "korea": "흑해 항만 물류 비용 상승과 해상 안보 강화 움직임은 이 지역을 거치는 한국 기업의 물류에 영향을 줄 수 있습니다.",
-                "sources": [
-                    {
-                        "name": "BTA – EU to Allocate EUR 50 Mln for Black Sea Maritime Security Hub, EC President Says",
-                        "url": "https://www.bta.bg/en/news/balkans/1243247-eu-to-allocate-eur-50-mln-for-black-sea-maritime-security-hub-ec-presidents-say",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "European Western Balkans – Montenegro provisionally closes two more negotiating chapters",
-                        "url": "https://europeanwesternbalkans.com/2026/11/09/montenegro-provisionally-closes-two-more-negotiating-chapters/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "몰도바 “러시아 가스 구매 제로”…EU 연결 새 송전선 개통, 루마니아 흑해 안보 논의",
-                "countries": [
-                    "몰도바",
-                    "루마니아"
-                ],
-                "period": "2026-11-06 ~ 11-09",
-                "points": [
-                    "키이우인디펜던트에 따르면 산두 몰도바 대통령은 11월 8일 러시아산 가스를 구매하지 않는다고 밝히고 볼쿠네슈티-키시너우 구간 158km 송전선을 개통했습니다. 루마니아와 잇는 송전선 2개가 더 건설 중이라고 했습니다.",
-                    "몰도바는 그동안 러시아 소유의 트란스니스트리아 쿠추르간 발전소에 크게 의존해 왔고, 기사는 EU가 2027년 러시아산 가스를 전면 금지할 예정이라고 전했습니다.",
-                    "RRI에 따르면 11월 6~7일 부쿠레슈티에서 루마니아와 우크라이나가 흑해 안보와 소수민족 권리를 논의했고, 같은 시기 유럽 곳곳 항공편이 허위 폭탄 위협 표적이 됐다고 보도했습니다.",
-                    "RRI에 따르면 11월 9일 부쿠레슈티에서 룩사나 민주 EU 집행위 부위원장이 오프레아 국방장관을 만나 국방·안보를 논의했습니다."
-                ],
-                "why": "몰도바가 러시아 에너지 의존을 끊는 과정이 실제 인프라로 이어지고 있으며, 루마니아는 흑해 안보 협력의 거점 역할을 키우고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Moldova 'buys zero Russian gas,' launches new power line to EU",
-                        "url": "https://kyivindependent.com/moldova-buys-zero-russian-gas-launches-new-power-line-to-eu/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – Romania-Ukraine talks in Bucharest",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/romania-ukraine-talks-in-bucharest-id1080440.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – Talks on defence and security in Europe",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/talks-on-defence-and-security-in-europe-id1081444.html",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "크라쿠프 중앙광장 총격으로 6명 사망, 용의자 가족 3명도 숨진 채 발견, 총기 규제 강화 논의(11/7~9, 노츠프롬폴란드).",
-            "체코": "정부가 2027년 1월부터 실업급여 축소를 추진, 러시아 하키 선수의 세계선수권 출전을 막으려는 법적 수단 검토(11/9, Expats.cz).",
-            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 이번에 조회한 매체에서 슬로바키아 기사는 찾지 못했음.",
-            "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 텔렉스 영문판은 이번 조회에서 접속이 막혔음(403).",
-            "에스토니아": "셀버 슈퍼마켓 냉장고가 사이버 공격으로 50도까지 올랐고 유럽 11개국에서 유사 사례 보고, 3분기 수출 6% 증가(11/9, ERR).",
-            "라트비아": "안보리 의장국으로 우크라이나 긴급회의 주재(11/9), 동부 관광업이 드론 경보 여파로 타격(LSM).",
-            "리투아니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 노동법 개정 내용 정리 기사 게재(11/7, LRT).",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속 오류(403)로 읽지 못했음.",
-            "크로아티아": "부치치 이후 세르비아와의 관계 변화 가능성을 다룬 기사와 크로아티아인의 관심을 조사한 연구 보도(11/9, Total Croatia News).",
-            "세르비아": "사회당(SPS)이 처음으로 의회 의석을 잃어 존속이 불투명하다는 분석, 루지치 전 부대표가 새 정당 창당 청원 시작(11/9, 발칸인사이트·BTA).",
-            "보스니아 헤르체고비나": "도디크가 미국 방문 뒤 스르프스카 헌법 개정을 시사(11/8), 사라예보 대기질이 세계 최악 수준으로 거론, 모스타르 옛 다리 파괴 33주년 추모(11/9, N1).",
-            "몬테네그로": "11월 6일 협상 장 2개를 잠정 종료해 33개 중 23개 완료, 대테러 당국이 2022년 이후 해외 전투 참여 자국민 14명을 등록했다고 발표(11/9).",
-            "코소보": "2026년 유럽위원회 코소보 보고서 분석 기사 게재, 노보브르도 요새가 유네스코 복원 문제로 폐쇄 상태라는 보도(11/9, EWB·발칸인사이트).",
-            "알바니아": "2026년 유럽위원회 알바니아 보고서를 다룬 분석 기사에서 시위·충돌 현실과 개혁 과제를 대비(11/9, EWB).",
-            "북마케도니아": "코차니 법원이 불가리아인 이바 미하일로바의 영상 출석 요청을 기각, 불가리아 의원들이 재판 방청(11/9, BTA).",
-            "불가리아": "EU가 불가리아·루마니아 흑해 해상안보 허브에 5,000만 유로 배정, 카우플란트에 7,600만 유로 과징금(11/9, BTA).",
-            "우크라이나": "11월 10~11일 아부다비 3자 협상을 앞두고 대표단 출발, 12개 주에서 정전, EU의 2027년 450억 유로 지원 계획(11/9, Kyiv Independent).",
-            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 이번에 조회한 매체에서 벨라루스 기사는 찾지 못했음.",
-            "몰도바": "산두 대통령이 러시아 가스 구매 중단을 발표하고 EU 연결 158km 송전선 개통(11/8, Kyiv Independent).",
-            "루마니아": "부쿠레슈티에서 폰 데어 라이엔이 흑해 안보 허브 지원을 발표, EU 집행위 부위원장이 국방장관과 회담(11/9, RRI·BTA)."
-        },
-        "note": "작성 기준: 2026-11-10 저녁(한국시간). Kyiv Independent, Radio Romania International, LSM, LRT, ERR, Notes from Poland, Balkan Insight, BTA, European Western Balkans, Expats.cz, Total Croatia News, N1, KOTRA 해외시장뉴스 첫 화면을 확인했고 크라쿠프 총격·아부다비 협상·몰도바·발트·도디크 관련 기사는 본문을 열어 확인했습니다. Sloveniatimes와 Telex는 접속 오류(403)로 읽지 못했고 한국 언론은 조회하지 않았습니다. 크라쿠프 총격 날짜는 발칸인사이트가 11월 8일, 노츠프롬폴란드가 11월 7일(토)로 달라 요일 기준으로 11월 7일로 적었고 부상자 수도 매체별로 15~16명으로 다릅니다. ERR 에스토니아 외무장관 기사는 제목만 확인했습니다. 발칸인사이트 월요일 브리핑은 유료라 본문을 읽지 못했고, N1 일부와 BTA 일부는 제목·요약 기준입니다. 아부다비 협상 결과는 아직 나오지 않았습니다. 슬로바키아·헝가리·리투아니아·슬로베니아·벨라루스는 새 주요 보도가 확인되지 않았습니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];
