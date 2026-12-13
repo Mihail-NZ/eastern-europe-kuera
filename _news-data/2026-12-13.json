@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-13",
+  "home": [3, 0, 1],
+  "overview": "12월 12일 베오그라드 인근 바리치 프르바 이스크라 방산 공장 폭발의 피해가 최소 11명 사망, 1,700명 이상 부상으로 늘었고 체코·헝가리·오스트리아 등이 의료·구조 지원을 제안했습니다. 트럼프 대통령은 12월 12일 마이애미에서 푸틴이 젤렌스키보다 평화 합의를 더 원한다고 말했고, 키이우인디펜던트는 모스크바가 즉각 휴전을 계속 거부하고 있다고 전했습니다. 체코에서는 내무부 정보시스템 사이버 공격으로 이민 업무가 중단돼 프라하에 임시 창구를 여는 한편, 산업장관이 밝힌 현대차 노쇼비체 공장 약 210억 코루나 투자 계획을 체코 언론이 이어 보도했습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "트럼프 ‘푸틴이 젤렌스키보다 합의 원한다’…모스크바는 즉각 휴전 거부 지속, 푸틴은 G20에 화상 참석",
+      "countries": ["우크라이나"],
+      "period": "2026-12-12 ~ 12-13",
+      "points": [
+        "키이우인디펜던트에 따르면 트럼프 대통령은 12월 12일 마이애미에서 기자들에게 푸틴이 젤렌스키보다 평화 합의를 더 원한다고 말했습니다. 기사는 우크라이나가 현재 전선 기준의 즉각 휴전 수용 의사를 여러 차례 밝힌 반면 모스크바는 이를 계속 거부하며 돈바스 일부 양도를 요구하고 있다고 전했습니다.",
+        "같은 기사에 따르면 12월 11일 젤렌스키는 트럼프에게 우크라이나 방문을 초청했고, 트럼프는 평화가 오면 가겠다고 답했습니다. 기사는 트럼프의 미국 지원액 발언이 독립 팩트체커 집계(2022년 1월~2025년 6월 약 1,340억 달러)와 다르다고 지적했습니다.",
+        "푸틴은 12월 13일 시작되는 G20 정상회의에 화상으로 참석할 예정이며 우크라이나는 초청되지 않았다고 키이우인디펜던트가 전했습니다.",
+        "우크라이나 곳곳에서 러시아의 에너지 시설 공격으로 광범위한 정전이 이어지고 있고, 러시아는 밤사이 드론 105대를 발사해 지난 하루 2명이 숨지고 23명이 다쳤다고 키이우인디펜던트가 보도했습니다."
+      ],
+      "why": "전날 발표된 연말연시 휴전과 포로 교환 구상이 실제로 이행될지, 러시아가 즉각 휴전을 계속 거부하는 상황에서 협상이 어디로 가는지가 쟁점입니다. 휴전 이행 여부와 포로 교환 시점은 아직 확인되지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire", "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/", "lang": "EN" },
+        { "name": "Kyiv Independent – Putin to join G20 summit virtually as Ukraine remains excluded", "url": "https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/", "lang": "EN" },
+        { "name": "Kyiv Independent – Ukraine faces widespread power outages as Russia continues targeting energy infrastructure", "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "체코 내무부 사이버 공격으로 이민 업무 중단…프라하 임시 창구 12월 14일 개소, 현대차 노쇼비체 210억 코루나 투자 계획 보도 이어져",
+      "countries": ["체코"],
+      "period": "2026-12-10 ~ 12-13",
+      "points": [
+        "Expats.cz에 따르면 12월 10일(목) 내무부 정보시스템이 사이버 공격을 받아 내무부 사무소의 이민 관련 업무가 중단됐습니다. 12월 12일 기자회견에서 이민·망명 담당 부서장은 프라하에 긴급 창구를 열어 출국 관련 업무와 서류 발급 등 시급한 사안을 우선 처리하겠다고 밝혔습니다.",
+        "창구는 12월 14일(월) 문을 열고 다른 지역 사무소의 대체 서비스는 그다음 주부터 계획돼 있으나 재개 날짜는 공개되지 않았습니다. 외국 경찰 업무, 망명·구금 시설, 국경 통제는 정상 운영 중이며 인구등록부와 신분증·여권 발급 시스템 등 일부는 복구됐습니다.",
+        "체코 매체 보도에 따르면 하블리첵 산업통상부 장관이 현대차의 노쇼비체 공장에 2027~2030년 약 210억 코루나를 투자할 계획이라고 밝혔습니다. 현대차 체코 법인 대변인은 정부와 본사 간 신규 모델 생산 관련 협의가 진행 중이라고만 말했다고 체스케노비니가 전했습니다.",
+        "체코는 EU 탄소시장 협상이 합의 없이 끝난 가운데 산업 지원을 더 요구하고 있다고 Expats.cz가 전했습니다(헤드라인 수준). 체코는 세르비아 폭발 부상자를 프라하 인근 비노흐라디 화상치료센터에서 치료하겠다는 지원도 제안했습니다(Total Croatia News)."
+      ],
+      "why": "외국인 체류 행정이 사이버 공격으로 지연되면서 체코 거주 외국인의 체류·서류 절차에 영향이 생겼습니다. 공격 주체와 완전 복구 시점은 아직 밝혀지지 않았고, 현대차 투자는 회사의 공식 확정 발표가 아직 확인되지 않았습니다.",
+      "korea": "체코 거주 한국 교민은 체류증·비자 등 이민 관련 서류 처리가 지연될 수 있어 프라하 임시 창구와 외국인 정보포털 안내를 확인할 필요가 있습니다. 현대차 노쇼비체 투자는 체코 정부와 체코 언론 보도 기준이며 현대차 공식 확정이나 한국 매체 보도는 찾지 못했습니다. 체코 매체에 따르면 한국 두코바니 원전 이행점검 협의체는 12월 10일 서울에서 4차 회의를 열고 2027년 4월 건설허가 신청 일정을 확인했습니다(코리아센터).",
+      "sources": [
+        { "name": "Expats.cz – Czechia plans emergency immigration desk in Prague after cyberattack", "url": "https://www.expats.cz/czech-news/article/czechia-plans-emergency-immigration-desk-in-prague-after-cyberattack", "lang": "EN" },
+        { "name": "Forbes.cz – Hyundai naleje do Nošovic téměř 21 miliard korun", "url": "https://forbes.cz/historicka-investice-v-cesku-hyundai-naleje-do-nosovic-temer-21-miliard-korun/", "lang": "EN" },
+        { "name": "České noviny – Hyundai Nošovice 투자 보도", "url": "https://www.ceskenoviny.cz/zpravy/2914060", "lang": "EN" },
+        { "name": "코리아센터 – 서울서 4차 두코바니 이행점검 협의체…양국 산업장관 면담·공동선언", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452416", "lang": "KR" },
+        { "name": "Total Croatia News – Serbia Declines Croatia's Offer of Aid Following Deadly Factory Explosions", "url": "https://total-croatia-news.com/news/croatia-serbia-explosions/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "에스토니아 러시아 국경 폐쇄 여파…정부 130만 유로 지원 계획, 총선 앞두고 에스토니아 200 불출마",
+      "countries": ["에스토니아"],
+      "period": "2026-12-11 ~ 12-13",
+      "points": [
+        "ERR 첫 화면에 따르면 에스토니아가 러시아와의 육상 국경을 닫은 뒤 나르바 주민과 세토마 지역 기업이 어려움을 겪고 있고, 정부는 130만 유로 규모의 지원을 계획하고 있습니다(헤드라인 수준).",
+        "ERR는 에스토니아 200이 3월 의회(리기코구) 선거에 출마하지 않기로 했고 다른 정당들이 2027년 선거 구호를 내놓기 시작했다고 전했습니다(헤드라인 수준).",
+        "에스토니아가 우크라이나를 위한 대피시설 건설 국제 연합에 합류했고, 외국 요원(FSB) 협력자가 징역 8년을 선고받았으며, 음식점 업계가 30곳 이상 폐업하며 위기라고 ERR가 보도했습니다(헤드라인 수준).",
+        "라트비아 LSM은 라트비아 일부 지역에 강설 황색 경보가 내렸다고 전했습니다."
+      ],
+      "why": "국경 폐쇄의 지역 경제 영향에 대한 정부 대응과 3월 총선 구도가 함께 움직이고 있습니다. 지원금의 구체 대상과 시행 시기는 이번에 확인하지 못했습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "ERR News 첫 화면", "url": "https://news.err.ee/", "lang": "EN" },
+        { "name": "LRT – Lithuania sees no change in border crossings after Estonia closes Russian border, PM says", "url": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says", "lang": "EN" },
+        { "name": "LSM – Yellow warning for snowfall in parts of Latvia", "url": "https://eng.lsm.lv/article/weather/weather/12.12.2026-yellow-warning-for-snowfall-in-parts-of-latvia.a675887/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "베오그라드 인근 프르바 이스크라 폭발 피해 확대: 최소 11명 사망·1,700명 이상 부상, 국방장관 파괴 공작 가능성 배제 안 해",
+      "countries": ["세르비아"],
+      "period": "2026-12-12 ~ 12-13",
+      "points": [
+        "키이우인디펜던트(12월 12일 오후 갱신)에 따르면 세르비아 국영 RTS 기준 사망자는 11명, 부상자는 1,772명 이상입니다. 사고는 12월 12일 새벽 3시 30분경 바리치의 프르바 이스크라 방산 공장에서 일어났고 연쇄 폭발과 대형 화재가 이어졌습니다. Total Croatia News는 사망자에 오브레노바츠 소방관이 포함됐다고 전했습니다.",
+        "가시치 국방장관은 파괴 공작 가능성을 배제하지 않고 모든 정황을 조사하겠다고 밝혔습니다. 정확한 원인은 아직 확인되지 않았습니다. 베오그라드 당국은 수돗물을 마시지 말라고 권고했고, 오브레노바츠에는 비상사태가 선포되고 바리치 주민 대피가 완료됐습니다.",
+        "폰 데어 라이엔 EU 집행위원장과 칼라스 EU 외교안보 고위대표가 지원 의사를 밝히고 EU 민방위 체계를 통한 지원을 제안했습니다. 체코는 구조대와 화상 치료를, 오스트리아는 병상을 제공했고(빈에서 중상자 2명 치료) 헝가리·그리스·북마케도니아 등도 지원 의사를 밝혔습니다. 크로아티아의 지원 제안에는 세르비아가 현재로서는 추가 지원이 필요 없다고 답했다고 Index를 인용한 Total Croatia News가 전했습니다.",
+        "같은 날 크라구예바츠 자스타바 테르보 방산공장에서도 도장 공정 화재가 있었으나 부상자는 보고되지 않았습니다. 스르프스카공화국은 이틀간 추모 기간을 선포했습니다(N1)."
+      ],
+      "why": "세르비아 방산 시설에서 근래 드문 규모의 인명 피해가 났습니다. 원인(사고·파괴 공작), 최종 사망자 수와 수질·환경 영향은 아직 나오지 않았고 수치는 보도마다 달라 바뀔 수 있습니다.",
+      "korea": "세르비아 거주 한국 교민·기업의 피해 여부는 이번 조사에서 확인되지 않았습니다. 베오그라드 지역 체류자는 당국의 수돗물 사용 안내를 확인할 필요가 있습니다.",
+      "sources": [
+        { "name": "Kyiv Independent – Massive blasts rock Serbia's Belgrade in nearby defense factory explosion", "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/", "lang": "EN" },
+        { "name": "Balkan Insight – Huge Blasts at Serbian Explosives Factory Cause Deaths, Injuries", "url": "https://balkaninsight.com/2026/12/12/huge-blasts-at-serbian-explosives-factory-cause-deaths-injuries/bi/", "lang": "EN" },
+        { "name": "Total Croatia News – Serbia Declines Croatia's Offer of Aid Following Deadly Factory Explosions", "url": "https://total-croatia-news.com/news/croatia-serbia-explosions/", "lang": "EN" },
+        { "name": "N1 – Seven killed in Prva Iskra factory explosion as police search Baric for unexploded ordnance", "url": "https://n1info.ba/english/news/seven-killed-in-prva-iskra-factory-explosion-as-police-search-baric-for-unexploded-ordnance/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "북마케도니아-불가리아, 교통사고 재판 중 불가리아로 도주한 여성 놓고 새 마찰…EU 확대 연말 시험대",
+      "countries": ["북마케도니아", "불가리아"],
+      "period": "2026-12-10 ~ 12-11",
+      "points": [
+        "Balkan Insight에 따르면 북마케도니아의 한 여성이 치명적 교통사고 재판 중 불가리아로 도주해 양국 관계에 새 마찰이 생겼고, 불가리아 보안기관의 역할을 둘러싼 의문이 제기됐습니다(12월 11일, 헤드라인 수준).",
+        "European Western Balkans는 12월 10일 EU가 15년 만에 처음으로 후보국과의 가입협상을 성공적으로 마무리하지 못할 위험이 있다는 분석을 실었습니다(헤드라인 수준).",
+        "Balkan Insight는 회원국이 가입 협상을 역사 문제로 이웃을 압박하는 데 쓰지 못하도록 EU에 안전장치가 필요하다는 기고도 실었습니다.",
+        "이번 조사에서 BTA는 접근이 막혀 불가리아 현지 보도는 확인하지 못했습니다."
+      ],
+      "why": "북마케도니아의 EU 가입 경로는 불가리아와의 양자 문제에 묶여 있어 이런 마찰이 협상에 영향을 줄 수 있습니다. 두 나라 정부의 공식 반응은 이번에 확인하지 못했습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Car Crash Fugitive Sparks Fresh North Macedonia-Bulgaria Friction", "url": "https://balkaninsight.com/2026/12/11/car-crash-fugitive-sparks-fresh-north-macedonia-bulgaria-friction/bi/", "lang": "EN" },
+        { "name": "European Western Balkans – EU enlargement faces a crucial year-end test", "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/", "lang": "EN" },
+        { "name": "Balkan Insight – Balkan Bilateral Battles Risk Gridlocking EU Enlargement Process", "url": "https://balkaninsight.com/2026/12/11/balkan-bilateral-battles-risk-gridlocking-eu-enlargement-process/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "우크라이나 전국 정전 이어져…자체 핵연료 생산공장 설계 착수, 헤르손 공격 최대 30% 증가",
+      "countries": ["우크라이나"],
+      "period": "2026-12-12 ~ 12-13",
+      "points": [
+        "키이우인디펜던트에 따르면 러시아의 에너지 시설 공격과 잦은 공습 경보로 우크라이나 곳곳의 정전 복구가 지연되고 있습니다.",
+        "우크라이나가 자국 우라늄 자원을 활용하고 캐나다 카메코와 협력해 핵연료 생산 공장 설계를 시작했다고 키이우인디펜던트가 전했습니다(헤드라인 수준).",
+        "젤렌스키 대통령은 올레시키 인도적 휴전 이후 러시아군의 헤르손 공격이 최대 30% 늘었다며 휴전 감시 장치가 없다는 점을 지적했다고 보도됐습니다.",
+        "우크라이나 참모본부는 일주일간 러시아 드론 8,000대 이상을 격추·무력화했다고 밝혔습니다."
+      ],
+      "why": "겨울철 에너지망 공격과 휴전 이행 감시 부재가 맞물려 민간 피해 위험이 커지고 있습니다. 정전 규모와 복구 시점의 구체 수치는 이번에 확인하지 못했습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Ukraine faces widespread power outages as Russia continues targeting energy infrastructure", "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/", "lang": "EN" },
+        { "name": "Kyiv Independent – Ukraine begins designing its own nuclear fuel production plant", "url": "https://kyivindependent.com/ukraine-begins-designing-its-own-nuclear-fuel-production-plant/", "lang": "EN" },
+        { "name": "Kyiv Independent – Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says", "url": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "12/12 베를린에 세울 폴란드 2차 대전 희생자 추모비 디자인 선정(Notes from Poland). 12/11 야간 주류 판매·주류 광고 금지 입법, 향후 G20 4회 초청 확보. 한-폴란드는 12/8 군수지원 MOU 체결(코리아타임스, 전일 확인).",
+    "체코": "내무부 사이버 공격으로 이민 업무 중단, 프라하 임시 창구 12/14 개소, EU 탄소시장 협상 불발(Expats.cz). 세르비아 폭발 부상자 치료·구조대 지원 제안.",
+    "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 배경: 전일 BIRN 요약에 따르면 슬로바키아가 EU 22차 제재 패키지를 지연시켰습니다.",
+    "헝가리": "세르비아 폭발에 민방위 인력과 HUNOR 구조팀 지원 제안(Total Croatia News). 배경: 12/9 중앙은행 자금 실종 사건 용의자 모스크바 체포(Telex).",
+    "에스토니아": "러시아 국경 폐쇄 여파로 정부 130만 유로 지원 계획, 에스토니아 200 3월 총선 불출마, 우크라이나 대피시설 연합 합류(ERR).",
+    "라트비아": "일부 지역 강설 황색 경보, 라트비아 주민 약 3분의 1이 돌봄 제공자라는 기사(LSM 12/12).",
+    "리투아니아": "12/11 에스토니아 국경 폐쇄 뒤에도 리투아니아 국경 통과 변화 없다는 총리 발언, 올겨울 첫 대설, 카우나스 공사장 불발 공중폭탄 발견(LRT).",
+    "슬로베니아": "Sloveniatimes 접근이 막혀 확인하지 못했습니다. 배경: BIRN은 슬로베니아 등의 수력발전 하천 보호 기준이 제대로 지켜지지 않는다는 조사를 12/11 보도했습니다.",
+    "크로아티아": "세르비아 폭발 지원을 제안했으나 세르비아가 현재 불필요하다고 답함, 스플리트-자그레브 일일 열차 신설, 몬테네그로 EU 협상 차단 방침 재확인(Total Croatia News).",
+    "세르비아": "12/12 바리치 프르바 이스크라 방산 공장 폭발로 최소 11명 사망·1,700명 이상 부상, 국방장관은 파괴 공작 가능성 배제하지 않음.",
+    "보스니아 헤르체고비나": "스르프스카공화국이 바리치 참사로 이틀 추모 기간 선포, 지원 의사 표명, 사라예보주 총리 지명자 카피지치 임명은 월요일 예정(N1 12/11~12).",
+    "몬테네그로": "최근 48시간 내 신규 주요 보도는 확인되지 않음. 배경: 크로아티아의 국경 문제 연계 협상 차단 방침과 프랑스의 15년 거부권 제한 추진(EWB 12/11).",
+    "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 검색에서 새 정부 구성 위임 관련 날짜 미상 보도만 확인됐습니다.",
+    "알바니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경: 반정부 시위 속 경찰의 과도한 물리력 사용 지적(BIRN 12/10).",
+    "북마케도니아": "교통사고 재판 중 불가리아로 도주한 여성을 둘러싼 불가리아와의 새 마찰(BIRN 12/11), 세르비아 폭발 유가족에 애도·지원 의사 표명.",
+    "불가리아": "BTA 접근이 막혀 직접 확인하지 못했습니다. RRI는 12/11 아시아-유럽 교통회랑 연결성 정상회의 준비와 취약 아동 문제를 다뤘습니다(헤드라인 수준).",
+    "우크라이나": "트럼프의 푸틴 발언과 모스크바의 즉각 휴전 거부, 광범위한 정전, 핵연료 공장 설계 착수, 밤사이 드론 105대(키이우인디펜던트 12/12~13).",
+    "벨라루스": "최근 48시간 내 신규 주요 보도 확인되지 않음. 배경: 전일 벨라루스 국가보안위원장이 포로 교환이 벨라루스에서 진행되며 다음 주 계획이라고 밝혔습니다.",
+    "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 배경: EU 가입 경로가 회원국 양자 불만으로 지연된다는 전일 보도.",
+    "루마니아": "12/11~12 RRI 일일 뉴스 요약 외 신규 주요 사안은 확인하지 못했습니다. 배경: 12/11 공공부채 6년간 약 3배 보도, 크라이오바 대학교팀 유럽 봄 대회 진출(RRI)."
+  },
+  "note": "작성 기준: 2026-12-13 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, RRI, LSM, LRT, ERR, European Western Balkans, Expats.cz, Telex English, Total Croatia News, N1 첫 화면을 확인했고 BTA와 Sloveniatimes는 403으로 읽지 못했습니다(Telex 영문판은 12/10 기사까지만 노출). 트럼프 발언·베오그라드 폭발(키이우인디펜던트)·체코 사이버 공격(Expats.cz)·크로아티아 지원 제안(Total Croatia News) 기사는 본문을 열어 확인했고 나머지는 대부분 헤드라인 수준입니다. 전일(12/12) 브리핑은 푸틴이 두 차례 휴전에 동의했다는 트럼프 발표를 전했으나, 12/13 키이우인디펜던트는 모스크바가 즉각 휴전을 계속 거부하고 있다고 전해 러시아 측 입장은 엇갈립니다. 베오그라드 폭발 수치는 전일 초기 보도(600~700명 부상)에서 갱신됐으며 보도 간 차이가 있습니다. 한국 관련 검색 결과: 현대차 노쇼비체 약 210억 코루나 투자 계획은 체코 장관 발표와 체코 언론으로만 확인했고 현대차 공식 확정과 한국 매체 보도는 찾지 못했습니다(검색에서 투싼 5세대의 노쇼비체 양산 시작이 12월 15일이라는 체코 매체 요약이 있었으나 본문은 확인하지 못했습니다). 12/10 서울 두코바니 이행점검 협의체는 코리아센터 보도로 확인했습니다. 폴란드 방산·루마니아 한화·헝가리 배터리·우크라이나 재건·북한군은 12/12~13 새 소식을 찾지 못했습니다. 아직 결과가 나오지 않은 사안: 연말연시 휴전 이행과 포로 교환, EU 외교장관 22차 제재 표결(12/14), 베오그라드 폭발 원인과 최종 피해, 체코 이민 업무 완전 복구."
+}
