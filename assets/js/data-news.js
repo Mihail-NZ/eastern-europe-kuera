@@ -1,6 +1,229 @@
 /* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */
 window.NEWS_DATA=[
     {
+        "date": "2026-12-14",
+        "home": [
+            3,
+            0,
+            2
+        ],
+        "overview": "세르비아 바리치 방산 공장 폭발 사망자가 14명으로 늘었고 대기 중 포름알데히드 농도가 기준을 넘어 주민에게 실내 대기 권고가 나왔습니다. 12월 14일 마이애미 G20 정상회의에는 푸틴이 화상으로, 라브로프가 직접 참석하고 우크라이나는 초청받지 못했으며, 폴란드는 우크라이나 상공 러시아 미사일 요격을 동맹에 공식 호소했습니다. 에스토니아에서는 미할 총리가 2027년 총선 총리 후보에서 물러나고 파에트 유럽의회 의원이 개혁당 후보가 됐습니다. 한국 관련으로는 최근 48시간 안의 새 사건을 찾지 못했습니다.",
+        "stories": [
+            {
+                "region": "top",
+                "title": "마이애미 G20 개막…푸틴 화상 연설·라브로프 참석, 젤렌스키는 초청 제외, 유럽 지도자들 비판",
+                "countries": [
+                    "우크라이나"
+                ],
+                "period": "2026-12-13 ~ 12-14",
+                "points": [
+                    "키이우인디펜던트에 따르면 G20 정상회의는 마이애미에서 12월 14일을 포함한 이틀 일정으로 열리며, 푸틴은 경제 분야 세션에 화상으로 연설합니다. 러시아 대표단은 라브로프 외무장관과 드미트리예프 대통령 경제 협상 담당이 직접 참석하고 우크라이나는 초청되지 않았습니다.",
+                    "트럼프 대통령은 12월 13일 각국 정상이 푸틴 연설 때 존중하는 태도를 보일 것이라고 말했습니다. 영국 총리는 연설 자리에 남아 러시아의 침공을 규탄하고 즉각 휴전을 요구하겠다고 밝혔고, 폰 데어 라이엔 EU 집행위원장은 보이콧하지 않겠다고 했습니다.",
+                    "젤렌스키는 러시아의 공격이 이어지는 가운데 트럼프가 러시아를 G20에 환영한다고 비판했고, 마크롱과 칼라스 EU 외교안보 고위대표는 젤렌스키를 초청했어야 한다고 말했습니다.",
+                    "영국은 12월 14일 러시아 연방보안국(FSB)과 연계된 사이버 부대를 6월 영국 에너지 부문 공격을 이유로 제재했다고 키이우인디펜던트가 전했습니다. 우크라이나 참모본부는 러시아 인명 손실 누계를 1,686,822명으로 발표했는데, 이는 우크라이나 측 주장입니다."
+                ],
+                "why": "러시아가 G20 무대에서 외교적 위상을 회복하려는 가운데 우크라이나 없이 열리는 회의에서 휴전·평화 논의가 어떤 신호를 낼지가 쟁점입니다. 푸틴 연설 내용과 회의 결과는 아직 나오지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Trump expects respectful treatment of Putin during G20 call-in",
+                        "url": "https://kyivindependent.com/trump-expects-respectful-treatment-of-putin-during-g20-call-in/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
+                        "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – UK sanctions Russian FSB-linked cyber unit over attacks on its energy sector",
+                        "url": "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "v4",
+                "title": "폴란드, 우크라이나 상공 러시아 미사일·드론 요격 동맹에 호소…체코 여론은 바비시 정부 1년에 낮은 점수",
+                "countries": [
+                    "폴란드",
+                    "체코"
+                ],
+                "period": "2026-12-12 ~ 12-14",
+                "points": [
+                    "키이우인디펜던트에 따르면 시코르스키 폴란드 외무장관은 12월 12일 TVN24에서 러시아 미사일과 드론이 폴란드에 들어오기 전에 우크라이나 상공에서 격추하자는 제안을 지지해 달라고 유럽 동맹에 호소했고, 이를 자위권의 범위라고 말했습니다.",
+                    "같은 기사에 따르면 NATO 사무총장 뤼터는 12월 1일 이에 대한 합의가 없다고 했고, 미국 국무장관 루비오는 요격에 키이우와의 조율이 필요하겠지만 미사일을 맞은 나라는 격추할 권리가 있다고 말했습니다. 크렘린 대변인 페스코프는 12월 3일 폴란드가 격추하면 같은 방식으로 대응하겠다고 경고했습니다.",
+                    "11월 20일 러시아 미사일 3발이 폴란드 동부를 타격했고, 폴란드 당국은 2027년 초까지 동부 국경에 비행금지 구역을 설정할 계획이라고 기사는 전했습니다.",
+                    "체코에서는 Expats.cz 헤드라인 기준으로 여론조사에서 국민이 바비시 정부의 첫 1년에 낮은 평가를 줬고, 최근 조사에서 STAN이 ANO와의 격차를 4.5%포인트로 좁혔습니다(헤드라인 수준)."
+                ],
+                "why": "폴란드가 동맹의 공식 입장 변화를 요구하면서 NATO 내 요격 논쟁이 다시 부각됐습니다. 동맹 합의나 러시아의 실제 대응은 아직 확인되지 않았습니다.",
+                "korea": "최근 48시간 내 한국 관련 신규 사건은 찾지 못했습니다. 참고로 12월 8일 한국과 폴란드가 상호 군수지원 MOU를 체결했고(코리아타임스), 12월 10일 서울에서 열린 4차 두코바니 이행점검 협의체에서 2027년 4월 건설허가 신청 일정을 확인했다는 보도가 있습니다(코리아센터).",
+                "sources": [
+                    {
+                        "name": "Kyiv Independent – Before someone dies: Poland presses NATO to intercept Russian missiles, drones over Ukraine",
+                        "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Expats.cz – Czech public gives Babiš government low marks for its first year in office",
+                        "url": "https://www.expats.cz/czech-news/article/czech-public-gives-babis-government-low-marks-for-its-first-year-in-office",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "The Korea Times – Korea, Poland sign MOU on mutual military logistics support",
+                        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261208/korea-poland-sign-mou-on-mutual-military-logistics-support",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "코리아센터 – 서울서 4차 두코바니 이행점검 협의체",
+                        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452416",
+                        "lang": "KR"
+                    }
+                ]
+            },
+            {
+                "region": "baltic",
+                "title": "에스토니아 미할 총리, 2027년 총선 개혁당 총리 후보 사퇴…우르마스 파에트 후보로",
+                "countries": [
+                    "에스토니아"
+                ],
+                "period": "2026-12-14",
+                "points": [
+                    "ERR에 따르면 개혁당 대표인 크리스텐 미할 총리가 12월 14일 월요일 당 이사회에서 자신은 다음 정부를 구성할 총리 후보가 되지 않겠다고 밝혔습니다. 후보는 유럽의회 의원 우르마스 파에트입니다.",
+                    "미할은 솔직하게 말하는 것이 논리적이라고 설명했고, 개혁당 지지율이 최근 몇 달 12%까지 떨어진 점이 배경으로 보도됐습니다. 미할은 탈린 하베르스티·푸하이탈린·크리스티네 선거구에서 출마합니다.",
+                    "미할은 유권자가 파에트와 중도당 대표 미히일 켈마르트 가운데 선택하게 될 것이라고 말했고, 사회민주당은 요나탄 프세비오프 전 외교부 사무총장을 총리 후보로 정했습니다. 에스토니아 200은 지지율이 수개월간 5% 문턱 아래여서 이번 선거에 출마하지 않습니다.",
+                    "총선(리기코구)은 2027년 3월로 예정돼 있습니다."
+                ],
+                "why": "집권 여당이 낮은 지지율 속에서 총리 후보를 교체하며 선거 구도가 개혁당-중도당-사민당으로 재편됐습니다. 이번 결정이 지지율을 얼마나 바꿀지는 아직 확인되지 않았습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "ERR – Kristen Michal will not be Reform's prime minister candidate in 2027 election",
+                        "url": "https://news.err.ee/1610223775/kristen-michal-will-not-be-reform-s-prime-minister-candidate-in-2027-election",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "LRT – Lithuanian PM questions rush to buy Palantir military AI system",
+                        "url": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "wbalkan",
+                "title": "바리치 프르바 이스크라 폭발 사망 14명으로 증가…포름알데히드 기준 초과, 3일 국가 추모",
+                "countries": [
+                    "세르비아"
+                ],
+                "period": "2026-12-13 ~ 12-14",
+                "points": [
+                    "Balkan Insight에 따르면 세르비아 과도 내무장관 다치치는 12월 13일 저녁 사망자가 14명으로 늘었다고 밝혔고, 수색구조대는 무너진 건물을 계속 수색 중입니다. 의료기관에서 진찰받은 사람은 1,727명입니다. 추모 기간은 화요일까지입니다.",
+                    "베오그라드 공중보건원은 믈로도인 지역의 24시간 포름알데히드 농도가 121.1㎍/㎥로 허용 기준 100을 넘었다며 수치가 정상화될 때까지 창문을 닫고 실내에 머물라고 권고했습니다. 화재는 아직 완전히 진화되지 않았고 바리치 일대는 산발적 폭발로 위험하다고 당국이 경고했습니다.",
+                    "대통령 권한대행 추피치 의회의장은 EU 민방위 체제 가동을 논의하기 시작했다고 말했고, 코스타 유럽이사회 의장은 EU와 유럽 국가들이 지원을 제안했다고 밝혔습니다. 바리치에서 대피한 141명이 베오그라드 박람회장에 수용됐습니다.",
+                    "원인은 아직 발표되지 않았습니다. 가시치 국방장관은 파괴 공작 가능성을 배제하지 않는다고 말했습니다(RRI). 스르프스카공화국은 바리치의 학교와 보건소 재건 비용과 주택 컨테이너 65개 지원을 제안했다고 N1이 전했습니다."
+                ],
+                "why": "인명 피해가 계속 늘고 대기 오염이 보고되면서 사고 대응과 책임 규명이 세르비아 정치 전환기의 시험대가 되고 있습니다. 원인, 최종 사망자 수, 환경 영향은 아직 확인되지 않았습니다.",
+                "korea": "세르비아 거주 한국 교민·기업의 피해는 이번 조사에서 확인되지 않았습니다. 베오그라드 지역 체류자는 당국의 실내 대기 권고와 수돗물 사용 안내를 확인할 필요가 있습니다.",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Death Toll From Serbian Factory Explosions Rises to 14",
+                        "url": "https://balkaninsight.com/2026/12/14/death-toll-from-serbian-factory-explosions-rises-to-14/bi/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Kyiv Independent – Serbia begins 3 days of mourning as more victims reported killed in massive blast",
+                        "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "European Western Balkans – Deadly blasts at Serbian explosives factory prompt national mourning",
+                        "url": "https://europeanwesternbalkans.com/2026/12/14/deadly-blasts-at-serbian-explosives-factory-prompt-national-mourning/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "N1 – Republika Srpska offers 65 housing containers and free home repairs after Baric blasts",
+                        "url": "https://n1info.ba/english/news/republika-srpska-entity-offers-65-housing-containers-and-free-home-repairs-after-baric-blasts/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "sbalkan",
+                "title": "유출 자료로 드러난 더건 친러 선전망: 불가리아 데스크와 classa.bg 접근권, 슬로바키아 서버 이용",
+                "countries": [
+                    "불가리아"
+                ],
+                "period": "2026-12-14",
+                "points": [
+                    "Balkan Insight와 Voxpot 공동 탐사보도에 따르면 EU가 2025년 12월 제재한 미국인 존 마크 더건(2016년 러시아로 도주)의 기기 유출 자료는 해커 집단 BaldVolf가 11월 10일 공개했으며 자료는 불완전합니다.",
+                    "불가리아 언론인이 뉴스프론트 불가리아 데스크를 이끌고, 이 네트워크가 classa.bg의 관리자 권한을 얻어 이 사이트가 하루 100건 넘게 게시한 것으로 나타났다고 기사는 전했습니다. 민주주의연구센터가 불가리아 대선 기간 감시한 게시물의 4분의 1 이상이 한 불가리아 채널에서 나왔습니다.",
+                    "체코 공산주의자가 모스크바에서 운영하는 GNEWS.cz에는 중국 국영매체 콘텐츠와 주체코 중국대사관 광고가 실렸고, 서버는 EU 제재를 피하려 슬로바키아 호스팅 업체에서 임대한 것으로 보도됐습니다.",
+                    "더건은 유출 메시지가 조작된 허위라고 주장했고 불가리아 언론인은 질의에 답하지 않았습니다. 해당 기사는 일부 유료 구간이어서 앞부분 위주로 확인했습니다."
+                ],
+                "why": "불가리아가 러시아 영향력 공작의 거점으로 쓰였다는 폭로로 선거 시기 허위정보 대응이 쟁점이 됩니다. 불가리아 당국의 공식 반응은 이번에 확인하지 못했습니다.",
+                "korea": "",
+                "sources": [
+                    {
+                        "name": "Balkan Insight – Czech Communists, Chinese Money, Moscow Backing: Leak Exposes Dougan's Central Europe Hub",
+                        "url": "https://balkaninsight.com/2026/12/14/czech-communists-chinese-money-moscow-backing-leak-exposes-dougans-central-europe-hub/rd/",
+                        "lang": "EN"
+                    },
+                    {
+                        "name": "Balkan Insight – Monday Briefing from the Balkans: December 14, 2026",
+                        "url": "https://balkaninsight.com/2026/12/14/monday-briefing-from-the-balkans-december-14-2026/bi/",
+                        "lang": "EN"
+                    }
+                ]
+            },
+            {
+                "region": "east",
+                "title": "루마니아 새 에너지장관 부쇼이 취임…포르투갈 대통령 방문, 크라이오바 훈련대대 시찰 예정",
+                "countries": [
+                    "루마니아"
+                ],
+                "period": "2026-12-11 ~ 12-14",
+                "points": [
+                    "RRI에 따르면 닉쇼르 단 대통령은 12월 11일 의사 출신 전 자유당(PNL) 유럽의회 의원 크리스티안 부쇼이를 임명했고, 그는 12월 13일 선서하며 두미트루 키살리츠를 대신해 에너지장관이 됩니다. 부쇼이는 PNL을 30년 만에 떠나 정부에 합류하며 전략 에너지 사업과 민간·국영 기업 투자를 우선하겠다고 밝혔습니다.",
+                    "RRI 기사 안에서 직책이 에너지장관과 경제장관으로 엇갈려 표기돼 정확한 부처명은 확인이 필요합니다. PNL 대표 볼로잔은 PSD 쪽 후보군이 빈약했다고 말했다고 기사는 전했습니다.",
+                    "단 대통령은 포르투갈 대통령 세구루를 맞아 안보·방위, 흑해, NATO 동부 측면, 우크라이나와 몰도바 지원을 논의했고, 12월 14일 두 대통령은 루마니아·포르투갈·북마케도니아 병력이 있는 카라칼의 1 올트 훈련대대를 찾을 예정입니다.",
+                    "RRI는 12월 10일 당국이 겨울철 천연가스와 전력은 충분하다고 밝혔다고 전했습니다(헤드라인 수준)."
+                ],
+                "why": "에너지 정책 책임자 교체가 겨울철 공급과 한화 등 외국 기업이 관여하는 방산·에너지 투자 환경에 어떤 영향을 줄지가 관심입니다. 부쇼이의 구체 정책은 아직 확인되지 않았습니다.",
+                "korea": "한국 기업과 직접 관련된 새 소식은 확인하지 못했습니다. 루마니아 한화 관련 검색에서도 12월 신규 보도는 없었습니다.",
+                "sources": [
+                    {
+                        "name": "RRI – December 13, 2026 newsflash",
+                        "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-13-2026-id1093747.html",
+                        "lang": "EN"
+                    }
+                ]
+            }
+        ],
+        "countries": {
+            "폴란드": "시코르스키 외무장관이 12/12 우크라이나 상공 러시아 미사일·드론 요격 지지를 동맹에 호소(키이우인디펜던트). 12/11 보도: 야간 주류 판매·광고 금지 입법, 향후 G20 4회 초청 확보(Notes from Poland).",
+            "체코": "여론조사에서 바비시 정부 1년 평가 낮음, STAN이 ANO 격차 4.5%p로 축소(Expats.cz 헤드라인). 전일 내무부 사이버 공격 이후 프라하 임시 이민 창구가 12/14 개소 예정이었으나 개소 확인은 못 했습니다.",
+            "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 더건 선전망이 EU 제재 회피용으로 슬로바키아 호스팅 업체 서버를 빌렸다는 BIRN 탐사보도가 있었습니다.",
+            "헝가리": "최근 48시간 내 주요 보도 확인되지 않음(Telex 영문판은 12/10 기사까지 노출). 배경: 11월 중순 한국 매체에 따르면 헝가리가 SK온·삼성SDI에 환경 과징금과 보조금 제외 조치를 했습니다.",
+            "에스토니아": "미할 총리가 개혁당 총리 후보에서 물러나고 파에트가 후보가 됐으며 에스토니아 200은 불출마(ERR 12/14).",
+            "라트비아": "도브라바가 국민연합 대표를 맡게 됨, 총리가 장관들에게 임무 서한 발송, 연료 사기 사건으로 5개 기업 수사, 월요일 아침 도로 결빙(LSM 12/14).",
+            "리투아니아": "시켄비치우스 총리가 약 2억 유로 규모 팔란티어 군사 AI 도입을 서두르는 데 의문 제기, 폭설로 수천 가구 정전, 정부가 2026년 석유 초과이윤세 철회(LRT 12/14).",
+            "슬로베니아": "BIRN 분석에 따르면 12/6 국민투표에서 약 58.7%가 정부의 옴니버스 법안(고소득자 감세, 노동·사회보장 약화 등)을 반대해 얀샤 총리에 또 타격(Sloveniatimes는 이번에도 확인하지 않음).",
+            "크로아티아": "최근 48시간 내 주요 정치·경제 보도 확인되지 않음. Total Croatia News는 12/12 크로아티아 주류 가격이 EU에서 가장 비싸다는 기사를 실었습니다.",
+            "세르비아": "바리치 프르바 이스크라 폭발 사망 14명, 진찰자 1,727명, 포름알데히드 기준 초과로 실내 권고, 3일 국가 추모(Balkan Insight 12/14).",
+            "보스니아 헤르체고비나": "스르프스카공화국이 바리치 학교·보건소 재건 비용과 주택 컨테이너 65개를 제안, 사라예보주도 의료·민방위 지원을 제안(N1 12/13). BIRN은 아동 강제결혼 가해자에게 집행유예가 선호된다는 기획 기사를 실었습니다.",
+            "몬테네그로": "최근 48시간 내 주요 보도 확인되지 않음. 루마니아 RRI에 따르면 12/14 몬테네그로 핸드볼팀이 클루지나포카에서 루마니아와 경기 예정.",
+            "코소보": "최근 48시간 내 주요 보도 확인되지 않음. BIRN 월요 브리핑 발신지에 프리슈티나가 포함됐으나 내용은 유료 구간이어서 확인하지 못했습니다.",
+            "알바니아": "최근 48시간 내 주요 보도 확인되지 않음. 배경: 12/8 국가 청소년의 날 경찰·시위대 충돌 사진 보도(BIRN).",
+            "북마케도니아": "최근 48시간 내 신규 주요 보도 확인되지 않음. 12/13 RRI에 따르면 루마니아 카라칼 훈련대대에 북마케도니아 병력이 주둔 중입니다.",
+            "불가리아": "BTA는 이번에도 접근하지 못했습니다. BIRN 탐사보도에서 불가리아 언론인이 더건 네트워크의 불가리아 데스크를 이끌고 classa.bg 접근권을 얻은 것으로 드러났습니다.",
+            "우크라이나": "G20 마이애미, 푸틴 화상 연설·라브로프 참석, 우크라이나 초청 제외(12/14). 영국이 FSB 연계 사이버 부대 제재, 드니프로페트로우시크에서 경찰 2명 피살, 타간로그 야간 드론 공격 보도(키이우인디펜던트).",
+            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 배경: 전일 브리핑에서 벨라루스 국가보안위원장이 포로 교환이 벨라루스에서 다음 주 진행된다고 밝혔다고 전했으며 이번에 추가 확인은 못 했습니다.",
+            "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 12/13 RRI에 따르면 루마니아-포르투갈 대통령 회담에서 몰도바 지원이 논의됐습니다.",
+            "루마니아": "부쇼이 신임 에너지장관 선서, 포르투갈 대통령 방문, 12/14 카라칼 훈련대대 방문 예정, 12/12 PNRR 총배정 약 175억 유로(RRI)."
+        },
+        "note": "작성 기준: 2026-12-14 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, LSM, RRI, LRT, ERR, Expats.cz, Total Croatia News, European Western Balkans, Telex English, N1 첫 화면을 확인했고 BTA와 Sloveniatimes는 이번에도 읽지 못했습니다(Telex 영문판은 12/10 기사까지만 노출, Notes from Poland는 12/12까지). 세르비아 사망자 수(Balkan Insight)·G20 관련(키이우인디펜던트)·폴란드 요격 호소·에스토니아 후보 교체·리투아니아 팔란티어·RRI 12/13 뉴스플래시는 본문을 열어 확인했고 나머지는 헤드라인 수준입니다. 지난 브리핑의 체코 이민 임시 창구 개소(12/14)와 EU 22차 제재 표결(12/14)은 새 보도를 확인하지 못했습니다. 한국 관련 검색: 한국어·영어로 폴란드·체코 원전·한화·헝가리 배터리·북한군·우크라이나 재건을 검색했으나 최근 48시간 신규 사건은 없었고, 12/8 한-폴란드 군수지원 MOU(코리아타임스), 12/10 두코바니 이행점검 협의체(코리아센터), 11월 헝가리 배터리 환경규제 관련 한국 매체 보도, 12월 초 젤렌스키의 북한군 추가 파병 주장만 배경으로 확인했습니다(출처 날짜는 검색 결과 기준). 아직 결과가 나오지 않은 사안: G20 회의 결과와 푸틴 연설 내용, 바리치 폭발 원인과 최종 피해, 연말연시 휴전·포로 교환, 폴란드의 요격 제안에 대한 NATO 입장."
+    },
+    {
         "date": "2026-12-13",
         "home": [
             3,
@@ -6179,231 +6402,5 @@ window.NEWS_DATA=[
             "루마니아": "10월 물가상승률 6.9%로 두 달 연속 상승(11/13, RRI), AUR 대표가 법치는 유럽위원회 몫이 아니라고 주장(11/14, BTA)."
         },
         "note": "작성 기준: 2026-11-14 저녁(한국시간). Kyiv Independent, Balkan Insight, Notes from Poland, LSM, LRT, ERR, Radio Romania International, BTA, European Western Balkans, Telex, Expats.cz, KOTRA 첫 화면을 확인했고, 코스타 발표·헝가리 현금 압수·리투아니아 러시아 조건/GDP·코소보 법 개정은 본문을 열어 확인했습니다. Total Croatia News, Sloveniatimes, N1, 한국 언론은 조회하지 않았고 KOTRA에서는 동유럽 관련 신규 기사를 찾지 못했습니다. 러시아 종전 조건은 독일 언론의 비공식 보도이며 공식 확인되지 않았습니다. 협상 일정과 포로 교환 규모는 아직 공개되지 않았습니다. 세르비아 등 일부는 헤드라인 기준입니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
-    },
-    {
-        "date": "2026-11-13",
-        "home": [
-            0,
-            1,
-            2
-        ],
-        "overview": "미국 특사 위트코프와 쿠슈너가 모스크바에서 푸틴 대통령을 만난 뒤 더블린에서 젤렌스키 대통령과 회동했고, 다음 협상부터 유럽이 참여하며 다음 포로 교환은 역대 최대 규모가 될 것이라는 발언이 나왔습니다. 한편 슬로바키아·체코·헝가리 지도부는 독일의 우크라이나 장기 자금 지원 요구에 반발했고, 리투아니아는 중국 대표단과 외교 대표부 복원을 둘러싼 협의에 들어갔습니다. 불가리아는 트라키아 고속도로 사고 수사가 이어지고 있습니다.",
-        "stories": [
-            {
-                "region": "top",
-                "title": "더블린 회동: 푸틴 면담 마친 미국 특사들, 젤렌스키에게 보고…다음 협상에 유럽 참여·역대 최대 포로 교환 예고",
-                "countries": [
-                    "우크라이나"
-                ],
-                "period": "2026-11-12 ~ 11-13",
-                "points": [
-                    "키이우인디펜던트에 따르면 위트코프와 쿠슈너는 12일 저녁 더블린 인근 군 기지에서 젤렌스키 대통령과 만났고, 우멜로우 협상대표도 참석했습니다.",
-                    "쿠슈너는 푸틴과의 대화가 매우 상세하고 생산적이었다고 평가했으며, 푸틴이 유럽의 협상 참여에 동의했다고 전했습니다. 다만 유럽 대표가 누구인지, 참여 방식은 공개되지 않았습니다.",
-                    "젤렌스키는 다음 포로 교환이 지금까지 중 가장 큰 규모가 될 것이라고 전달받았다고 밝혔고, 의지연합이 다음 주 베를린에서 우크라이나 관련 정상회의를 연다고 말했습니다.",
-                    "13일 새벽 러시아 드론 공격으로 키이우 의료시설이 피해를 입어 3명이 다쳤고, 모스크바 일대에는 대규모 드론 공격으로 공항 운항이 차질을 빚었다고 보도됐습니다."
-                ],
-                "why": "협상 형식에 유럽이 들어오게 된 점이 핵심 변화이지만, 포로 교환 규모와 다음 회담 일정은 아직 공개되지 않아 후속 발표가 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Zelensky meets with Trump's envoys in Dublin after their summit with Putin",
-                        "url": "https://kyivindependent.com/zelensky-meets-with-trumps-envoys-in-dublin-after-their-summit-with-putin/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – 3 injured, dozens evacuated after Russian drone damages Kyiv medical facility",
-                        "url": "https://kyivindependent.com/3-injured-dozens-evacuated-after-russian-drone-damages-kyiv-medical-facility-in-overnight-attack/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Kyiv Independent – Mass drone attack on Moscow grounds flights at region's airports",
-                        "url": "https://kyivindependent.com/mass-drone-attack-on-moscow-grounds-flights-at-regions-airports/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "v4",
-                "title": "피초 총리, 독일의 우크라이나 자금 요구를 블랙메일이라 비난…슬로바키아 연정은 의회 과반 흔들려",
-                "countries": [
-                    "슬로바키아",
-                    "체코",
-                    "헝가리"
-                ],
-                "period": "2026-11-10 ~ 11-13",
-                "points": [
-                    "발칸인사이트 주간 정리에 따르면 피초 슬로바키아 총리는 메르츠 독일 총리의 요구를 블랙메일이라고 비난했습니다. 메르츠 총리는 2027년 이후 우크라이나 장기 자금 지원에 모든 EU 회원국이 참여해야 하며, 합의가 없으면 다음 7년 예산안을 막을 수 있다고 경고했다고 합니다.",
-                    "피초 총리는 바비시 체코 총리와 함께한 브라티슬라바 기자회견에서 슬로바키아가 우크라이나 추가 대출에 단 1유로도 내지 않겠다고 밝혔고, 체코도 추가 대출 보증을 거부하고 있습니다.",
-                    "헝가리의 마기아르 총리는 EU 예산 협상과 우크라이나 지원을 연계하는 데 반대한다고 베를린에서 말하면서 독일과의 관계를 새롭게 시작하겠다고 했습니다.",
-                    "슬로바키아에서는 11일 형사소송법 개정안이 150석 의회에서 75표(과반 76표)에 그쳤고, 연정 이탈 의원들이 반대·기권했습니다."
-                ],
-                "why": "2028~2034년 EU 예산은 만장일치가 필요해, 우크라이나 지원 분담을 둘러싼 중부유럽 3국의 입장이 협상 변수가 됩니다. 우크라이나 내년 재정 부족분은 약 700억 유로, EU 분담 예상은 약 450억 유로로 소개됐습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Balkan Insight – Democracy Digest: Czechia, Slovakia, Hungary Pick Fight with Berlin Over Ukraine Aid",
-                        "url": "https://balkaninsight.com/2026/11/13/democracy-digest-czechia-slovakia-hungary-pick-fight-with-berlin-over-ukraine-aid/rd/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "baltic",
-                "title": "리투아니아, 중국 대표단과 외교 대표부 복원 협의…대만 대표처 명칭 변경 거론",
-                "countries": [
-                    "리투아니아"
-                ],
-                "period": "2026-11-12 ~ 11-13",
-                "points": [
-                    "LRT에 따르면 중국 외교부 유럽국 부국장 등 대표단이 리투아니아를 방문했고, 외교부와의 공식 협의는 13일로 예정돼 있습니다.",
-                    "2021년 대만 대표처 설치 이후 관계가 악화돼 지난해 5월부터 중국 외교관이 리투아니아에 상주하지 않는 상태입니다.",
-                    "부드리스 외교장관은 이번 회담에서 큰 돌파구도 실망스러운 결과도 기대하지 않는다고 밝혔습니다. 델피 보도에 따르면 외교부는 9월 대만 대표처 명칭 변경을 제안했고, 장관은 명칭 변경이 논의된 사실은 확인했으나 최후통첩은 아니었다고 설명했습니다.",
-                    "의회 임시 그룹이 주선한 면담을 두고 외교위원장은 적절하지 않다고 평가했고, 같은 날 연정은 연료 생산업체 초과이익세 도입에 합의했습니다."
-                ],
-                "why": "대중 관계 복원 시도가 대만 문제와 맞물려 국내 논란을 낳고 있어, 13일 협의 결과와 대표처 명칭 문제가 확인 지점입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "LRT – Chinese delegation visits Lithuania amid efforts to repair diplomatic relations",
-                        "url": "https://www.lrt.lt/en/news-in-english/19/3112124/chinese-delegation-visits-lithuania-amid-efforts-to-repair-diplomatic-relations",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LRT – Lithuania's MFA hold talks with Chinese delegation, keeps mum on details",
-                        "url": "https://www.lrt.lt/en/news-in-english/19/3112343/lithuania-s-mfa-hold-talks-with-chinese-delegation-keeps-mum-on-details",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "LRT – Lithuania's ruling coalition agrees on windfall tax for fuel producers",
-                        "url": "https://www.lrt.lt/en/news-in-english/19/3112092/lithuania-s-ruling-coalition-agrees-on-windfall-tax-for-fuel-producers",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "wbalkan",
-                "title": "보스니아 헤르체고비나: 반마피아 작전 15명 체포, 전쟁범죄 3명 유죄, 중앙은행 성장률 전망 상향",
-                "countries": [
-                    "보스니아 헤르체고비나"
-                ],
-                "period": "2026-11-11 ~ 11-12",
-                "points": [
-                    "N1에 따르면 전국 반마피아 작전으로 15명이 체포되고 대규모 마약이 압수됐습니다(11일).",
-                    "발칸인사이트에 따르면 보스니아 법원은 1992년 보산스키 노비 민간인 수감자 학대 혐의로 피고 3명에게 합계 41년형을 선고했습니다(12일).",
-                    "중앙은행은 2026년 실질 GDP 성장률 전망을 1.9%에서 2.3%로 올렸습니다.",
-                    "N1은 석탄 공급 부족과 노후 발전소로 국영전력공사(엘렉트로프리브레다 BiH)의 발전 비용이 오르고 있다고 전했습니다."
-                ],
-                "why": "치안·사법 사안과 경제 전망 상향, 에너지 비용 부담이 함께 나타나고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "N1 – Fifteen arrested and massive drug haul seized in major anti-mafia operation across Bosnia",
-                        "url": "https://n1info.ba/english/news/fifteen-arrested-and-massive-drug-haul-seized-in-major-anti-mafia-operation-across-bosnia/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Balkan Insight – Bosnian Court Convicts Three of Wartime Abuses of Civilian Prisoners",
-                        "url": "https://balkaninsight.com/2026/11/12/bosnian-court-convicts-three-of-wartime-abuses-of-civilian-prisoners/btj/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "N1 – CBBH revises 2026 real GDP growth forecast upward from 1.9 to 2.3 percent",
-                        "url": "https://n1info.ba/english/news/cbbh-revises-2026-real-gdp-growth-forecast-upward-from-19-to-23-percent/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "sbalkan",
-                "title": "불가리아 트라키아 고속도로 사고 수사 계속·총리 프랑스 안보 구상 조건부 지지, 북마케도니아는 알타은행 논란",
-                "countries": [
-                    "불가리아",
-                    "북마케도니아"
-                ],
-                "period": "2026-11-12 ~ 11-13",
-                "points": [
-                    "BTA에 따르면 수사당국은 안개 속 트라키아 고속도로 연쇄 추돌 수사를 위해 통행료 카메라 영상을 요청했고, 부상자 16명은 안정적인 상태입니다.",
-                    "라데프 총리는 프랑스의 유럽 안보 구상을 유보 조건을 달아 지지한다고 밝혔고, 전날에는 유럽도 우크라이나 종전 협상 테이블에 자리가 있어야 한다고 말했습니다.",
-                    "불가리아 의회는 모피 생산용 동물 사육을 금지하는 법안을 2독회에서 통과시켰습니다.",
-                    "EWB에 따르면 북마케도니아 정부가 몰락한 세르비아 은행의 자회사인 알타은행의 시장 진입을 승인한 것을 두고 야당이 강하게 비판했습니다."
-                ],
-                "why": "불가리아는 사고 수습과 대외 안보 입장 정리가, 북마케도니아는 금융 감독 논란이 각각 현안입니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "BTA – 헤드라인 목록(11월 13일)",
-                        "url": "https://www.bta.bg/en",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "European Western Balkans – Government fiercely criticized for greenlighting Alta Bank into the market",
-                        "url": "https://europeanwesternbalkans.com/2026/11/12/government-fiercely-criticized-for-greenlighting-alta-bank-into-the-market/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "Balkan Insight – North Macedonia Opposition Accuses Govt Over Subsidiary of Failed Serbian Bank",
-                        "url": "https://balkaninsight.com/2026/11/12/north-macedonia-opposition-accuses-govt-over-subsidiary-of-failed-serbian-bank/bi/",
-                        "lang": "EN"
-                    }
-                ]
-            },
-            {
-                "region": "east",
-                "title": "몰도바 국경 포도밭서 드론 잔해 발견, 루마니아 상원은 재무장관 불신임안 기각",
-                "countries": [
-                    "몰도바",
-                    "루마니아"
-                ],
-                "period": "2026-11-12",
-                "points": [
-                    "키이우인디펜던트에 따르면 몰도바 경찰이 오데사 지역에 대규모 러시아 드론 공격이 있은 뒤 우크라이나 국경 인근 포도밭에서 드론 잔해를 발견했습니다.",
-                    "RRI에 따르면 루마니아 상원은 나자레 재무장관에 대한 단순 불신임안을 기각했습니다.",
-                    "루마니아 에너지부는 최우선 과제가 이번 겨울을 안전하게 넘기는 것이라고 밝혔습니다.",
-                    "전날 단 대통령은 신용등급 강등을 피하려면 예산 규율이 필요하다고 강조했고, 재무부는 재정 상황 보고서를 준비 중입니다."
-                ],
-                "why": "몰도바는 국경 인접 안보 위험이, 루마니아는 재정·에너지 관리가 부각되고 있습니다.",
-                "korea": "",
-                "sources": [
-                    {
-                        "name": "Kyiv Independent – Moldovan police find drone fragments in vineyard near Ukrainian border",
-                        "url": "https://kyivindependent.com/moldovan-police-find-drone-fragments-in-vineyard-near-ukrainian-border/",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – Parliament dismisses motion against Finance Minister",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/parliament-dismisses-motion-against-finance-minister-id1082836.html",
-                        "lang": "EN"
-                    },
-                    {
-                        "name": "RRI – Measures in the energy sector",
-                        "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/measures-in-the-energy-sector-id1082832.html",
-                        "lang": "EN"
-                    }
-                ]
-            }
-        ],
-        "countries": {
-            "폴란드": "러시아 연계 철도 파괴 공작을 도운 우크라이나인 기소, 러시아의 폴란드 간첩망 적발 주장을 허위정보라고 일축(11/12, 노츠프롬폴란드).",
-            "체코": "바비시 총리가 더블린 EPC 정상회의에서 메르츠 총리와 우크라이나 대출 보증 문제를 논의할 예정, 외무장관은 L-39 스카이폭스 4대를 2027년 우크라이나에 인도할 수 있다고 언급(11/12~13, 발칸인사이트·키이우인디펜던트).",
-            "슬로바키아": "피초 총리가 우크라이나 추가 대출에 1유로도 내지 않겠다고 선언, 연정이 의회 표결에서 과반(76표)에 1표 부족(11/10~11, 발칸인사이트).",
-            "헝가리": "마기아르 총리가 베를린에서 EU 예산과 우크라이나 지원 연계에 반대한다고 발언(11/10 전후, 발칸인사이트). 텔렉스 영문판은 접속하지 못함.",
-            "에스토니아": "국방장관이 드론이 북동·남동쪽에서 영공에 들어왔다고 밝힘, 의회가 2027년 예산안 처리 중, 발트 3국에 걸친 문자 메시지 1억 2,500만 건 유출 가능성 보도(11/12~13, ERR).",
-            "라트비아": "은행·서비스 업체 관련 데이터 유출 문제를 서비스 업체가 해결했다고 밝힘, 방산 산업 성장 보도, 대통령은 정부 구성 속도를 우려하지 않는다고 발언(11/12~13, LSM).",
-            "리투아니아": "중국 대표단과 외교 대표부 복원 협의, 연료 생산업체 초과이익세 합의, 팔란티어의 발트 군사 분야 진출 논란(11/12~13, LRT).",
-            "슬로베니아": "최근 48시간 내 주요 보도 확인되지 않음. Sloveniatimes는 접속 오류(403)로 읽지 못함.",
-            "크로아티아": "최근 48시간 내 주요 보도 확인되지 않음. Total Croatia News는 접속 오류(503)로 읽지 못했고, 배경으로 11/11 유해 폐기물 스캔들이 집권 HDZ에 부담이라는 분석이 있었음.",
-            "세르비아": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 11/11 전 경제장관 바스타가 직권남용 혐의로 체포되었고 새 정부의 EU 협상 재개 방안이 논의됨.",
-            "보스니아 헤르체고비나": "반마피아 작전 15명 체포, 전쟁범죄 3명 유죄(합계 41년형), 중앙은행이 성장률 전망을 2.3%로 상향(11/11~12, N1·발칸인사이트).",
-            "몬테네그로": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 EWB가 11/10 EU 가입 막바지 단계라는 분석 게재.",
-            "코소보": "최근 48시간 내 주요 보도 확인되지 않음. 이번에 조회한 매체에서 코소보 기사는 찾지 못함.",
-            "알바니아": "수감 중인 티라나 시장이 라마 총리를 공격(11/12), 높은 카드 수수료가 현금 거래 단속에 걸림돌(11/13, 발칸인사이트).",
-            "북마케도니아": "정부가 몰락한 세르비아 은행 자회사 알타은행의 시장 진입을 승인해 야당이 비판(11/12, EWB·발칸인사이트).",
-            "불가리아": "트라키아 고속도로 연쇄 추돌 수사, 모피 사육 금지 법안 2독회 통과, 재정위원회 예측 승인 기한 단축 개정안 1독회 통과(11/13, BTA).",
-            "우크라이나": "더블린 회동에서 다음 협상에 유럽 참여·역대 최대 포로 교환 예고, 케르넬이 러시아 공격으로 전 공장 가동 중단, 키이우 의료시설 드론 피해(11/12~13, 키이우인디펜던트).",
-            "벨라루스": "최근 48시간 내 주요 보도 확인되지 않음. 이번에 조회한 매체에서 벨라루스 기사는 찾지 못함.",
-            "몰도바": "우크라이나 국경 인근 포도밭에서 드론 잔해 발견(11/12, 키이우인디펜던트).",
-            "루마니아": "상원이 재무장관 불신임안 기각, 에너지부는 겨울 안정 운영이 최우선이라고 밝힘(11/12, RRI)."
-        },
-        "note": "작성 기준: 2026-11-13 저녁(한국시간). Kyiv Independent, Radio Romania International, LSM, LRT, ERR, Notes from Poland, Balkan Insight, BTA, European Western Balkans, Expats.cz, N1, KOTRA 해외시장뉴스 첫 화면 헤드라인을 확인했고, 더블린 회동·중부유럽 3국 갈등·리투아니아 중국 협의는 본문을 열어 확인했습니다. Total Croatia News(503), Sloveniatimes(403), Telex(403)는 읽지 못했고 한국 언론은 조회하지 않았습니다. KOTRA에서는 유럽 관련 신규 기사를 찾지 못했습니다. 포로 교환 규모와 시기, 다음 협상 일정과 유럽 대표, 13일 리투아니아-중국 협의 결과는 아직 공개되지 않았습니다. 일부 국가는 헤드라인 기준의 단신입니다. 출처 표시: KR = 한국 언론, KOTRA = KOTRA 해외시장뉴스, EN = 해외 매체."
     }
 ];
