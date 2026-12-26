@@ -63,7 +63,7 @@ if ($errs.Count) { $errs | ForEach-Object { Write-Output $_ }; Write-Output '검
 
 $pub = @($data.items | Where-Object { $_.status -ne 'draft' } | Sort-Object published -Descending | ForEach-Object { $_ | Select-Object -Property * -ExcludeProperty review })
 $out = [ordered]@{ updated = $data.updated; groups = @($data.groups); categories = @($data.categories); items = $pub }
-$json = ConvertTo-Json $out -Depth 10
+$json = ConvertTo-Json $out -Depth 10 -Compress
 $text = "/* 원본: _major-data/major.json (_tools/build-major.ps1 또는 _tools/news-admin.html로 생성). 직접 고치지 마세요. */`nwindow.MAJOR_NEWS=" + $json + ";`n"
 [IO.File]::WriteAllText((Join-Path $root 'assets/js/data-major.js'), $text, $utf8)
 Write-Output "data-major.js: 공개 $($pub.Count)건 / 전체 $(@($data.items).Count)건"

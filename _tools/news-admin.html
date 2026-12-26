@@ -168,7 +168,7 @@ function buildJs() {
   const pub = D.items.filter(it => it.status !== 'draft').sort((a, b) => b.published.localeCompare(a.published))
     .map(it => { const o = Object.assign({}, it); delete o.review; return o; });
   const out = { updated: D.updated, groups: D.groups || [], categories: D.categories, items: pub };
-  return `/* 원본: _major-data/major.json (_tools/build-major.ps1 또는 _tools/news-admin.html로 생성). 직접 고치지 마세요. */\nwindow.MAJOR_NEWS=${JSON.stringify(out, null, 1)};\n`;
+  return `/* 원본: _major-data/major.json (_tools/build-major.ps1 또는 _tools/news-admin.html로 생성). 직접 고치지 마세요. */\nwindow.MAJOR_NEWS=${JSON.stringify(out)};\n`;
 }
 function showChecks() {
   const { errs, warns } = validate();

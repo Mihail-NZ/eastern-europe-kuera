@@ -393,7 +393,7 @@ ${P.map((p, i) => `<g transform="translate(${p[0].toFixed(1)},${p[1].toFixed(1)}
       const route = ROUTES.find(r => r.id === b[0]); if (!route) return '';
       const vr = plan(route), phs = photosOf(route);
       return `<li class="tp-best-item"><span class="tp-best-rank">${i + 1}</span>
-  <a class="tp-best-img" href="${routeUrl(route.id)}" tabindex="-1">${phs.length ? collage(phs) : sketch(vr)}</a>
+  <a class="tp-best-img" href="${routeUrl(route.id)}" tabindex="-1" aria-label="${esc(route.ko)} 일정 보기">${phs.length ? collage(phs) : sketch(vr)}</a>
   <div class="tp-best-txt"><p class="tp-best-head">${esc(b[1])}</p><h2><a href="${routeUrl(route.id)}">${esc(route.ko)}</a></h2>
   <p class="tp-best-meta">${bucketsOf(route).map(x => x[1]).join('·')}(${idealText(route)}) · ${vr.countries.map(c => N[c].ko).join('·')} · 추천 ${monthsText(route.months)}</p>
   <dl class="tp-best-why"><div><dt>국내</dt><dd>${esc(b[2])}</dd></div><div><dt>해외</dt><dd>${esc(b[3])}</dd></div></dl>

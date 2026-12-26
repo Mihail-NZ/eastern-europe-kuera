@@ -57,8 +57,8 @@ window.TRIP_DATA = {
    * status: 'direct' 직항 운항 확인 · 'seasonal' 계절 직항(months에 운항 달) · 'via' 경유 필요
    * 운항 횟수와 요일은 시즌마다 바뀌므로 화면에는 확인일과 함께 표시한다. 항공료는 싣지 않는다. */
   gateways: {
-    PRG: { ko: '프라하', city: 'prague', lat: 50.1008, lon: 14.26, status: 'direct', by: '대한항공 · 아시아나항공', note: '주 3~4회씩 운항(2025~2026년 확인 기준). 대한항공·아시아나 통합에 따라 편명·요일이 바뀔 수 있습니다.', src: 'https://www.koreanair.com/' },
-    BUD: { ko: '부다페스트', city: 'budapest', lat: 47.4369, lon: 19.2556, status: 'direct', by: '대한항공 · 아시아나항공', note: '대한항공 주 4회, 아시아나 2026년 4월 취항(주 3회) 기준.', src: 'https://www.koreanair.com/' },
+    PRG: { ko: '프라하', city: 'prague', lat: 50.1008, lon: 14.26, status: 'direct', by: '대한항공', note: '거의 매일 운항(2026년 확인 기준). 2026년 12월 17일부터 옛 아시아나 편도 대한항공 편명으로 운항합니다. 겨울에는 줄어들 수 있습니다.', src: 'https://www.koreanair.com/' },
+    BUD: { ko: '부다페스트', city: 'budapest', lat: 47.4369, lon: 19.2556, status: 'direct', by: '대한항공', note: '거의 매일 운항(2026년 확인 기준). 2026년 12월 17일부터 옛 아시아나 편도 대한항공 편명으로 운항합니다.', src: 'https://www.koreanair.com/' },
     WAW: { ko: '바르샤바', city: 'warsaw', lat: 52.1657, lon: 20.9671, status: 'direct', by: 'LOT 폴란드항공', note: '주 5~7회. 하계에는 매일 운항 계획, 동계에는 줄어드는 경우가 많습니다.', src: 'https://www.lot.com/kr/ko' },
     WRO: { ko: '브로츠와프', city: 'wroclaw', lat: 51.1027, lon: 16.8858, status: 'direct', by: 'LOT 폴란드항공', note: 'LOT 한국어 사이트에 서울발 브로츠와프 직항이 안내되어 있습니다. 운항 요일이 적으므로 날짜를 넣어 확인하세요.', src: 'https://www.lot.com/kr/ko' },
     VIE: { ko: '비엔나', city: 'vienna', lat: 48.1103, lon: 16.5697, status: 'direct', by: '대한항공', note: '대한항공 KE937/938편 운항 확인(2026년 7월 운항 기록 기준). 주당 횟수는 시즌별로 확인하세요.', src: 'https://www.koreanair.com/' },

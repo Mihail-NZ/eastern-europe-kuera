@@ -17,6 +17,7 @@ param(
   [string]$Tagline = '동유럽 20개국 가이드',
   [string]$Base = 'https://mihail-nz.github.io/eastern-europe-kuera/',
   [int]$Port = 8099,
+  [switch]$SitemapOnly,   # 페이지는 그대로 두고 사이트맵·robots·llms만 다시 만든다(-Only로 나눠 돌린 뒤 마지막에 한 번)
   [string]$Only = ''   # 시험용: 이 정규식에 맞는 페이지만 처리(사이트맵·robots·llms는 만들지 않음)
 )
 $ErrorActionPreference = 'Stop'
@@ -55,8 +56,10 @@ $pages = Get-ChildItem $root -Recurse -Filter index.html | Where-Object {
   $r = $_.FullName.Substring($root.Length + 1) -replace '\\', '/'
   $r -notmatch '^(_|\.git/)' -and $r -notmatch '^games/[^/]+/'
 } | ForEach-Object { $_.FullName.Substring($root.Length + 1) -replace '\\', '/' } | Sort-Object
+# 사이트맵: 뉴스 이동용 주소를 뺀 모든 페이지 + 단독 게임 페이지
+$sitemapPages = @($pages | Where-Object { $_ -notmatch '^countries/[^/]+/news/index\.html$' }) + @('games/clockwork-drop/index.html', 'games/flag-battle/index.html')
+if ($SitemapOnly) { $pages = @() }
 if ($Only) { $pages = @($pages | Where-Object { $_ -match $Only }) }
-$sitemap = New-Object Collections.Generic.List[string]
 $tmp = Join-Path $env:TEMP "prerender-$PID.html"
 $n = 0
 try {
@@ -77,11 +80,11 @@ try {
     $out = "$tmp.$n.html"
     $pr = Start-Process $browser -ArgumentList $args0 -RedirectStandardOutput $out -RedirectStandardError "$out.err" -PassThru -WindowStyle Hidden
     if (-not $pr.WaitForExit(30000)) {
-      & taskkill /F /T /PID $pr.Id 2>&1 | Out-Null
+      & cmd /c "taskkill /F /T /PID $($pr.Id) >nul 2>&1"
       Start-Sleep -Milliseconds 500
       $out = "$tmp.$n.b.html"
       $pr = Start-Process $browser -ArgumentList ($args0 | Where-Object { $_ -notmatch 'virtual-time' }) -RedirectStandardOutput $out -RedirectStandardError "$out.err" -PassThru -WindowStyle Hidden
-      if (-not $pr.WaitForExit(30000)) { & taskkill /F /T /PID $pr.Id 2>&1 | Out-Null; Write-Output "건너뜀(시간 초과): $rel"; continue }
+      if (-not $pr.WaitForExit(30000)) { & cmd /c "taskkill /F /T /PID $($pr.Id) >nul 2>&1"; Write-Output "건너뜀(시간 초과): $rel"; continue }
     }
     $pr.WaitForExit()
     # 크롬 자식 프로세스가 출력 파일을 잠시 더 잡고 있을 수 있어 풀릴 때까지 기다린다(최대 40초)
@@ -111,7 +114,7 @@ try {
       (Grab $main '(?s)<p class="sub-lead">(.*?)</p>'),
       (Grab $main '(?s)<p class="country-sub">(.*?)</p>'),
       (Grab $main '(?s)<p class="hub-intro">(.*?)</p>'),
-      (Grab $main '(?s)<section class="page-head[^"]*">.*?<h1[^>]*>.*?</h1>\s*<p>(.*?)</p>'),
+      (Grab $main '(?s)<section class="page-head[^"]*">.*?<h1[^>]*>.*?</h1>\s*(?:<p class="tp-en"[^>]*>.*?</p>\s*)?<p>(.*?)</p>'),
       (Grab $main '(?s)<div class="hero-copy[^"]*">.*?<p>(.*?)</p>'),
       ([regex]::Matches((Grab $main '(?s)<article class="sub-article">(.*)</article>'), '(?s)<p[^>]*>(.*?)</p>') | ForEach-Object { Strip $_.Groups[1].Value } | Where-Object { $_.Length -gt 40 } | Select-Object -First 1)
     ) | ForEach-Object { Strip $_ } | Where-Object { $_ } | Select-Object -First 2
@@ -164,7 +167,6 @@ try {
       $out = [regex]::Replace($out, '(?s)<div id="site-header">.*?</div>(?=\s*<main)', { param($m) '<div id="site-header"><!--pr-->' + $hdr + '<!--/pr--></div>' })
       $out = [regex]::Replace($out, '(?s)(<main id="main"[^>]*>)(<noscript>.*?</noscript>).*?</main>', { param($m) $m.Groups[1].Value + $m.Groups[2].Value + '<!--pr-->' + (CleanBody $main) + '<!--/pr--></main>' })
       $out = [regex]::Replace($out, '(?s)<div id="site-footer">.*?</div>(?=\s*<script)', { param($m) '<div id="site-footer"><!--pr-->' + $ftr + '<!--/pr--></div>' })
-      $sitemap.Add("  <url><loc>$url</loc><lastmod>$today</lastmod></url>")
     }
     if ($out -ne $src) { [IO.File]::WriteAllText($path, $out, $utf8) }
     Write-Output ("[{0}/{1}] {2}  ·  {3}" -f $n, $pages.Count, $rel, $title)
@@ -176,6 +178,7 @@ try {
 
 if ($Only) { Write-Output "시험 실행: $($pages.Count)쪽만 처리했습니다."; return }
 # --- sitemap.xml / robots.txt / llms.txt ---
+$sitemap = @($sitemapPages | ForEach-Object { "  <url><loc>$($Base + ($_ -replace 'index\.html$', ''))</loc><lastmod>$today</lastmod></url>" })
 $xml = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" + ($sitemap -join "`n") + "`n</urlset>`n"
 [IO.File]::WriteAllText((Join-Path $root 'sitemap.xml'), $xml, $utf8)
 $robotsTxt = @"

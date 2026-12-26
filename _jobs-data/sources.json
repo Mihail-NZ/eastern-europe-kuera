@@ -6,14 +6,14 @@
         "source_group":  "국내",
         "source_type":  "해외취업 공공",
         "coverage_countries":  [
-                                   "폴란드",
-                                   "체코",
-                                   "헝가리",
-                                   "슬로바키아"
-                               ],
+            "폴란드",
+            "체코",
+            "헝가리",
+            "슬로바키아"
+        ],
         "priority":  "A",
         "verification_status":  "재확인",
-        "last_source_checked_at":  "2026-11-29",
+        "last_source_checked_at":  "2026-12-26",
         "collection_method":  "수동 검토",
         "access_notes":  "2026-11-29 해외채용공고 495건 중 동유럽 근무 27건 확인. 공고마다 비자타입·연봉(원화·현지통화)·숙식/항공 지원이 적혀 있어 가장 상세함. 해외인턴 메뉴는 같은 목록",
         "usage_permission_status":  "미확인",
@@ -27,8 +27,8 @@
         "source_group":  "국내",
         "source_type":  "기관 직접",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -45,8 +45,8 @@
         "source_group":  "국내",
         "source_type":  "인턴",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "재확인",
         "last_source_checked_at":  "2026-11-08",
@@ -63,8 +63,8 @@
         "source_group":  "국내",
         "source_type":  "기관 직접",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "재확인",
         "last_source_checked_at":  "2026-11-29",
@@ -81,11 +81,11 @@
         "source_group":  "국내",
         "source_type":  "기관 직접",
         "coverage_countries":  [
-                                   "폴란드",
-                                   "체코",
-                                   "헝가리",
-                                   "기타 공관 소재국"
-                               ],
+            "폴란드",
+            "체코",
+            "헝가리",
+            "기타 공관 소재국"
+        ],
         "priority":  "A",
         "verification_status":  "재확인",
         "last_source_checked_at":  "2026-11-08",
@@ -102,8 +102,8 @@
         "source_group":  "국내",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -116,14 +116,14 @@
     {
         "source_id":  "K07",
         "source_name":  "워킹홀리데이 인포센터 Job Posting",
-        "source_url":  "https://whic.mofa.go.kr/board.do?action=list\u0026boardConfigNo=1\u0026menuNo=223",
+        "source_url":  "https://whic.mofa.go.kr/board.do?action=list&boardConfigNo=1&menuNo=223",
         "source_group":  "국내",
         "source_type":  "재게시",
         "coverage_countries":  [
-                                   "폴란드",
-                                   "체코",
-                                   "헝가리"
-                               ],
+            "폴란드",
+            "체코",
+            "헝가리"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -140,11 +140,11 @@
         "source_group":  "국내",
         "source_type":  "종합",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
-        "last_source_checked_at":  "2026-11-29",
+        "last_source_checked_at":  "2026-12-26",
         "collection_method":  "수동 검토",
         "access_notes":  "2026-11-29 국가명 13개 검색, 동유럽 근무·관련 공고 약 45건 중 사람인·월드잡과 겹치지 않는 22건 등록",
         "usage_permission_status":  "미확인",
@@ -158,11 +158,11 @@
         "source_group":  "국내",
         "source_type":  "종합",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
-        "last_source_checked_at":  "2026-11-29",
+        "last_source_checked_at":  "2026-12-26",
         "collection_method":  "수동 검토",
         "access_notes":  "2026-11-29 국가·도시명 20개 검색(등록일순 2쪽), 동유럽 근무 45건·국내 동유럽 관련 7건 등록. 기존 18건 중 12건 마감 확인",
         "usage_permission_status":  "미확인",
@@ -176,8 +176,8 @@
         "source_group":  "국내",
         "source_type":  "종합",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -194,8 +194,8 @@
         "source_group":  "국내",
         "source_type":  "외국계",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -208,12 +208,12 @@
     {
         "source_id":  "K12",
         "source_name":  "한국국제교류재단 KF 채용공고",
-        "source_url":  "https://www.kf.or.kr/kf/na/ntt/selectNttList.do?mi=2248\u0026bbsId=1059",
+        "source_url":  "https://www.kf.or.kr/kf/na/ntt/selectNttList.do?mi=2248&bbsId=1059",
         "source_group":  "국내",
         "source_type":  "기관 직접",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -230,8 +230,8 @@
         "source_group":  "국내",
         "source_type":  "연구",
         "coverage_countries":  [
-                                   "국내"
-                               ],
+            "국내"
+        ],
         "priority":  "B",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  null,
@@ -248,8 +248,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "폴란드"
-                               ],
+            "폴란드"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-29",
@@ -266,8 +266,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "체코"
-                               ],
+            "체코"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -284,8 +284,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "슬로바키아"
-                               ],
+            "슬로바키아"
+        ],
         "priority":  "A",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-29",
@@ -302,8 +302,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "헝가리"
-                               ],
+            "헝가리"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-29",
@@ -320,8 +320,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "루마니아"
-                               ],
+            "루마니아"
+        ],
         "priority":  "A",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -338,9 +338,9 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "루마니아",
-                                   "기타"
-                               ],
+            "루마니아",
+            "기타"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -357,8 +357,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "불가리아"
-                               ],
+            "불가리아"
+        ],
         "priority":  "A",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -375,8 +375,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "슬로베니아"
-                               ],
+            "슬로베니아"
+        ],
         "priority":  "B",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  null,
@@ -393,8 +393,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "크로아티아"
-                               ],
+            "크로아티아"
+        ],
         "priority":  "C",
         "verification_status":  "재확인",
         "last_source_checked_at":  null,
@@ -411,8 +411,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "세르비아"
-                               ],
+            "세르비아"
+        ],
         "priority":  "B",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  null,
@@ -429,8 +429,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "리투아니아"
-                               ],
+            "리투아니아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -447,8 +447,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "리투아니아"
-                               ],
+            "리투아니아"
+        ],
         "priority":  "C",
         "verification_status":  "재확인",
         "last_source_checked_at":  null,
@@ -465,8 +465,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "라트비아"
-                               ],
+            "라트비아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -483,8 +483,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "에스토니아"
-                               ],
+            "에스토니아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -501,8 +501,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "에스토니아"
-                               ],
+            "에스토니아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -519,8 +519,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "우크라이나"
-                               ],
+            "우크라이나"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -537,8 +537,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "몰도바"
-                               ],
+            "몰도바"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -555,8 +555,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "북마케도니아"
-                               ],
+            "북마케도니아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -573,8 +573,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "보스니아 헤르체고비나"
-                               ],
+            "보스니아 헤르체고비나"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -591,8 +591,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "알바니아"
-                               ],
+            "알바니아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -609,8 +609,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "코소보"
-                               ],
+            "코소보"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -627,8 +627,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "러시아"
-                               ],
+            "러시아"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -645,8 +645,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "벨라루스"
-                               ],
+            "벨라루스"
+        ],
         "priority":  "C",
         "verification_status":  "재확인",
         "last_source_checked_at":  null,
@@ -663,8 +663,8 @@
         "source_group":  "해외",
         "source_type":  "현지 종합",
         "coverage_countries":  [
-                                   "몬테네그로"
-                               ],
+            "몬테네그로"
+        ],
         "priority":  "C",
         "verification_status":  "재확인",
         "last_source_checked_at":  null,
@@ -681,8 +681,8 @@
         "source_group":  "해외",
         "source_type":  "외국어·전문",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -699,8 +699,8 @@
         "source_group":  "해외",
         "source_type":  "외국어·전문",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -717,8 +717,8 @@
         "source_group":  "해외",
         "source_type":  "공공 고용망",
         "coverage_countries":  [
-                                   "EU 회원국"
-                               ],
+            "EU 회원국"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -735,8 +735,8 @@
         "source_group":  "해외",
         "source_type":  "외국어·전문",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-29",
@@ -753,8 +753,8 @@
         "source_group":  "해외",
         "source_type":  "외국어·전문",
         "coverage_countries":  [
-                                   "체코"
-                               ],
+            "체코"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -771,8 +771,8 @@
         "source_group":  "해외",
         "source_type":  "외국어·전문",
         "coverage_countries":  [
-                                   "체코"
-                               ],
+            "체코"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -789,11 +789,11 @@
         "source_group":  "해외",
         "source_type":  "IT",
         "coverage_countries":  [
-                                   "폴란드",
-                                   "체코",
-                                   "슬로바키아",
-                                   "헝가리"
-                               ],
+            "폴란드",
+            "체코",
+            "슬로바키아",
+            "헝가리"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -810,8 +810,8 @@
         "source_group":  "해외",
         "source_type":  "IT",
         "coverage_countries":  [
-                                   "폴란드"
-                               ],
+            "폴란드"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -828,8 +828,8 @@
         "source_group":  "해외",
         "source_type":  "인턴 프로그램",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -839,10 +839,10 @@
         "active":  true,
         "initial_set":  true,
         "program":  {
-                        "pay":  "기회별 상이",
-                        "fee":  "참가비 있을 수 있음(한국 위원회 기준 확인)",
-                        "eligibility":  "본국·파견국 AIESEC 위원회를 통해 진행, 의무 보험 가입"
-                    }
+            "pay":  "기회별 상이",
+            "fee":  "참가비 있을 수 있음(한국 위원회 기준 확인)",
+            "eligibility":  "본국·파견국 AIESEC 위원회를 통해 진행, 의무 보험 가입"
+        }
     },
     {
         "source_id":  "G10",
@@ -851,8 +851,8 @@
         "source_group":  "해외",
         "source_type":  "인턴 프로그램",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "A",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -862,10 +862,10 @@
         "active":  true,
         "initial_set":  true,
         "program":  {
-                        "pay":  "월 급여 명시(현지 통화)",
-                        "fee":  "공고에 표시 안 됨",
-                        "eligibility":  "재학 국가에 따라 지원 가능한 인턴십이 다름(공식 안내). 이공계 중심"
-                    }
+            "pay":  "월 급여 명시(현지 통화)",
+            "fee":  "공고에 표시 안 됨",
+            "eligibility":  "재학 국가에 따라 지원 가능한 인턴십이 다름(공식 안내). 이공계 중심"
+        }
     },
     {
         "source_id":  "G11",
@@ -874,8 +874,8 @@
         "source_group":  "해외",
         "source_type":  "인턴 프로그램",
         "coverage_countries":  [
-                                   "EU 회원국"
-                               ],
+            "EU 회원국"
+        ],
         "priority":  "A",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -885,10 +885,10 @@
         "active":  true,
         "initial_set":  true,
         "program":  {
-                        "pay":  "공고별 상이(무급 포함)",
-                        "fee":  "공고별 확인",
-                        "eligibility":  "Erasmus+ 자격·학교 협약이 필요한 경우가 많음 — 공고별 확인"
-                    }
+            "pay":  "공고별 상이(무급 포함)",
+            "fee":  "공고별 확인",
+            "eligibility":  "Erasmus+ 자격·학교 협약이 필요한 경우가 많음 — 공고별 확인"
+        }
     },
     {
         "source_id":  "G12",
@@ -897,8 +897,8 @@
         "source_group":  "해외",
         "source_type":  "연구",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -915,8 +915,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "전 지역"
-                               ],
+            "전 지역"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -933,8 +933,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -951,8 +951,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -969,8 +969,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -987,8 +987,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  null,
@@ -1005,14 +1005,14 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "폴란드(ODIHR 바르샤바)",
-                                   "남동·동유럽 현장"
-                               ],
+            "폴란드(ODIHR 바르샤바)",
+            "남동·동유럽 현장"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
         "collection_method":  "수동 검토",
-        "access_notes":  "공고 목록은 vacancies.osce.org. 다수가 \u0027참여국 국적자\u0027 한정이며 한국은 참여국이 아닌 아시아 협력동반자국 — 한국인 지원 가능으로 자동 표기 금지.",
+        "access_notes":  "공고 목록은 vacancies.osce.org. 다수가 '참여국 국적자' 한정이며 한국은 참여국이 아닌 아시아 협력동반자국 — 한국인 지원 가능으로 자동 표기 금지.",
         "usage_permission_status":  "미확인",
         "active":  true,
         "initial_set":  false
@@ -1024,8 +1024,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
         "last_source_checked_at":  "2026-11-08",
@@ -1042,8 +1042,8 @@
         "source_group":  "해외",
         "source_type":  "국제기구",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "C",
         "verification_status":  "재확인",
         "last_source_checked_at":  null,
@@ -1060,11 +1060,11 @@
         "source_group":  "해외",
         "source_type":  "기관 직접",
         "coverage_countries":  [
-                                   "폴란드",
-                                   "체코",
-                                   "슬로바키아",
-                                   "헝가리"
-                               ],
+            "폴란드",
+            "체코",
+            "슬로바키아",
+            "헝가리"
+        ],
         "priority":  "C",
         "verification_status":  "재확인",
         "last_source_checked_at":  "2026-11-08",
@@ -1081,11 +1081,11 @@
         "source_group":  "해외",
         "source_type":  "기업 직접",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "직접 확인",
-        "last_source_checked_at":  "2026-11-29",
+        "last_source_checked_at":  "2026-12-26",
         "collection_method":  "수동 검토",
         "access_notes":  "웹 검색으로 찾은 한국어 사용 직무(게임 현지화 QA, 고객지원)를 고용주·채용대행사의 채용 페이지에서 직접 확인. 취업 허가 조건이 공고마다 다름",
         "usage_permission_status":  "미확인",
@@ -1099,8 +1099,8 @@
         "source_group":  "국내",
         "source_type":  "인턴",
         "coverage_countries":  [
-                                   "세종학당 소재국"
-                               ],
+            "세종학당 소재국"
+        ],
         "priority":  "B",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-29",
@@ -1110,10 +1110,10 @@
         "active":  true,
         "initial_set":  false,
         "program":  {
-                        "pay":  "공고별 확인",
-                        "fee":  "공고별 확인",
-                        "eligibility":  "문화인턴: 국내 대학(원) 한국문화·예술 전공 등 / 교원: 한국어교원 자격"
-                    }
+            "pay":  "공고별 확인",
+            "fee":  "공고별 확인",
+            "eligibility":  "문화인턴: 국내 대학(원) 한국문화·예술 전공 등 / 교원: 한국어교원 자격"
+        }
     },
     {
         "source_id":  "K15",
@@ -1122,8 +1122,8 @@
         "source_group":  "국내",
         "source_type":  "인턴",
         "coverage_countries":  [
-                                   "공고별"
-                               ],
+            "공고별"
+        ],
         "priority":  "B",
         "verification_status":  "검색 확인",
         "last_source_checked_at":  "2026-11-29",
@@ -1133,9 +1133,9 @@
         "active":  true,
         "initial_set":  false,
         "program":  {
-                        "pay":  "공고별 확인",
-                        "fee":  "공고별 확인",
-                        "eligibility":  "국내 청년(세부 조건은 공고문)"
-                    }
+            "pay":  "공고별 확인",
+            "fee":  "공고별 확인",
+            "eligibility":  "국내 청년(세부 조건은 공고문)"
+        }
     }
 ]

@@ -62,6 +62,7 @@ function Page($rel, $page, $attr, $title, $desc) {
 $ga
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="${rel}pwa/icon-192.png">
 <title>$(Esc $title) | Eastern Europe</title>
 <meta name="description" content="$(Esc $desc)">
 $fonts

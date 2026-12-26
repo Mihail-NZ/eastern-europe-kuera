@@ -46,6 +46,6 @@ for (const f of files) {
   items.push(day);
 }
 if (errs.length) { console.error(errs.join('\n')); console.error('검사 실패: data-news.js를 쓰지 않았습니다.'); process.exit(1); }
-const out = '/* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */\nwindow.NEWS_DATA=' + JSON.stringify(items, null, 4) + ';\n';
+const out = '/* 원본: _news-data/*.json (최신순, _tools/build-news.mjs로 생성) */\nwindow.NEWS_DATA=' + '[\n' + items.map(d => JSON.stringify(d)).join(',\n') + '\n];\n';
 fs.writeFileSync(OUT, out, 'utf8');
 console.log(`data-news.js: ${items.length}개 브리핑 (${items.map(d => d.date).join(', ')})`);
