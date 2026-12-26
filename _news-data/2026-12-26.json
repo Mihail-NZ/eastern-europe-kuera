@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-26",
+  "home": [0, 1, 3],
+  "overview": "미국이 중재한 48시간 성탄 휴전이 12월 25일 밤 11시 1분에 끝난 직후 러시아가 키이우 에너지 시설을 탄도미사일과 드론으로 공격해 1명이 숨지고 13명이 다쳤습니다. 한국 관련으로는 EU 집행위가 12월 22일 체코 두코바니 5·6호기 국가보조금을 최종 승인하고 한수원이 기자재 입찰 사전공고를 낸 소식과, 한화에어로스페이스의 폴란드 천무 계약 2건 변경 공시가 확인됐습니다. 세르비아는 12월 27일 대통령 선거를 앞두고 있고, 핀란드 영공에서 러시아 순항미사일로 보이는 물체가 격추되자 발트 3국과 루마니아가 연대를 표명했습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "성탄 휴전 종료 직후 러시아, 키이우 에너지 시설에 탄도미사일·드론 공격…1명 사망 13명 부상",
+      "countries": ["우크라이나"],
+      "period": "2026-12-25 ~ 12-26",
+      "points": [
+        "키이우인디펜던트에 따르면 휴전이 12월 25일 밤 11시 1분에 끝난 직후 러시아가 12월 26일 자정 무렵 키이우를 공격했고, 키이우 시군사행정부는 최소 1명이 숨지고 13명이 다쳤다고 밝혔습니다.",
+        "공군은 이스칸데르-M, S-400, KN-23 탄도미사일과 샤헤드형 드론 73기가 동원됐으며 드론 56기를 격추했지만 미사일은 요격하지 못했다고 발표했습니다. 에너지 기업 DTEK은 드니프로강 동안 지역 전력 복구에 나섰고, 클리치코 시장은 정전과 단수가 발생했다고 말했습니다.",
+        "휴전 중이던 12월 25일에도 헤르손과 자포리자에서 러시아 공격으로 1명이 숨지고 최소 5명이 다쳤다고 현지 당국이 밝혔습니다. 러시아 국방부는 우크라이나가 휴전을 어겼다고 주장했으나 키이우인디펜던트는 독자 확인하지 못했다고 전했습니다.",
+        "트럼프 대통령은 우크라이나에 패트리엇 미사일이 절실하다고 말했다고 블룸버그가 전했으나 인도 물량과 시기는 밝히지 않았습니다. 기사에 따르면 다음 휴전은 12월 30일~1월 1일과 1월 5~7일로 예정돼 있습니다."
+      ],
+      "why": "성탄 휴전이 끝나자마자 에너지 시설 공격이 재개돼 겨울철 전력·난방 피해와 다음 휴전의 실효성이 쟁점이 됩니다. 사상자와 격추 수치는 우크라이나 당국 발표이며 러시아 측 입장은 확인되지 않았습니다.",
+      "korea": "러시아가 12월 23일(화) 쿠르스크에서 북한군 전사자를 기리는 조형물을 공개했고 벨로우소프 국방장관이 제막했다고 조선중앙통신이 12월 25일 전했습니다(코리아타임스). 북한은 2024년 6월 조약 체결 이후 1만 6천 명 이상을 러시아에 보냈고, 국정원은 사상자를 약 6천 명으로 추산합니다. 한국은 우크라이나에 무기·방공체계를 지원하지 않는 입장을 유지하고 있으며, 한국 기업·정부의 우크라이나 재건 관련 신규 보도는 확인하지 못했습니다.",
+      "sources": [
+        { "name": "Kyiv Independent – 1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends", "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/", "lang": "EN" },
+        { "name": "Kyiv Independent – Russian drone attacks kill 1, injure at least 5 despite ceasefire", "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/", "lang": "EN" },
+        { "name": "Kyiv Independent – Trump says Ukraine desperately needs Patriot missiles", "url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/", "lang": "EN" },
+        { "name": "Korea Times – Russia unveils monument marking N. Korean troops participation in war with Ukraine", "url": "https://www.koreatimes.co.kr/world/20261225/russia-unveils-monument-marking-n-korean-troops-participation-in-war-with-ukraine-kcna", "lang": "KR" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "EU 집행위, 체코 두코바니 5·6호기 국가보조금 최종 승인…한수원 기자재 입찰 착수, 한화 폴란드 천무 계약 2건 변경",
+      "countries": ["체코", "폴란드"],
+      "period": "2026-12-22 ~ 12-24",
+      "points": [
+        "세계일보에 따르면 EU 집행위는 12월 22일 한수원이 수주한 두코바니 신규 원전 5·6호기에 대한 체코 정부의 국가보조금 계획을 최종 승인했습니다. 2024년 4월 승인은 5호기만 대상이었고, 체코 정부가 2025년 10월 2기 기준으로 다시 제출해 약 1년간 심사가 이뤄졌습니다.",
+        "집행위는 설계·조달·시공(EPC) 공급사 선정 절차가 EU 공공조달 규정에 맞는다고 판단했고, 이에 따라 체코 정부가 건설비 전액을 대상으로 저리 대출을 제공할 수 있게 됐다고 보도됐습니다.",
+        "한수원은 같은 날 보조기기 첫 입찰 사전공고(수소감지기)를 냈습니다. 정식 입찰은 2027년 1월, 공급 계약은 2027년 하반기로 계획됐고, 2030년 3월까지 8개 분야 약 200개 품목을 단계적으로 입찰할 예정입니다.",
+        "디펜스포스트에 따르면 한화에어로스페이스는 폴란드와의 천무(호마르-K) 계약 2건 변경을 공시했습니다. 2022년 계약은 종료일이 2027년 11월에서 2029년 11월로 늦춰지고 금액이 0.2% 줄어 5.04조 원이 됐고, 2024년 계약은 종료일이 2030년 6월로 8개월 늦춰지고 금액이 4% 늘어 2.34조 원이 됐습니다. 공시는 일정 변경 이유를 설명하지 않았습니다."
+      ],
+      "why": "유럽 최대 규모 한국 수출 사업인 체코 원전의 재원 조달 근거가 EU 차원에서 확정돼 사업 진행의 큰 불확실성 하나가 해소됐습니다. 폴란드 천무는 납기가 길어지고 금액이 소폭 조정돼 현지 생산 확대 일정을 지켜볼 필요가 있습니다.",
+      "korea": "한수원은 이번 승인으로 체코 정부 저리 대출을 통한 재원 조달 기반을 확보했고, 국내외 약 200개 품목 기자재 공급망 구축에 착수했습니다. 국내 기자재 업체에는 2027년 1월 정식 입찰이 첫 기회입니다. 한화에어로스페이스의 폴란드 천무 2건 합계는 7.38조 원으로 기존보다 805억 원 늘었습니다(디펜스포스트 보도 기준).",
+      "sources": [
+        { "name": "세계일보 – EU, 한수원 두코바니 원전 체코 보조금 승인", "url": "https://www.segye.com/newsView/20261223519223", "lang": "KR" },
+        { "name": "세계일보 – EU, 한수원 공급사 선정 절차 정당성 재확인", "url": "https://www.segye.com/newsView/20261223517079", "lang": "KR" },
+        { "name": "The Defense Post – Poland, Hanwha amend Chunmoo rocket launcher contracts", "url": "https://thedefensepost.com/2026/12/22/poland-hanwha-rocket-launcher/", "lang": "EN" },
+        { "name": "Expats.cz – 체코 첫 화면(12월 26일)", "url": "https://expats.cz/czech-news", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "핀란드 영공 러시아 순항미사일 추정 물체 격추에 발트 3국 연대 성명…에스토니아 징집 연령 하향 검토",
+      "countries": ["에스토니아", "라트비아", "리투아니아"],
+      "period": "2026-12-23 ~ 12-26",
+      "points": [
+        "키이우인디펜던트에 따르면 12월 23일 러시아에서 핀란드 영공으로 들어온 물체가 오스트로보트니아 지역에서 F/A-18에 격추됐습니다. 스투브 대통령은 12월 25일 이를 폭발물을 실은 러시아 Kh-101 순항미사일일 가능성이 매우 높다고 밝혔고, 핀란드를 겨냥한 고의라고 볼 이유는 아직 없다고 했습니다.",
+        "에스토니아·라트비아·리투아니아를 포함한 북유럽·발트 8개국(NB8) 정상은 핀란드와의 연대를 밝히고 러시아의 영공 침범을 규탄하는 공동성명을 냈습니다. 핀란드는 러시아 대사를 초치했습니다.",
+        "ERR 첫 화면에 따르면 에스토니아 국방부는 징집 연령을 16세로 낮추는 방안을 검토 중이며, 에스토니아는 오데사와 다마스쿠스에 명예영사관을 열었습니다.",
+        "LRT는 12월 26일 리투아니아 남부에 계획된 드론 훈련센터에 주민들이 반대한다고 전했습니다."
+      ],
+      "why": "러시아 무기가 NATO 회원국 영공에서 발견된 사건으로 동북유럽 방공 경계가 높아졌습니다. 조사가 진행 중이라 의도와 경로는 확정되지 않았습니다.",
+      "korea": "한국 관련 신규 사건은 확인하지 못했습니다. 에스토니아가 한국산 K9 마지막 인도분을 받았다는 보도(ERR, 12월 23일)는 이전 브리핑에서 다뤘습니다.",
+      "sources": [
+        { "name": "Kyiv Independent – Object shot down in Finnish airspace highly likely Russian Kh-101 cruise missile, Stubb says", "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/", "lang": "EN" },
+        { "name": "ERR News 첫 화면", "url": "https://news.err.ee/", "lang": "EN" },
+        { "name": "LRT – Residents oppose planned drone training centre in southern Lithuania", "url": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "세르비아 12월 27일 대통령 선거…진보당 보이콧 속 학생운동 샤이치치 압승 전망, 투표율 낮을 듯",
+      "countries": ["세르비아"],
+      "period": "2026-12-24 ~ 12-26",
+      "points": [
+        "유럽 서부 발칸(EWB)에 따르면 선거관리위원회가 확정한 후보는 기업인 보골류브 카리치, 사회당 대표 이비차 다치치, 학생운동 후보 라도미르 샤이치치 3명이며 공식 선거운동은 12월 24일(목) 끝났습니다.",
+        "EWB는 샤이치치의 낙승을 예상하며 투표율이 10월 총선보다 크게 낮을 것으로 내다봤습니다. 발칸인사이트는 부치치 전 대통령의 진보당이 선거를 보이콧한다고 전했습니다.",
+        "발칸인사이트에 따르면 12월 24일 법원은 재산 의혹 수사를 받는 베오그라드 시장 알렉산다르 샤피치를 구금하지 않고 석방했습니다.",
+        "N1에 따르면 보스니아에서는 12월 23일 연방 총리 니크시치 등 7명에 대한 부패 혐의 기소가 확정됐고, 같은 날 SDA와 SNSD가 신속한 정부 구성에 합의했습니다."
+      ],
+      "why": "권력 교체기의 세르비아에서 대통령 선거 결과가 새 정부의 정통성과 대러·대EU 노선 논의에 영향을 줍니다. 선거 결과는 아직 나오지 않았고 압승 전망은 분석가 예상입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "European Western Balkans – The invisible presidential campaign concludes ahead of the election on 27 December", "url": "https://europeanwesternbalkans.com/2026/12/25/the-invisible-presidential-campaign-concludes-ahead-of-the-election-on-27-december/", "lang": "EN" },
+        { "name": "Balkan Insight – Serbia Heads to Presidential Polls as Vucic's Once-Dominant Party Boycotts", "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/", "lang": "EN" },
+        { "name": "Balkan Insight – Serbian Capital's Mayor Released Pending Investigation into Assets", "url": "https://balkaninsight.com/2026/12/24/serbian-capitals-mayor-released-pending-investigation-into-assets/bi/", "lang": "EN" },
+        { "name": "N1 – Federation of BiH Prime Minister Niksic and six others indicted", "url": "https://n1info.ba/english/news/federation-of-bih-prime-minister-niksic-and-six-others-indicted-as-court-confirms-corruption-charges/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "코소보 정치 교착 해소 뒤 전력난 우려…불가리아 흑해 좌초 그림자 선단 유조선 논란",
+      "countries": ["코소보", "불가리아"],
+      "period": "2026-12-24 ~ 12-25",
+      "points": [
+        "발칸인사이트 12월 24일 분석은 코소보가 올해 조기총선과 새 대통령 선출로 정치 교착을 해소했지만 연말 정전 우려가 커졌다고 평가했습니다.",
+        "같은 매체의 12월 24일 칼럼은 불가리아 흑해 연안에 좌초한 버려진 러시아 그림자 선단 유조선 사건을 정부 무능의 상징으로 다뤘습니다.",
+        "발칸인사이트 12월 25일 기사는 북마케도니아에서 투자자 2명이 국가가 수십 년 전 수용했다고 주장하는 토지를 사들였으나 국가가 증거를 내놓지 못하고 있다고 전했습니다."
+      ],
+      "why": "이 권역은 연휴 중 큰 속보가 적었고, 에너지 안정과 행정 역량이 연말 쟁점으로 부각됐습니다. 세 건 모두 분석·기획 기사라 새 정책 결정은 확인되지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Kosovo Sorted Its Political Crisis in 2026, But Not Its Energy Problem", "url": "https://balkaninsight.com/2026/12/24/kosovo-sorted-its-political-crisis-in-2026-but-not-its-energy-problem/bi/", "lang": "EN" },
+        { "name": "Balkan Insight – Strange Tale of Stranded Tanker is a Metaphor for Rudderless Bulgaria", "url": "https://balkaninsight.com/2026/12/24/strange-tale-of-stranded-tanker-is-a-metaphor-for-rudderless-bulgaria/bi/", "lang": "EN" },
+        { "name": "Balkan Insight – In North Macedonia, Sharp-Eyed Investors to Benefit from Expropriation That Never Was", "url": "https://balkaninsight.com/2026/12/25/in-north-macedonia-sharp-eyed-investors-to-benefit-from-expropriation-that-never-was/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "루마니아 스네이크섬 북쪽 미확인 물체에 RO-ALERT 발령…핀란드 영공 사건에 연대 표명",
+      "countries": ["루마니아", "몰도바"],
+      "period": "2026-12-24 ~ 12-25",
+      "points": [
+        "RRI에 따르면 루마니아 국방부는 스네이크섬 북쪽 약 35km에서 미확인 물체를 포착했고, 툴체아주 동부 주민에게 드론 침입 가능성을 알리는 RO-ALERT 경보를 두 차례 보냈으며 상황을 계속 감시하고 있습니다.",
+        "댄 네쿨러에스쿠 외무장관(영문 표기 Dan Neculăescu)은 핀란드 영공 침범 사건과 관련해 모든 NATO 동맹국의 안보와 영토 보전에 대한 흔들림 없는 의지를 재확인했습니다.",
+        "RRI는 유럽 가스 가격이 12월 25일 기준 6주 연속 하락해 8월 이후 최저인 MWh당 64유로로 내려갔고 루마니아는 70유로라고 전했습니다. 12월 18일 OMV 페트롬과 로므가즈는 네프툰 딥 생산정 10개 시추를 마쳤습니다.",
+        "몰도바 관련 새 보도는 이번 RRI 요약에서 확인되지 않았고, 12월 18일 몰도바·우크라이나의 EU 가입 협상 진전을 루마니아 대통령이 지지했다는 기사가 배경입니다."
+      ],
+      "why": "루마니아 동부 국경은 흑해 드론 사건으로 경계가 계속되고 있습니다. 미확인 물체의 정체는 확인되지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "RRI – December 25, 2026", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/december-25-2026-update-id1098449.html", "lang": "EN" },
+        { "name": "RRI – 2027 budget passed by assuming government responsibility", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/2027-budget-passed-by-assuming-government-responsibility-id1097820.html", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "한화에어로스페이스가 폴란드와의 천무(호마르-K) 계약 2건의 종료일·금액 변경을 공시(12/22). 나브로츠키 대통령의 러시아 제재법 거부권(12/22) 이후 새 전개는 확인되지 않았습니다.",
+    "체코": "EU 집행위가 두코바니 5·6호기 국가보조금을 최종 승인(12/22)했고, Expats.cz 12/26은 독감 등 겹친 유행으로 입원 약 1,000명 보도와 성탄 생활 기사 위주였습니다.",
+    "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음. 이번 점검 매체에서 슬로바키아 전용 소식은 열람하지 못했습니다.",
+    "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 텔렉스 12/24의 EU 2027년 우크라이나 지원 분열 분석이 직전 배경입니다.",
+    "에스토니아": "국방부의 징집 연령 16세 하향 검토, 오데사·다마스쿠스 명예영사관 개설, 핀란드 영공 사건에 NB8 연대 성명 참여(ERR, 키이우인디펜던트 12/25).",
+    "라트비아": "린케비치 대통령 성탄 메시지(LSM 12/25), 핀란드 영공 사건에 NB8 연대 성명 참여. 그 밖의 새 현안은 LSM 첫 화면에서 확인되지 않았습니다.",
+    "리투아니아": "남부 드론 훈련센터 계획에 주민 반대(LRT 12/26), 핀란드 영공 사건에 NB8 연대 성명 참여.",
+    "슬로베니아": "Sloveniatimes는 403으로 접근하지 못했고 최근 48시간 내 주요 보도 확인되지 않음.",
+    "크로아티아": "최근 48시간 내 주요 보도 확인되지 않음. Total Croatia News 12/23은 크로아티아항공 오시예크 노선 중단과 식품 가격이 유로존 평균을 웃돈다는 기사를 실었습니다.",
+    "세르비아": "12/27 대통령 선거(샤이치치·다치치·카리치), 진보당 보이콧, 베오그라드 시장 샤피치 석방(발칸인사이트 12/24~25, EWB 12/25).",
+    "보스니아 헤르체고비나": "연방 총리 니크시치 등 7명 부패 혐의 기소 확정, SDA·SNSD 신속한 정부 구성 합의(12/23), 보스니아 광산 Visca 노동자 임금 체불로 작업 중단, 연방 11월 산업생산 1.8% 증가(N1 12/25).",
+    "몬테네그로": "최근 48시간 내 신규 보도 확인되지 않음. 12/24 만디치 의회 의장이 장관 체포를 하이브리드 공격이라 주장한 건은 직전 브리핑에서 다뤘습니다.",
+    "코소보": "발칸인사이트 12/24 분석은 올해 조기총선과 새 대통령으로 정치 교착이 해소됐지만 전력난 우려가 커졌다고 평가했습니다.",
+    "알바니아": "최근 48시간 내 주요 보도 확인되지 않음.",
+    "북마케도니아": "투자자 2명이 국가가 수용했다는 토지를 매입했으나 국가가 증거를 내놓지 못한다는 보도(발칸인사이트 12/25).",
+    "불가리아": "BTA는 403으로 접근하지 못했습니다. 발칸인사이트 12/24 칼럼은 흑해 연안에 좌초한 러시아 그림자 선단 유조선을 정부 무능의 상징으로 다뤘습니다.",
+    "우크라이나": "성탄 휴전 종료 직후 키이우 에너지 시설 공격으로 1명 사망 13명 부상(12/26), 휴전 중에도 헤르손·자포리자 피해, 트럼프의 패트리엇 발언(키이우인디펜던트 12/25~26).",
+    "벨라루스": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "몰도바": "최근 48시간 내 주요 보도 확인되지 않음. 배경으로 12월 18일 EU 가입 협상 진전이 있었습니다.",
+    "루마니아": "스네이크섬 북쪽 미확인 물체에 RO-ALERT 두 차례 발령, 핀란드 사건에 연대 표명, 유럽 가스 가격 8월 이후 최저(RRI 12/25)."
+  },
+  "note": "작성 기준: 2026-12-26 저녁(한국시간). 직전 브리핑(12월 25일) 이후 새 전개 중심으로 작성했습니다. Kyiv Independent, RRI, LSM, LRT, ERR, Notes from Poland, Balkan Insight, EWB, Expats.cz, Total Croatia News, Telex, N1 첫 화면을 읽었고 BTA와 Sloveniatimes는 403으로 접근하지 못했습니다. Notes from Poland는 12월 23일 이후, Telex는 12월 24일 이후 갱신이 없었고, EWB 12월 25일 기사는 앞부분만 읽을 수 있었습니다. 키이우 공격, 핀란드 사건, 두코바니 보조금 승인, 한화 천무 변경, 북한군 조형물은 본문을 열어 확인했습니다. 한국 관련 검색 결과: 체코 두코바니 EU 승인·한수원 입찰 공고, 한화 폴란드 천무 계약 변경, 북한군 쿠르스크 조형물은 확인됐고, 헝가리 배터리(삼성SDI·SK온)·루마니아 한화·우크라이나 재건은 최근 48시간 신규 사건을 찾지 못했습니다. 천무 변경 건은 디펜스포스트 보도 기준이며 한국 매체 본문은 열지 못했습니다. 아직 결과가 나오지 않은 사안: 12/27 세르비아 대통령 선거, 핀란드 영공 사건 조사, 12/30 이후 예정 휴전의 이행."
+}
