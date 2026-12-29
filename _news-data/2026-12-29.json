@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-29",
+  "home": [0, 1, 2],
+  "overview": "12월 29일 우크라이나는 러시아가 약 70발 규모의 대규모 미사일 공격을 준비 중이라고 경고했고, 12월 30일 포로 700명 교환이 예고됐습니다. 12월 28일 슬로바키아 피초 총리가 모스크바에서 푸틴 대통령과 만나 EU의 러시아 가스 단계적 퇴출 계획을 비판했습니다. 푸틴은 같은 날 핀란드 대통령에게 순항미사일의 영공 침범이 기술적 결함 때문이라고 인정했습니다. 한국 관련으로는 12월 22일 EU가 체코 두코바니 신규 원전 보조금 계획을 최종 승인했다는 소식이 확인됐습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "우크라이나 정보당국, 러시아 ‘대규모 공습’ 임박 경고…12월 30일 포로 700명 교환 예고",
+      "countries": ["우크라이나"],
+      "period": "2026-12-28 ~ 12-29",
+      "points": [
+        "키이우인디펜던트에 따르면 우크라이나 군 정보총국 수장 이바셴코는 12월 28일 러시아가 약 70발 규모의 미사일로 에너지·상수도·교통 기반시설을 노린 대규모 공습을 준비 중이라고 밝혔습니다. 시비하 외무장관은 수백 대의 드론이 동원될 수도 있다며 유엔·나토 등에 공식 서한을 보낸다고 했습니다.",
+        "연말 휴전 3차례 중 두 번째 휴전은 키이우 시간 12월 30일 오후 11시 1분부터 1월 1일 오후 11시 1분까지로 보도됐습니다(전 브리핑의 일정 표기 차이는 이 기사 기준으로 정리). 젤렌스키 대통령은 러시아가 첫 번째 때처럼 두 번째 휴전도 훼손하려 한다고 주장했고, 약속된 패트리엇 요격미사일 인도가 지연됐다고 말했습니다.",
+        "협상 대표 아라하미아는 12월 28일 우크라이나군 포로 700명이 12월 30일 교환으로 귀환한다고 밝혔습니다. 약 2주 전에는 양측 합계 1,002명이 교환됐습니다.",
+        "12월 28~29일 하르키우주에서 드론 공격으로 민간인 4명이 숨졌고, 수미주 쇼스트카에서는 대피소 입구 공격으로 3명이 숨졌다고 관계 당국이 밝혔습니다."
+      ],
+      "why": "휴전 직전 러시아가 대규모 공습을 준비한다는 경고가 나오면서 연말 휴전이 실제로 지켜질지 불투명합니다. 공습 준비와 피해 수치는 우크라이나 측 발표이며 독립 검증되지 않았습니다.",
+      "korea": "12월 29일 기준 북한군 파병이나 한국 기업의 우크라이나 재건과 관련한 신규 확인 보도는 없었습니다. 참고로 12월 25일 북한 국영매체는 러시아 쿠르스크에 북한군 참전 기념물이 세워졌다고 전했습니다(코리아타임스).",
+      "sources": [
+        { "name": "Kyiv Independent – Russia preparing another massive strike, Ukraine's military intelligence warns as New Year ceasefire approaches", "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/", "lang": "EN" },
+        { "name": "Kyiv Independent – 700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says", "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/", "lang": "EN" },
+        { "name": "Kyiv Independent – Russian drone attack kills 4 civilians in Kharkiv Oblast", "url": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/", "lang": "EN" },
+        { "name": "Korea Times – Russia unveils monument marking N. Korean troops' participation in war with Ukraine", "url": "https://www.koreatimes.co.kr/world/20261225/russia-unveils-monument-marking-n-korean-troops-participation-in-war-with-ukraine-kcna", "lang": "KR" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "피초 슬로바키아 총리, 모스크바서 푸틴 회담…EU 러시아 가스 퇴출 계획 비판",
+      "countries": ["슬로바키아"],
+      "period": "2026-12-28",
+      "points": [
+        "키이우인디펜던트에 따르면 피초 총리는 12월 28일 모스크바 크렘린에서 푸틴 대통령과 만났습니다. 전날 제기된 비공개 방러설이 사실로 확인된 것입니다.",
+        "피초 총리는 2027년 러시아산 가스를 단계적으로 퇴출하려는 EU 계획에 대해 우리가 승인하지 않은 결의이며 옳다고 보지 않는다고 말했고, EU에도 러시아가 필요하다는 취지로 언급했습니다(AP 인용).",
+        "푸틴 대통령은 에너지 안보와 경제협력이 의제였다며 전쟁 이후 양국 교역이 줄었다고 말했고, 피초 총리에게 우크라이나 상황을 설명하겠다고 했습니다.",
+        "야당 진보슬로바키아당의 시메치카 대표는 이번 방문이 의회 승인을 받지 않았다고 비판했습니다. 슬로바키아와 헝가리는 EU 러시아 가스 금지를 뒤집으려 EU 사법재판소에 소송을 낸 상태라고 합니다."
+      ],
+      "why": "EU·NATO 회원국 총리가 전쟁 중 푸틴과 직접 만나 EU 에너지 정책에 반대 입장을 낸 것은 2027년 러시아 가스 퇴출을 앞둔 EU 내 균열을 보여 줍니다. 회담 후속 합의 여부는 확인되지 않았습니다.",
+      "korea": "슬로바키아 직접 관련은 확인되지 않았습니다. 참고로 같은 권역의 체코에서는 12월 22일 EU 집행위가 한수원이 수주한 두코바니 신규 원전 5·6호기에 대한 체코 정부의 국가보조금 지원계획을 최종 승인했고, 한수원은 보조기기 첫 입찰 사전공고에 들어가 2027년 1월 정식 공고, 하반기 계약을 계획한다고 밝혔습니다(세계일보 12/24).",
+      "sources": [
+        { "name": "Kyiv Independent – Slovak PM Fico meets Putin in Moscow, criticizes EU plans to ban Russian gas", "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/", "lang": "EN" },
+        { "name": "세계일보 – 두코바니 원전 EU 국가보조금 승인 관련 보도", "url": "https://www.segye.com/newsView/20261223519223", "lang": "KR" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "푸틴, 핀란드 대통령에 순항미사일 영공 침범은 기술적 결함 인정…에스토니아 전문가 ‘신뢰할 이유 없다’",
+      "countries": ["에스토니아"],
+      "period": "2026-12-28",
+      "points": [
+        "키이우인디펜던트와 ERR에 따르면 푸틴 대통령은 12월 28일 스투브 핀란드 대통령과 약 45분 통화하며 러시아 순항미사일이 기술적 결함으로 핀란드 영공에 들어왔다고 인정했습니다. 핀란드 측은 12월 23일 격추된 물체를 Kh-101로 판단했습니다.",
+        "스투브 대통령은 러시아에 사건 전모 설명과 조사 협조를 요구했고, 러시아가 라도가호 상공에서 미사일 격추를 시도했으나 실패했다고 밝혔다고 ERR이 전했습니다. 핀란드 국경경비대는 12월 29일 러시아 측과 만날 예정입니다.",
+        "ERR에 실린 인터뷰에서 에스토니아 국제방위안보센터(ICDS)의 크리스티 라이크 소장은 푸틴의 말을 믿을 이유가 없고 억지는 러시아의 약속이 아니라 방공망에서 나온다고 말했습니다.",
+        "ERR은 12월 28일 에스토니아 총리가 미국의 쿠바 공격이 우크라이나 전쟁에서 관심을 돌린다고 말했다고도 전했습니다."
+      ],
+      "why": "NATO 회원국 영공에 러시아 미사일이 들어온 사건에 대해 러시아가 이례적으로 오류를 인정했지만 사과는 없었고, 발트·북유럽의 대응 수위와 방공 태세 논의가 이어질 전망입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Kyiv Independent – Putin tells Finnish president Russian missile entered its airspace by mistake", "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/", "lang": "EN" },
+        { "name": "ERR – Expert: No reason to trust Putin's words on Finland missile breach", "url": "https://news.err.ee/1610235610/expert-no-reason-to-trust-putin-s-words-on-finland-missile-breach", "lang": "EN" },
+        { "name": "ERR – Estonian PM: US attack on Cuba diverting attention from Ukraine war", "url": "https://news.err.ee/1610235121/estonian-pm-us-attack-on-cuba-diverting-attention-from-ukraine-war", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "세르비아 대선 이후 정권 이행 본격화…1월 새 대통령·새 정부 예상",
+      "countries": ["세르비아"],
+      "period": "2026-12-28 ~ 12-29",
+      "points": [
+        "유럽웨스턴발칸(EWB)은 12월 28일 사이치치 당선이 세르비아 정치 전환의 다음 단계이며 새 대통령과 새 정부가 모두 1월에 들어설 것으로 예상된다고 전했습니다.",
+        "발칸인사이트에 따르면 노비사드 시내버스 사장이 직원들이 근무 중 정치 집회에 참석하도록 방조한 혐의로 체포됐습니다(12/28).",
+        "발칸인사이트는 12월 29일 학생 명단의 대선·총선 승리가 이전과 다른 통치 방식을 요구한다는 논평을 실었습니다.",
+        "사이치치 득표율은 매체별 예비 집계가 83.7%(CRTA, 전 브리핑)와 86.6%(RRI) 등으로 엇갈려 최종 확정치를 기다려야 합니다."
+      ],
+      "why": "14년 집권한 진보당이 밀려난 뒤 1월 정부 구성이 다음 관건이며, 공공기관 인사·수사 문제에서 새 정권의 방향이 드러날 전망입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "European Western Balkans – New step in Serbia's political transition as Radomir Saičić wins presidency", "url": "https://europeanwesternbalkans.com/2026/12/28/new-step-in-serbias-political-transition-as-radomir-saicic-wins-presidency/", "lang": "EN" },
+        { "name": "Balkan Insight – Serbian City Bus Chief Arrested for Enabling Staff to Attend Political Rallies While 'at Work'", "url": "https://balkaninsight.com/2026/12/28/serbian-city-bus-chief-arrested-for-enabling-staff-to-attend-political-rallies-while-at-work/bi/", "lang": "EN" },
+        { "name": "Balkan Insight – Serbia's Historic Elections Offer a Lesson in Democracy", "url": "https://balkaninsight.com/2026/12/29/serbias-historic-elections-offer-a-lesson-in-democracy/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "알바니아 전 외무장관 ‘시위가 아니라 정부가 EU 가입을 막고 있다’",
+      "countries": ["알바니아"],
+      "period": "2026-12-29",
+      "points": [
+        "발칸인사이트가 12월 29일 실은 인터뷰에서 디트미르 부샤티 전 외무장관은 시위가 알바니아의 EU 가입을 위협하는 것이 아니라 시위 원인을 해결하지 못하는 정부가 위험 요인이라고 말했습니다.",
+        "그는 시위대가 가입 절차가 지금까지 해결하지 못한 개혁을 요구하고 있다며 권력 집중, 부패와 조직범죄, 경제 불평등, 사회 양극화를 주요 불만으로 꼽았습니다.",
+        "에디 라마 총리는 시위와 경찰과의 충돌이 가입 절차를 훼손한다고 주장하며 2030년까지 가입 완료를 목표로 하고 있습니다. 시위는 2026년 5월 말부터 이어졌다고 합니다.",
+        "인터뷰는 유료 기사여서 전문은 확인하지 못했습니다."
+      ],
+      "why": "연말에도 시위와 EU 가입 속도를 둘러싼 정부·야권의 책임 공방이 계속돼 2027년 가입 협상 국면의 정치 변수가 될 수 있습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Democracy 'Suffocated': Albanian Ex-Minister Says Govt Holding Back EU Accession", "url": "https://balkaninsight.com/2026/12/29/democracy-suffocated-albanian-ex-minister-says-govt-holding-back-eu-accession/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "루마니아, 2027 예산 의회 책임 신임 절차 진행…드론 경보 속 방공 점검",
+      "countries": ["루마니아"],
+      "period": "2026-12-28",
+      "points": [
+        "RRI 12월 28일 소식란에 따르면 정부가 2027년 예산 패키지에 대해 의회 합동회의에서 책임을 지겠다고 선언했습니다. 세부 수치는 소식란에 없었고, 12월 29일 예정이던 헌법재판소 예산 제소 심리 결과는 확인하지 못했습니다.",
+        "RRI는 12월 28일 총리와 국방장관이 보르체아의 86공군기지를 방문해 즉응태세와 흑해 대응 시간을 논의했다고 전했습니다.",
+        "RRI 분석 기사 Christmas with Drones는 성탄 연휴 동안 루마니아와 몰도바에서 드론 관련 경보가 잇따랐다고 전했습니다.",
+        "RRI는 EU 가입 20주년에 루마니아가 결속기금 755억 유로, 공동농업정책 486억 유로를 받았고 실질 GDP가 56.1% 늘었다는 유럽위원회 자료를 소개했습니다."
+      ],
+      "why": "예산 통과 절차와 헌재 판단이 연초 재정 운용을 좌우하고, 흑해·도나우 접경 드론 경보는 연휴에도 계속되고 있습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "RRI – December 28, 2026 UPDATE", "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-28-2026-update-id1099043.html", "lang": "EN" },
+        { "name": "RRI – Christmas with Drones", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/christmas-with-drones-id1098884.html", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "12/26 우크라이나 접경 미엥트키에 마을에 떨어진 물체는 러시아 Geran-5 제트 드론일 가능성이 크다고 검찰이 밝혔고 격추되지 않아 논란입니다. 러시아는 독일 레이더를 들이면 폴란드·루마니아가 표적이 될 것이라고 경고했습니다(Notes from Poland 12/28).",
+    "체코": "12/22 EU가 두코바니 신규 원전 5·6호기 국가보조금 계획을 최종 승인했고 한수원은 보조기기 입찰에 착수합니다(세계일보). Expats.cz 12/29는 자선 기부 환불 사기 문자 주의, 불꽃놀이 판매 감소 등 생활 기사 위주였습니다.",
+    "슬로바키아": "피초 총리가 12/28 모스크바에서 푸틴과 만나 EU의 러시아 가스 퇴출 계획을 비판했습니다(키이우인디펜던트).",
+    "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 텔렉스 최신 기사는 12/24이며, 헝가리는 슬로바키아와 함께 EU 러시아 가스 금지에 소송을 낸 상태로 보도됐습니다.",
+    "에스토니아": "ERR 12/28: 국립오페라 감독 해임, 연 6700만 유로 겨울 에너지 요금 보상안 서명, 푸틴의 핀란드 미사일 해명에 대한 전문가 불신 등이 보도됐습니다.",
+    "라트비아": "LSM 12/29는 리가 주차 요금·특혜 재검토, 재생에너지 전력 비중 EU 1위, 켈메니 제빵사 우크라이나 호밀빵 지원 지속 등 사회·경제 단신이었습니다.",
+    "리투아니아": "LRT 이사회의 사장 해임 추진에 직원들이 이사회 의장 사임을 요구하고 의회가 법적 절차 문제를 논의했습니다. 고속도로 대규모 개선 계획도 보도됐습니다(LRT 12/28~29).",
+    "슬로베니아": "접속 차단(403)으로 Sloveniatimes를 열람하지 못했고 최근 48시간 내 주요 보도 확인되지 않음.",
+    "크로아티아": "Total Croatia News 최신 기사는 12/23이며 크로아티아항공의 오시예크 운항 중단, 식품 가격이 유로존 평균을 넘어섰다는 보도가 있었습니다. 최근 48시간 내 주요 보도는 확인되지 않음.",
+    "세르비아": "사이치치 당선 후 1월 새 정부 구성이 예상되고, 노비사드 시내버스 사장이 정치 집회 참석 방조 혐의로 체포됐습니다(EWB·발칸인사이트).",
+    "보스니아 헤르체고비나": "정부 구성이 교착 상태이고(EWB 12/28), 노발리치 전 연방 총리가 출소했으며, 물가가 11월 전년 대비 6.4% 올랐습니다(N1). 발칸인사이트는 중국인 이주민 납치 사건 재판 기사를 보도했습니다.",
+    "몬테네그로": "최근 48시간 내 신규 보도 확인되지 않음. N1은 몬테네그로 법원이 전쟁범죄 징역 20년을 확정했다고 전했습니다.",
+    "코소보": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "알바니아": "전 외무장관 부샤티가 시위가 아닌 정부가 EU 가입을 막는다고 비판했습니다(발칸인사이트 12/29).",
+    "북마케도니아": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "불가리아": "BTA 접속이 차단(403)되어 확인하지 못했고 최근 48시간 내 주요 보도 확인되지 않음.",
+    "우크라이나": "러시아의 대규모 공습 준비 경고, 12/30 포로 700명 교환 예고, 하르키우·쇼스트카 드론 공격 사망(키이우인디펜던트 12/28~29).",
+    "벨라루스": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "몰도바": "최근 48시간 내 신규 보도 확인되지 않음. RRI는 연휴 중 루마니아·몰도바에서 드론 경보가 잦았다고 전했습니다.",
+    "루마니아": "정부가 2027 예산에 의회 책임을 선언했고 총리·국방장관이 공군기지를 점검했습니다(RRI 12/28)."
+  },
+  "note": "작성 기준: 2026-12-29 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, LSM, RRI, ERR, LRT, EWB, Expats.cz, Total Croatia News, Telex, N1 첫 화면을 읽었고 피초-푸틴, 핀란드 미사일, 알바니아, 폴란드 드론 기사는 본문을 확인했습니다. BTA와 Sloveniatimes는 접속 차단(403)으로 열람하지 못했고 Total Croatia News는 12/23, Telex는 12/24 이후 갱신이 없었습니다. RRI 소식란에는 세르비아 사이치치 득표율 86.6%라는 수치가 있어 CRTA 83.7%와 다르며 최종 개표 결과는 확인하지 못했습니다. 한국 관련 검색(폴란드 방산, 체코 원전, 헝가리 배터리, 북한군/재건): 12/22 EU의 두코바니 5·6호기 보조금 최종 승인과 한수원 입찰 착수(세계일보)가 확인됐고, 헝가리는 11월 기사에서 SK온·삼성SDI 환경 규제 과징금과 SK온 보조금 제외가 보도됐으나 최근 48시간 내 새 사건은 없었습니다. 그 외 폴란드 방산·북한군 관련 새 사건은 찾지 못했습니다. 아직 결과가 나오지 않은 사안: 12/30~1/1 휴전 이행과 포로 교환, 러시아의 대규모 공습, 핀란드-러시아 조사 협의, 루마니아 헌재와 예산 절차, 세르비아 최종 개표와 정부 구성."
+}
