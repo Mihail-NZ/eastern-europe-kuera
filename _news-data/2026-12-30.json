@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-30",
+  "home": [0, 1, 4],
+  "overview": "12월 30일 러시아가 새해 휴전 시작 몇 시간 전 우크라이나 전역에 미사일·드론 공격을 가해 현지 당국 집계로 하루 새 8명이 숨졌습니다. 폴란드에서는 투스크 총리가 12월 26일 추락한 드론이 러시아 것이라며 증거를 크렘린에 보내겠다고 했고, 코소보 쿠르티 총리는 세르비아 신정부의 코소보 정책을 지켜보겠다고 신중론을 폈습니다. 한국 관련으로는 한화에어로스페이스의 폴란드 천무 계약 기간·금액 변경(12월 22일 보도)이 확인됐습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "새해 휴전 몇 시간 전 러시아 대규모 공습…우크라이나 하루 새 8명 사망·56명 부상",
+      "countries": ["우크라이나"],
+      "period": "2026-12-29 ~ 12-30",
+      "points": [
+        "키이우인디펜던트가 12월 30일 전한 현지 당국 발표에 따르면 지난 하루 동안 러시아의 공격으로 8명이 숨지고 어린이 3명을 포함해 최소 56명이 다쳤습니다. 지역별로 자포리자 5명 사망·24명 부상, 도네츠크 2명 사망·7명 부상, 하르키우 11명 부상, 키이우 4명 부상 등이 보고됐습니다.",
+        "새해 휴전은 키이우 시간 12월 30일 오후 11시 1분부터 1월 1일 오후 11시 1분까지로 보도됐습니다. 러시아는 휴전 시작 몇 시간 전 대규모 미사일·드론 공격을 했고, 공격은 이날 오전 10시 기준으로도 이어지고 있었습니다.",
+        "드니프로페트롭스크주에서 대규모 정전이 났고 오데사 대부분 지역의 전기·난방·수도가 끊겼습니다. 크리비리흐 광산에서는 정전으로 광부 223명이 지하에 갇혔고 오전 8시 20분 기준 146명이 남아 있다고 현지 당국이 밝혔습니다.",
+        "12월 28일 우크라이나 정보당국이 경고한 대규모 공습이 실제 이뤄졌는지, 그리고 12월 30일 예고된 포로 700명 교환이 진행됐는지는 이 시점에 확인하지 못했습니다."
+      ],
+      "why": "휴전 직전에 에너지·수도 기반시설 공격이 이어져 휴전이 실제로 지켜질지 불투명합니다. 피해 수치는 우크라이나 측 발표이며 기사 내 지역별 합계와 전체 사망자 수가 일치하지 않아 집계 기준이 다를 수 있습니다.",
+      "korea": "12월 30일 기준 북한군 파병이나 한국 기업의 우크라이나 재건과 관련한 새로운 확인 보도는 찾지 못했습니다.",
+      "sources": [
+        { "name": "Kyiv Independent – Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine", "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/", "lang": "EN" },
+        { "name": "Kyiv Independent – Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins", "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "투스크 폴란드 총리 ‘추락 드론은 분명 러시아산’…푸틴 부인에 증거 크렘린에 보내겠다",
+      "countries": ["폴란드"],
+      "period": "2026-12-26 ~ 12-29",
+      "points": [
+        "Notes from Poland에 따르면 12월 26일 우크라이나에서 폴란드 영공으로 들어온 무인기가 흐루비에슈프 인근 미엔트키에-콜로니아 마을에 떨어져 건물이 파손됐고, 12월 28일 검찰은 터보제트 엔진을 단 러시아 Geran-5 공격용 드론일 가능성이 크다고 밝혔습니다.",
+        "푸틴 대통령은 12월 28일 핀란드에 떨어진 러시아 미사일은 기술적 오작동 때문이라고 인정하면서도, 폴란드에 떨어진 드론이 러시아 것이라는 주장은 사실이 아니라고 부인했습니다.",
+        "투스크 총리는 12월 29일 각료회의에서 드론 사진 3장을 공개하며 기체 번호로 최근 제조된 러시아 드론임을 확인했다고 말했고, 증거를 크렘린에 보내 의심의 여지가 없게 하겠다고 했습니다.",
+        "셰모니아크 장관은 군 방첩청(SKW)과 검찰이 러시아 Geran-5라는 데 의심이 없다고 밝혔습니다. 12월 28일에는 러시아가 독일 레이더를 유치하는 폴란드·루마니아가 첫 표적이 될 것이라고 경고했다는 보도도 있었습니다."
+      ],
+      "why": "러시아 무인기·미사일의 NATO 영공 침범을 두고 폴란드와 러시아의 사실 공방이 이어지며, 폴란드가 증거를 공개적으로 제시해 NATO 차원 논의로 번질 수 있습니다.",
+      "korea": "한화에어로스페이스의 폴란드 천무(호마르-K) 계약이 변경됐다고 디펜스포스트가 12월 22일 전했습니다. 2022년 11월 1차 계약은 종료일이 2027년 11월에서 2029년 11월 30일로 연장되고 금액이 0.2% 줄어 약 5조 4,000억 원이 됐으며, 2024년 4월 2차 계약은 2030년 6월 30일로 8개월 늘고 금액이 4% 늘어 약 2조 3,400억 원이 됐습니다. 두 계약 합계는 약 7조 3,800억 원으로 805억 원 늘었고 변경 사유와 연도별 인도량은 공개되지 않았습니다. 이번 드론 사건 자체가 한국 기업이나 교민에 미친 영향은 확인되지 않았습니다.",
+      "sources": [
+        { "name": "Notes from Poland – Downed drone unequivocally Russian and I'll send evidence to Kremlin, says Polish PM after Putin denial", "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/", "lang": "EN" },
+        { "name": "Notes from Poland – Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators", "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/", "lang": "EN" },
+        { "name": "The Defense Post – Poland, Hanwha Extend Chunmoo Rocket Launcher Contracts Into 2030", "url": "https://thedefensepost.com/2026/12/22/poland-hanwha-rocket-launcher/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "리투아니아, 러시아 제재 회피 도운 혐의 5명 기소…러시아 군수산업에 장비 공급 의혹",
+      "countries": ["리투아니아"],
+      "period": "2026-12-29",
+      "points": [
+        "LRT에 따르면 금융범죄수사국(FNTT)은 12월 29일 러시아 국적 3명과 리투아니아 국적 2명이 외국 국가를 도와 리투아니아에 대항한 혐의와 국제 제재 우회 혐의로 기소됐다고 밝혔고, 전원 재판 전 구금 상태입니다.",
+        "수사 당국은 러시아인들이 리투아니아에 세운 회사 2곳을 전선 기업으로 이용했고 러시아 정보기관의 임무를 수행했을 가능성이 있다고 봅니다.",
+        "러시아 군수산업에 우선순위가 높은 장비를 공급하려고 홍콩·중국·튀르키예·태국·UAE의 중개 회사를 거쳐 EU 내 거래처와 계약한 것으로 의심됩니다.",
+        "12월 말 FNTT와 경찰 대테러부대가 11곳을 압수수색해 문서, 디지털 기기, 10만 유로 이상 현금, 금화와 보석을 확보했습니다."
+      ],
+      "why": "제재 회피가 단순 무역 범죄가 아니라 러시아 정보기관 연계 안보 사건으로 다뤄지고 있어, EU 내 우회 수출 단속 강화 논의로 이어질 수 있습니다. 혐의는 수사 당국의 주장이며 재판 결과는 나오지 않았습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "LRT – Five suspected of helping Russia evade sanctions and undermine Lithuania's security", "url": "https://www.lrt.lt/en/news-in-english/19/3159125/five-suspected-of-helping-russia-evade-sanctions-and-undermine-lithuania-s-security", "lang": "EN" },
+        { "name": "LRT – Lithuanian president signs country's 2027 budget – key points", "url": "https://www.lrt.lt/en/news-in-english/19/3160114/lithuanian-president-signs-country-s-2027-budget-key-points", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "보스니아, 연방 총리 출소·물가 6.4% 상승…정부 구성은 교착",
+      "countries": ["보스니아 헤르체고비나"],
+      "period": "2026-12-28 ~ 12-29",
+      "points": [
+        "N1에 따르면 노발리치 전 연방 총리가 형기의 3분의 2를 복역하고 12월 28일 출소해 지지자들의 환영을 받았습니다.",
+        "N1은 11월 소비자물가가 전년 동월 대비 6.4% 올랐고 무역적자가 68억 유로에 달했다고 12월 29일 전했습니다.",
+        "사라예보 캔턴 총리 지명자가 12월 29일 내각 명단을 발표하고 공기업 감사를 약속했습니다. 하호리나 스키센터 이사회장은 바냐루카 공항에서 구금됐습니다.",
+        "유럽웨스턴발칸은 12월 28일 보스니아 정부 구성이 교착된 이유를 분석한 기사를 실었으며, 본문은 확인하지 못했습니다."
+      ],
+      "why": "중앙정부 구성이 막힌 가운데 고물가와 무역적자가 겹치고 있어 새해 정치·경제 부담이 커질 전망입니다.",
+      "korea": "",
+      "sources": [
+        { "name": "N1 – Consumer prices in Bosnia rise 6.4 percent year-on-year in November", "url": "https://n1info.ba/english/news/consumer-prices-in-bosnia-rise-64-percent-year-on-year-in-november/", "lang": "EN" },
+        { "name": "N1 – Former FBiH PM Novalic walks free from jail", "url": "https://n1info.ba/english/news/photo-video-former-fbih-pm-novalic-walks-free-from-jail-after-serving-two-thirds-of-sentence-to-a-spectacular-welcome/", "lang": "EN" },
+        { "name": "European Western Balkans – Why Bosnia and Herzegovina's government formation remains at a standstill", "url": "https://europeanwesternbalkans.com/2026/12/28/why-bosnia-and-herzegovinas-government-formation-remains-at-a-standstill/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "쿠르티 코소보 총리, 세르비아 ‘민주적 변화’에 신중…대통령은 대화 재개 촉구",
+      "countries": ["코소보"],
+      "period": "2026-12-29",
+      "points": [
+        "발칸인사이트에 따르면 쿠르티 총리는 세르비아 신정부(학생 명단)의 코소보 입장을 아직 알 수 없으니 조금 기다려야 한다고 말했습니다.",
+        "세르비아 대통령에 당선된 사이치치 의원이 세르비아 헌법을 근거로 코소보를 일시적으로 점령된 영토라고 부른 사실이 기사에 언급됐고, 기사는 이를 집권 진보당의 기존 입장과 비슷하다고 전했습니다.",
+        "코소보 대통령은 2011년 EU 중재로 시작된 대화를 재개해야 하며 최종 목표는 상호 인정이고 법적 구속력 있는 포괄 합의여야 한다고 촉구했습니다.",
+        "크로아티아 총리는 사이치치 당선을 축하하며 세르비아 정부가 구성되는 즉시 실종자 문제 등 현안을 논의할 준비가 됐다고 밝혔습니다."
+      ],
+      "why": "세르비아 정권 교체가 코소보와의 관계 정상화 협상에 어떤 변화를 줄지가 새해 발칸 외교의 관건입니다. 기사 속 대통령 이름 표기는 번역 과정에서 혼선이 있어 원문 확인이 필요합니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Kosovo's PM Kurti Voices Caution Over Serbia's 'Democratic Change'", "url": "https://balkaninsight.com/2026/12/29/kosovos-pm-kurti-voices-caution-over-serbias-democratic-change/bi/", "lang": "EN" },
+        { "name": "European Western Balkans – New step in Serbia's political transition as Radomir Saičić wins presidency", "url": "https://europeanwesternbalkans.com/2026/12/28/new-step-in-serbias-political-transition-as-radomir-saicic-wins-presidency/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "루마니아 대통령 2027 예산 서명…헌재 위헌 소송 기각, 갈라치 드론 경보 6회",
+      "countries": ["루마니아"],
+      "period": "2026-12-29",
+      "points": [
+        "RRI에 따르면 니쿠쇼르 단 대통령이 12월 29일 2027년 국가예산안과 사회보장예산안에 서명했고, 야당 AUR이 제기한 헌법재판소 위헌 소송은 기각됐습니다.",
+        "2027년 목표는 경제성장률 1.9%, 재정적자 GDP 대비 5.3%, 정부부채 상한 GDP의 63%입니다.",
+        "루마니아는 회복탄력성계획(NRRP)에 따라 약 42억 유로를 받아 총 배정액의 약 89%를 수령했습니다. 내무부는 에스토니아·독일 기업과 순찰선·항공기 구매 계약 2건(5,660만 유로)을 맺었습니다.",
+        "12월 29일 갈라치군에서 드론 영공 진입 가능성으로 공습 경보가 6회 발령됐고, 이사차–오를리브카 도나우강 페리 운항이 일시 중단됐습니다."
+      ],
+      "why": "예산 절차의 법적 걸림돌이 해소돼 연초 재정 운용이 가능해졌지만, 도나우 접경 드론 경보가 연말에도 반복되고 있습니다.",
+      "korea": "",
+      "sources": [
+        { "name": "RRI – December 29, 2026 UPDATE", "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-29-2026-update-id1099309.html", "lang": "EN" },
+        { "name": "RRI – New EU funding for Romania", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/new-eu-funding-for-romania-id1099140.html", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "투스크 총리가 12/29 추락 드론은 러시아 Geran-5라며 증거를 크렘린에 보내겠다고 했고, 극우 브라운 대표에게 녹색 물질을 던진 활동가가 기소됐습니다(Notes from Poland). 한화에어로스페이스 천무 계약 기간·금액 변경은 12/22 보도됐습니다.",
+    "체코": "Expats.cz 12/30: 미국의 쿠바 공습 후 프라하 미 대사관 앞 시위, 담배 규제 강화, 외식 물가 등 생활 기사가 보도됐습니다. 체코는 에스토니아·스웨덴과 함께 우크라이나에 기관차를 기증했습니다(키이우인디펜던트 12/29). 두코바니 원전 5·6호기 EU 보조금 승인(12/22)이 배경입니다.",
+    "슬로바키아": "최근 48시간 내 신규 주요 보도 확인되지 않음. 12/28 피초 총리의 푸틴 회담이 직전 주요 소식이었습니다.",
+    "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 텔렉스 영문판 최신 기사는 12/24였습니다.",
+    "에스토니아": "ERR: 마디세 대통령이 신뢰의 위기가 가장 큰 위협이라고 말했고, 에스토니아 해변에 드론 잔해가 계속 떠밀려 오고 있으며 실업률이 6년 만의 최저로 내려갔습니다. 1월 1일부터 차량 말소 수수료가 15유로에서 800유로로 오릅니다.",
+    "라트비아": "LSM 12/29~30: 독감 유행 선포, 국경용 드론·대드론 장비 구매 예정, 쿨베르그스 총리가 권한을 낭비할 위험이 있다는 전문가 진단, 재무부의 2027년 성장 전망이 보도됐습니다.",
+    "리투아니아": "러시아 제재 회피 혐의 5명 기소, 대통령의 2027 예산 서명, 사상 최대 국방예산이 약속을 못 지킨다는 비판, 외교장관의 이란 억류 자국민 논의 등이 보도됐습니다(LRT 12/29~30).",
+    "슬로베니아": "접속 차단(403)으로 Sloveniatimes를 열람하지 못했고 최근 48시간 내 주요 보도 확인되지 않음.",
+    "크로아티아": "Total Croatia News 최신 기사는 12/23이었고 최근 48시간 내 주요 보도 확인되지 않음. 플렌코비치 총리는 세르비아 정부가 구성되는 즉시 실종자 문제 등을 논의할 준비가 됐다고 밝혔습니다(발칸인사이트).",
+    "세르비아": "사이치치 당선 이후 코소보 쿠르티 총리는 신중론을, 크로아티아 총리는 대화 용의를 밝혔습니다. 1월 새 정부 구성이 예상됩니다(발칸인사이트·EWB).",
+    "보스니아 헤르체고비나": "노발리치 전 연방 총리 출소, 11월 물가 6.4% 상승, 무역적자 68억 유로, 사라예보 캔턴 내각 발표 등이 보도됐습니다(N1).",
+    "몬테네그로": "N1 12/29: 몬테네그로 법원이 보스니아크 민간인 대상 전쟁범죄 징역 20년 판결을 유지했습니다.",
+    "코소보": "쿠르티 총리가 세르비아 신정부의 코소보 입장을 더 지켜봐야 한다고 했고, 대통령은 EU 중재 대화 재개를 촉구했습니다(발칸인사이트 12/29).",
+    "알바니아": "발칸인사이트 12/30: 보호 습지가 투자자에게 넘어가 고급 주거 단지가 들어선다는 탐사 기사가 나왔습니다. 12/29 전 외무장관 부샤티는 정부가 EU 가입을 막고 있다고 비판했습니다.",
+    "북마케도니아": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "불가리아": "BTA 접속 차단(403)으로 확인하지 못했습니다. 발칸인사이트 12/30은 개혁파 바르나 시장이 지역 세력의 저항을 받고 있으며 2027년 대도시 선거의 전초전이 될 수 있다고 전했습니다.",
+    "우크라이나": "휴전 직전 러시아 공습으로 하루 새 8명 사망·56명 부상, 오데사 정전·단수, 키이우 정전 보고. 우크라이나 합참은 러시아군 누적 손실을 1,713,144명으로 발표했습니다(키이우인디펜던트 12/30).",
+    "벨라루스": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "몰도바": "최근 48시간 내 신규 보도 확인되지 않음. 루마니아 RRI는 연휴 중 몰도바 접경 드론 경보가 잦았다고 전한 바 있습니다.",
+    "루마니아": "단 대통령이 2027 예산에 서명했고 헌재 위헌 소송은 기각됐으며 갈라치군에서 드론 공습 경보가 6회 발령됐습니다(RRI 12/29)."
+  },
+  "note": "작성 기준: 2026-12-30 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, RRI, LSM, LRT, ERR, EWB, Expats.cz, Total Croatia News, Telex, N1 첫 화면을 읽었고 폴란드 드론, 우크라이나 공습, 코소보, 리투아니아, 루마니아 기사는 본문을 확인했습니다. BTA와 Sloveniatimes는 접속 차단(403)으로 열람하지 못했고 Total Croatia News는 12/23, Telex는 12/24 이후 갱신이 없었습니다. 한국 관련 검색(폴란드 방산, 체코 원전, 우크라이나 재건·북한군): 한화에어로스페이스 폴란드 천무 계약 기간·금액 변경(디펜스포스트 12/22)과 EU의 두코바니 보조금 승인(세계일보 12/23)을 확인했고, 북한군·재건·헝가리 배터리·루마니아 관련 최근 48시간 내 새 사건은 찾지 못했습니다. 폴란드 관련 기사의 한국 출처는 영문 매체 한 곳뿐입니다. 코소보 기사는 대통령 이름 표기가 불확실해 이름을 쓰지 않았습니다. 아직 결과가 나오지 않은 사안: 12/30~1/1 휴전 이행과 포로 교환, 폴란드의 러시아 증거 전달 이후 대응, 세르비아 새 정부 구성과 코소보 대화, 보스니아 정부 구성."
+}
