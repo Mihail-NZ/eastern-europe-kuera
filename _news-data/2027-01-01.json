@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-01",
+  "home": [0, 2, 3],
+  "overview": "1월 1일 미국 중재 새해 휴전이 끝나는 날까지 우크라이나 합참은 러시아의 위반을 5,700건 넘게 집계했고, 사상자도 이어졌습니다. 리투아니아는 오늘부터 6개월간 EU 이사회 의장국을 맡았고, 보스니아는 EU 성장계획 기금 3억 7,390만 유로의 유예기간이 어제 끝나 상실 여부가 주목됩니다. 한국 관련으로는 우크라이나 측이 북한군 누적 사상자를 7,000명 넘게 추산했다는 보도와 체코 두코바니 원전의 EU 보조금 승인 후속 동향이 확인됐습니다.",
+  "stories": [
+    {
+      "region": "top",
+      "title": "새해 휴전 마지막 날까지 러시아 위반 5,700건 집계…민간인 사상자 이어져",
+      "countries": ["우크라이나"],
+      "period": "2026-12-30 ~ 2027-01-01",
+      "points": [
+        "키이우인디펜던트에 따르면 우크라이나 합참은 1월 1일 오전 8시 기준 러시아의 휴전 위반이 5,726건이라고 밝혔습니다. 드론 공격 4,681건, 포격 990건, 공격 작전 55건입니다. 두 번째 미국 중재 휴전은 12월 30일 오후 11시 1분에 시작해 1월 1일 오후 11시 1분까지입니다.",
+        "합참은 지난 하루 민간인 6명이 숨지고 15명이 다쳤다고 했고, 지역 당국은 도네츠크에서 3명 사망·6명 부상, 하르키우시에서 16세 소년 사망 등을 전했습니다. 우크라이나 측은 자국군이 휴전을 지키고 있다고 주장했습니다.",
+        "12월 31일에는 포로 350명이 귀환해 새해 교환 2단계(전체로는 4번째 단계)가 진행됐습니다. 젤렌스키 대통령은 신년사에서 2026년에 3,738명이 포로 생활에서 돌아왔다고 했습니다.",
+        "같은 날 EU의 러시아산 LNG 수입 금지가 시행됐고, 젤렌스키는 잘루즈니 전 주영대사의 해임을 공식화했습니다."
+      ],
+      "why": "단기 휴전 중에도 대규모 위반과 사상자가 보고돼 전면 휴전 전망은 여전히 불투명합니다. 위반·사상자 수치는 우크라이나 측 발표이며 러시아 측 입장은 확인하지 못했습니다.",
+      "korea": "뉴시스(12/31, VOA 인용)에 따르면 우크라이나 국방정보국은 북한군 누적 사상자를 7,058명(복귀 불가 2,251명)으로 추산했고, 누적 파병은 약 2만 5,000명, 현재 쿠르스크 2선 부대에 약 8,500명이 있다고 밝혔습니다. 우크라이나 측 추산이며 독립 검증은 되지 않았고, 한국 정부의 공식 반응은 확인하지 못했습니다.",
+      "sources": [
+        { "name": "Kyiv Independent – Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day", "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/", "lang": "EN" },
+        { "name": "Kyiv Independent – Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says", "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/", "lang": "EN" },
+        { "name": "뉴시스 – 북한군 우크라전 사상자 7000명 이상", "url": "https://www.newsis.com/view/NISX20261231_0003930377", "lang": "KR" }
+      ]
+    },
+    {
+      "region": "v4",
+      "title": "체코 두코바니 원전: EU 국가보조금 최종 승인 뒤 한수원 기자재 입찰 1월 착수",
+      "countries": ["체코"],
+      "period": "2026-12-22 ~ 2027-01-01",
+      "points": [
+        "세계일보 보도에 따르면 EU 집행위는 12월 22일 두코바니 신규 원전 5·6호기에 대한 체코 정부의 국가보조금 지원계획을 최종 승인했다고 밝혔습니다. 이로써 건설비 전액에 대한 체코 정부의 저금리 대출이 가능해진 것으로 전해졌습니다.",
+        "집행위는 한수원의 설계·조달·시공 공급사 선정 절차도 EU 공공조달 규정에 부합한다고 판단했다고 보도됐습니다.",
+        "한수원은 2030년 3월까지 기계·전기·계측·배관 등 8개 분야 200여 개 품목을 순차 입찰할 계획이며, 첫 대상인 수소감지기는 1월 정식 공고 후 하반기 계약을 목표로 합니다.",
+        "체코 현지에서는 같은 기간 프라하 새해 전야 불꽃놀이 사고와 불법 폭죽 1.33톤 압수가 보도됐습니다(Expats.cz)."
+      ],
+      "why": "EU 보조금 승인으로 원전 사업의 자금·조달 절차상 큰 걸림돌이 걷혔고, 1월부터 국내외 기자재 입찰이 시작됩니다. 보도는 검색 요약 기준이며 일정은 한수원 발표로 재확인이 필요합니다.",
+      "korea": "한수원이 수주한 두코바니 5·6호기(APR1000 2기, 2025년 6월 본계약)의 자금 조달과 조달 절차의 적법성이 EU 차원에서 확인돼 한국 기업 참여 품목의 입찰이 1월부터 본격화됩니다. 건설허가 신청은 2027년 4월, 착공은 2029년 11월 계획으로 전해졌습니다.",
+      "sources": [
+        { "name": "세계일보 – EU, 한수원 공급사 선정 절차 정당성 재확인", "url": "https://www.segye.com/newsView/20261223517079", "lang": "KR" },
+        { "name": "Expats.cz – Prague's New Year's Eve marred by fatal fireworks incident and property damage", "url": "https://www.expats.cz/czech-news/article/prague-s-new-year-s-eve-marred-by-fatal-fireworks-incident-and-property-damage", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "baltic",
+      "title": "리투아니아, 오늘부터 6개월 EU 이사회 의장국…안보·확대·예산 협상이 과제",
+      "countries": ["리투아니아"],
+      "period": "2027-01-01",
+      "points": [
+        "LRT에 따르면 리투아니아는 1월 1일부터 6월 30일까지 EU 이사회 순회의장국을 맡습니다. 아일랜드로부터 약 50건의 입법 패키지를 넘겨받았습니다.",
+        "우선순위는 안보·회복력, 우크라이나·몰도바·서발칸 중심의 EU 확대, 경쟁력·혁신, 내부 안보·민주적 회복력, 인구 문제를 포함한 사회·보건 다섯 가지입니다.",
+        "가장 큰 과제는 2028~34년 EU 장기예산으로, 1월 중 특별 유럽이사회가 논의할 것으로 예상됩니다. 베버 EPP 대표는 의장국이 정직한 중재자가 돼야 한다고 했고, 잘리마스 의원(르뉴)은 우크라이나·몰도바 협상을 챕터 종결 단계로 옮기길 원한다고 말했습니다.",
+        "의장국 출범 직전인 12월 31일 요인경호 책임자가 직무정지됐고, 12월 30일 해임된 LRT 사장 건에 대해 EBU와 국경없는기자회가 비판 성명을 냈습니다."
+      ],
+      "why": "발트 국가가 EU 의제를 이끌게 되어 우크라이나 지원·확대와 국방 분야가 힘을 받을 수 있지만, 예산 협상은 회원국 간 이견이 커 성과는 6개월 뒤 판단해야 합니다.",
+      "korea": "",
+      "sources": [
+        { "name": "LRT – Results, not declarations: Lithuania takes on six-month EU presidency", "url": "https://www.lrt.lt/en/news-in-english/19/3161137/results-not-declarations-lithuania-takes-on-six-month-eu-presidency", "lang": "EN" },
+        { "name": "LRT – EBU, Reporters Without Borders criticize dismissal of LRT chief", "url": "https://www.lrt.lt/en/news-in-english/19/3161269/ebu-reporters-without-borders-criticize-dismissal-of-lrt-chief", "lang": "EN" },
+        { "name": "LRT – Lithuania's dignitary protection chief suspended ahead of EU Council presidency", "url": "https://www.lrt.lt/en/news-in-english/19/3161123/lithuania-s-dignitary-protection-chief-suspended-ahead-of-eu-council-presidency", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "wbalkan",
+      "title": "보스니아, EU 성장계획 유예기간 종료…3억 7,390만 유로 상실 여부 1월 15일 보고서에 달려",
+      "countries": ["보스니아 헤르체고비나"],
+      "period": "2026-12-30 ~ 2027-01-01",
+      "points": [
+        "N1이 전한 EU 대표부 발표에 따르면 보스니아는 2026년 성장계획 기금을 한 푼도 받지 못했고, 50개 개혁 단계에 걸린 3억 7,390만 유로(잔여 배정액의 38% 이상)의 유예기간이 12월 31일 끝났습니다.",
+        "상실이 확정되면 누적 손실은 약 4억 8,200만 유로로 원래 패키지의 약 44%입니다. 다만 이행보고서 제출 시한이 1월 15일이고 개혁을 이행하면 최대 9억 7,660만 유로까지 접근할 수 있어, 상실 여부는 아직 확인되지 않았습니다.",
+        "지급 전제인 대출·시설 협정이 서명되지 않았고 국가 조정관도 임명되지 않았으며, 이웃 서발칸 국가들은 합계 10억 유로 넘게 받았다고 EU 대표부는 밝혔습니다.",
+        "EU 특사 소레카는 12월 31일 2027년이 정체된 EU 가입 경로를 되살릴 기회라고 말했습니다. 같은 시기 연방정부는 2027년 최저임금을 1,064마르카로 올렸고 브레자 광부 임금은 1월 4일 지급하기로 합의됐습니다."
+      ],
+      "why": "정부 협의 부재로 EU 자금 수령 요건조차 못 갖춘 상태가 이어지고 있어 재정·가입 동력 모두 시험대에 올랐습니다. 최종 상실 여부는 1월 중순 이후 확인이 필요합니다.",
+      "korea": "",
+      "sources": [
+        { "name": "N1 – Bosnia ends 2026 with zero EU Growth Plan funds and faces losing 373.9 million today", "url": "https://n1info.ba/english/news/bosnia-ends-2026-with-zero-eu-growth-plan-funds-and-faces-losing-3739-million-today/", "lang": "EN" },
+        { "name": "N1 – EU envoy Soreca says 2027 offers fresh chance to revive Bosnia's stalled EU path", "url": "https://n1info.ba/english/news/eu-envoy-soreca-says-2027-offers-fresh-chance-to-revive-bosnias-stalled-eu-path/", "lang": "EN" },
+        { "name": "N1 – Agreement reached, Breza miners to receive November wages on January 4", "url": "https://n1info.ba/english/news/agreement-reached-breza-miners-to-receive-november-wages-on-january-4/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "sbalkan",
+      "title": "알바니아, 2026년 BIRN 결산: 보호구역 리조트 논란과 안면인식 도입 속 시위",
+      "countries": ["알바니아"],
+      "period": "2026-05 ~ 2027-01-01",
+      "points": [
+        "발칸인사이트가 1월 1일 낸 연말 결산에 따르면 2026년 5월 알바니아 보호구역 개발을 둘러싼 대규모 시위가 일어나 플라밍고 혁명으로 불렸습니다.",
+        "BIRN은 6월 4일 기사에서 재러드 쿠슈너와 연관된 고급 리조트 사업의 불투명한 이해관계를 보도했고, 9월 29일에는 보호구역 중심부에 리조트가 더 계획돼 있다고 전했습니다.",
+        "7월 24일에는 시위 지지자를 겨냥한 가짜 SNS 계정이 확인됐고, 12월 10일에는 반정부 시위 속에 안면인식 기술 도입이 보도됐습니다.",
+        "결산 페이지에는 토지 면적·투자액 같은 구체적 수치가 없어 확인하지 못했습니다."
+      ],
+      "why": "개발 이익과 환경 보호를 둘러싼 갈등이 시위와 감시 논란으로 번진 한 해였으며, 1월 1일 기사는 정리 성격이라 새로운 전개는 아닙니다.",
+      "korea": "",
+      "sources": [
+        { "name": "Balkan Insight – Power, Money and Influence: What BIRN Investigated in 2026", "url": "https://balkaninsight.com/2027/01/01/power-money-and-influence-what-birn-investigated-in-2026/uncategorized/", "lang": "EN" },
+        { "name": "Balkan Insight – The Year Flamingos Stalked the Streets of Albania's Capital", "url": "https://balkaninsight.com/2026/12/31/the-year-flamingos-stalked-the-streets-of-albanias-capital/bi/", "lang": "EN" }
+      ]
+    },
+    {
+      "region": "east",
+      "title": "루마니아, EU 가입 20주년…대통령 신년사 몰도바 포함 더 강한 EU 강조",
+      "countries": ["루마니아"],
+      "period": "2026-12-31 ~ 2027-01-01",
+      "points": [
+        "RRI에 따르면 니쿠쇼르 단 대통령은 12월 31일 신년 메시지에서 2007년 1월 1일 EU 가입 20주년을 기념했습니다.",
+        "대통령은 기대가 모두 충족되지는 않았고 혜택이 고르지 않았다고 인정하면서도, 자유로운 이동, EU 자금에 의한 인프라·문화유산 개선, 기업 경쟁력 향상을 성과로 꼽았습니다.",
+        "앞으로는 몰도바까지 포함하는 더 강한 EU를 지지하고, 경제력·혁신·기술 자립·안보를 우선하며 EU 결정을 이행하는 데 그치지 않고 형성하는 역할을 해야 한다고 했습니다.",
+        "12월 30일 RRI는 루마니아가 회복탄력성계획 배정액 대부분을 받았다고 전했습니다."
+      ],
+      "why": "가입 20주년을 맞아 루마니아가 EU 정책 형성 참여를 공식 목표로 내세웠고, 2027년 예산법이 1월 1일 발효됩니다.",
+      "korea": "",
+      "sources": [
+        { "name": "RRI – The Romanian President's New Year's Message", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/the-romanian-presidents-new-years-message-id1100058.html", "lang": "EN" },
+        { "name": "RRI – Romania: 20 Years in the EU", "url": "https://www.rri.ro/en/news-and-current-affairs/today-in-the-news/romania-20-years-in-the-eu-id1099680.html", "lang": "EN" }
+      ]
+    }
+  ],
+  "countries": {
+    "폴란드": "노트프롬폴란드 12/31: 미국 특사가 크라쿠프 유대인 공동체 부대표에 유죄 전력자가 임명된 데 비판을 제기했습니다. 한국 관련으로 K2·천무 계약 이행이 진행 중이나 최근 48시간 내 새 소식은 확인되지 않았습니다.",
+    "체코": "두코바니 원전 5·6호기 EU 보조금 승인 후속으로 한수원이 1월 기자재 입찰을 시작합니다. Expats.cz 1/1: 프라하 새해 전야 불꽃놀이 사고와 폭죽 1.33톤 압수가 보도됐습니다.",
+    "슬로바키아": "최근 48시간 내 주요 보도 확인되지 않음.",
+    "헝가리": "최근 48시간 내 주요 보도 확인되지 않음. 텔렉스 영문판 최신 기사는 12/24였습니다.",
+    "에스토니아": "12/30 헤렘 국방장관이 러시아가 국경에서 200km 안쪽 2차대전기 비행장을 복구하고 있다고 밝혔고(키이우인디펜던트), 2026년 출생아가 100년 만의 최저라는 ERR 보도가 있었습니다.",
+    "라트비아": "LSM 1/1: 쿨베르그스 총리와 린케비치스 대통령이 신년사를 냈고 2027년 달라지는 제도를 정리했습니다. 12/31 LSM 러시아어 서비스가 종료됐습니다.",
+    "리투아니아": "1/1 EU 이사회 의장국 출범. 12/31 EBU·국경없는기자회가 LRT 사장 해임을 비판했고 사회보험기금 Sodra 사이버공격으로 수천 개 계정 정보가 노출됐습니다. 이란에 억류된 2명 중 1명이 귀국 중이라고 총리가 밝혔습니다.",
+    "슬로베니아": "Sloveniatimes 접근이 막혀 확인하지 못함. 최근 48시간 내 주요 보도 확인되지 않음.",
+    "크로아티아": "Total Croatia News 1/1: 귀국 크로아티아인의 5년 면세·비자 혜택 안내 기사가 있었으나 주요 보도는 확인되지 않음.",
+    "세르비아": "EWB 12/31: 세르비아 내 EU 부정 인식 변화 방안 정책 보고서가 나왔고, 발칸인사이트 연말 결산은 집권당이 물러난 2026년을 돌아봤습니다.",
+    "보스니아 헤르체고비나": "EU 성장계획 유예기간이 12/31 종료됐고 1/15 이행보고서가 남았습니다. 12/31 BiH 법원이 네델코 엘렉에 조직범죄·자금세탁 혐의로 1개월 구금을 명령했고, 발칸인사이트는 코토르바로시 학살 혐의 준군사대원 4명 기소를 전했습니다.",
+    "몬테네그로": "최근 48시간 내 신규 주요 보도 확인되지 않음.",
+    "코소보": "최근 48시간 내 신규 주요 보도 확인되지 않음. 직전 소식은 12/30 항소법원의 전 정보국장 가시 사건 재심 명령입니다.",
+    "알바니아": "발칸인사이트 1/1: 보호구역 리조트 논란과 시위, 안면인식 도입 등 BIRN 2026년 조사 결산이 실렸습니다.",
+    "북마케도니아": "최근 48시간 내 신규 보도 확인되지 않음.",
+    "불가리아": "최근 48시간 내 주요 보도 확인되지 않음. BTA 첫 화면은 열람하지 않았습니다.",
+    "우크라이나": "새해 휴전 위반 5,726건 집계, 민간인 6명 사망·15명 부상(합참), EU의 러시아산 LNG 금지 시행, 12/31 포로 350명 2단계 교환, 전력 시설 공격으로 대규모 정전이 보도됐습니다(키이우인디펜던트).",
+    "벨라루스": "최근 48시간 내 벨라루스 자체 신규 보도 확인되지 않음. 리투아니아 LRT 12/31 인터뷰에서 티하놉스카야가 석방된 남편과의 관계와 빌뉴스를 떠나는 결정을 밝혔습니다.",
+    "몰도바": "최근 48시간 내 신규 보도 확인되지 않음. 리투아니아 EU 의장국 우선순위에 몰도바 가입 협상 진전이 포함됐습니다.",
+    "루마니아": "1/1 EU 가입 20주년. 단 대통령이 신년사에서 몰도바를 포함한 더 강한 EU를 강조했고 2027년 예산법이 발효됩니다(RRI)."
+  },
+  "note": "작성 기준: 2027-01-01 저녁(한국시간). Kyiv Independent, Notes from Poland, Balkan Insight, RRI, LSM, LRT, ERR, EWB, Expats.cz, Total Croatia News, Telex, N1 첫 화면을 읽었고 우크라이나 휴전·LRT 의장국·N1 보스니아·ERR 에스토니아 비행장·RRI 신년사 기사는 본문을 확인했습니다. BTA와 Sloveniatimes는 접근 실패(403)였고 Telex는 12/24 이후 갱신이 없었습니다. 한국 관련 검색: 체코 두코바니 EU 보조금 승인(세계일보 12/23, 검색 요약으로만 확인)과 북한군 사상자 추산(뉴시스 12/31, 본문 확인)을 반영했고, 폴란드 방산·헝가리·폴란드 배터리·우크라이나 재건은 최근 48시간 내 새 사건을 찾지 못했습니다. 아직 결과가 나오지 않은 사안: 1월 중 아부다비 협상, 1/5~7 세 번째 휴전, 보스니아 EU 기금 이행보고서(1/15), EU 장기예산 특별 유럽이사회."
+}
