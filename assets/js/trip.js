@@ -864,7 +864,7 @@ ${P.map((p, i) => `<g transform="translate(${p[0].toFixed(1)},${p[1].toFixed(1)}
     const cat = id => (SV.cats.find(c => c[0] === id) || [id, id])[1];
     return `<ul class="tp-sv">${list.map(({ it, at }) => {
       const slug = SV.countries[it.cc].slug;
-      const ph = it.img ? `<img src="${ROOT}${esc(it.img[0])}" alt="${esc(it.ko)}" width="${it.img[1]}" height="${it.img[2]}" loading="lazy" decoding="async"${it.img[2] > it.img[1] * 1.08 ? ' class="is-tall"' : ''}>` : '<span>사진 준비 중</span>';
+      const ph = it.img ? `<img src="${ROOT}${esc(it.img[0])}" alt="${esc(it.ko)}" width="${it.img[1]}" height="${it.img[2]}" loading="lazy" decoding="async"${it.img[2] > it.img[1] * 1.08 ? ' class="is-tall"' : ''}>` : `<span lang="und">${esc(it.lo || it.en)}</span>`;
       return `<li><a href="${ROOT}countries/${slug}/travel/index.html#sv-${it.id}">
   <span class="tp-sv-ph${it.img ? '' : ' is-empty'}">${ph}</span>
   <span class="tp-sv-b"><span class="tp-sv-c">${flagImg(it.cc)}${esc(N[it.cc].ko)} · ${esc(cat(it.c))}</span><strong>${esc(it.ko)}</strong><span class="tp-sv-w">${esc(it.w)}</span>
@@ -921,7 +921,7 @@ ${P.map((p, i) => `<g transform="translate(${p[0].toFixed(1)},${p[1].toFixed(1)}
   ${window.SOUVENIRS ? `<section class="tp-sec" id="souvenirs"><h2>이 루트에서 사 올 기념품</h2>
     <p class="tp-lead">지나가는 나라마다 머무는 기간에 맞춰 골랐고, 비슷한 상품(와인끼리, 꿀끼리 등)은 하나만 넣어 10개 이내로 추렸습니다. 기간 탭을 바꾸면 도시에 맞게 다시 고릅니다.</p>
     <div data-out="sv"></div>
-    <p class="tp-hint">카드를 누르면 나라별 쇼핑·기념품 페이지에서 구매처·반입 유의사항·사진 출처를 볼 수 있습니다. 사진은 Wikimedia Commons 자유 라이선스 사진입니다.</p></section>` : ''}
+    <p class="tp-hint">카드를 누르면 나라별 쇼핑·기념품 페이지에서 구매처·반입 유의사항·사진 출처를 볼 수 있습니다. 사진은 모두 자유 라이선스 사진입니다.</p></section>` : ''}
   ${ev.length ? `<section class="tp-sec" id="evidence"><h2>출처</h2>
     <ul class="tp-evlist">${ev.map(e => `<li><span class="tp-ev-t t-${{ 국내: 'ko', 해외: 'en', 교통: 'tr', 통계: 'st' }[e.type] || 'en'}">${esc(e.type)}</span><a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a></li>`).join('')}</ul></section>` : ''}
   <section class="tp-sec" id="more"><h2>관련 콘텐츠</h2>
@@ -977,7 +977,7 @@ ${P.map((p, i) => `<g transform="translate(${p[0].toFixed(1)},${p[1].toFixed(1)}
       out('legs').innerHTML = (vr.inLeg ? legHtml(vr.inLeg, '공항 도시에서 첫 숙박지까지의 이동입니다.') : '') + vr.legs.map(l => legHtml(l)).join('') + (vr.outLeg ? legHtml(vr.outLeg, '마지막 숙박지에서 출국 공항 도시까지의 이동입니다.') : '') || '<p>도시를 옮기지 않는 일정입니다.</p>';
       out('cur').textContent = vr.countries.map(x => `${N[x].ko} ${N[x].cur}`).join(' · ');
       if (out('sv')) out('sv').innerHTML = souvenirHtml(vr);
-      out('countries').innerHTML = vr.countries.map(x => (N[x].slug ? `<li><a href="${ROOT}countries/${N[x].slug}/travel/index.html">${flagImg(x)}${esc(N[x].ko)} 관광·여행 정보</a></li>` : `<li class="is-adj">${flagImg(x)}${esc(N[x].ko)} <small>국가 정보 페이지 준비 중</small></li>`)).join('');
+      out('countries').innerHTML = vr.countries.map(x => (N[x].slug ? `<li><a href="${ROOT}countries/${N[x].slug}/travel/index.html">${flagImg(x)}${esc(N[x].ko)} 관광·여행 정보</a></li>` : `<li class="is-adj">${flagImg(x)}${esc(N[x].ko)} <small>여행 루트에서만 소개하는 나라</small></li>`)).join('');
       drawMap(vr);
     }
     main.addEventListener('click', e => {

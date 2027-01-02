@@ -88,7 +88,7 @@ const site = {
     if (x.officialUrl) o.u = x.officialUrl;
     const wp = x.referenceUrls.filter(u => u !== x.officialUrl);
     if (wp.length) o.r = wp;
-    if (x.imageStatus === 'verified') { const m = man[x.id]; o.img = [x.imagePath, m.width, m.height, short(x.imageAuthor).slice(0, 80) || '저작자 표기 없음', x.imageLicense, x.imageLicenseUrl, x.imageSourceUrl]; }
+    if (x.imageStatus === 'verified') { const m = man[x.id]; o.img = [x.imagePath, m.width, m.height, short(x.imageAuthor).slice(0, 80) || '저작자 표기 없음', x.imageLicense, x.imageLicenseUrl, x.imageSourceUrl]; if (m.sample) o.img.push(m.sample); /* 예시 사진 */ }
     else o.ist = x.imageStatus;
     return o;
   })

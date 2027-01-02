@@ -2,25 +2,26 @@
  {
   "id": "ee-kalev-kama-chocolate",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kalev chocolate",
-    "Kalev kama"
-   ]
+   "file": "assets/images/souvenirs/ee/ee-kalev-kama-chocolate.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Kalev_Chocolates_Suur_T%C3%B5ll,_Piret,_leiger.jpg",
+   "title": "File:Kalev Chocolates Suur Tõll, Piret, leiger.jpg",
+   "author": "Liilia Moroz",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ee-maiasmokk-marzipan",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Maiasmokk marzipan",
-    "Tallinn marzipan figures",
-    "marzipan Tallinn"
-   ]
+   "file": "assets/images/souvenirs/ee/ee-maiasmokk-marzipan.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Elamu_Pikk_16_P%C3%BChavaimu_1_(2012).jpg",
+   "title": "File:Elamu Pikk 16 Pühavaimu 1 (2012).jpg",
+   "author": "cremona daniel",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -57,13 +58,13 @@
  {
   "id": "ee-saaremaa-juniper-syrup",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "juniper syrup",
-    "kadakasiirup",
-    "Saaremaa juniper"
-   ]
+   "file": "assets/images/souvenirs/ee/ee-saaremaa-juniper-syrup.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_fruits_-_Keila.jpg",
+   "title": "File:Juniperus communis fruits - Keila.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -97,26 +98,26 @@
  {
   "id": "ee-juniper-wood",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "juniper wood butter knife",
-    "juniper wood Saaremaa",
-    "kadakas puit"
-   ]
+   "file": "assets/images/souvenirs/ee/ee-juniper-wood.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Juniper_wood_pieces_and_1_cent_coin.jpg",
+   "title": "File:Juniper wood pieces and 1 cent coin.jpg",
+   "author": "Anonimski",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ee-muhu-embroidery",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Muhu embroidery",
-    "Muhu tikand",
-    "Muhu mittens"
-   ]
+   "file": "assets/images/souvenirs/ee/ee-muhu-embroidery.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Authentic_yellow_Muhu_skirt_fabric_2.jpg",
+   "title": "File:Authentic yellow Muhu skirt fabric 2.jpg",
+   "author": "Evlper",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -184,24 +185,26 @@
  {
   "id": "lv-skriveru-gotina",
   "image": {
-   "status": "missing",
-   "note": "후보는 있으나 검토에서 채택하지 않음",
-   "searchQueries": [
-    "Skrīveru gotiņa",
-    "Gotiņa candy"
-   ]
+   "file": "assets/images/souvenirs/lv/lv-skriveru-gotina.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Rpkk_prod_gotina1.jpg",
+   "title": "File:Rpkk prod gotina1.jpg",
+   "author": "Wolf77",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "lv-laima",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Laima chocolate",
-    "Laima Riga"
-   ]
+   "file": "assets/images/souvenirs/lv/lv-laima.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Laima_Riga_white_chocolate_caraway_seeds.jpg",
+   "title": "File:Laima Riga white chocolate caraway seeds.jpg",
+   "author": "GeoTrinity",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://www.laima.lv/"
@@ -210,25 +213,26 @@
  {
   "id": "lv-adazu-chips",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Ādažu čipsi",
-    "Adazu chips"
-   ]
+   "file": "assets/images/souvenirs/lv/lv-adazu-chips.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg",
+   "title": "File:Potato-Chips.jpg",
+   "author": "Evan-Amos for those who dont know, this guy wrote this",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "lv-riga-sprats",
   "image": {
-   "status": "missing",
-   "note": "후보는 있으나 검토에서 채택하지 않음",
-   "searchQueries": [
-    "Riga sprats",
-    "Rīgas šprotes",
-    "sprats tin Latvia"
-   ]
+   "file": "assets/images/souvenirs/lv/lv-riga-sprats.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BF%D1%80%D0%BE%D1%82%D1%8B_Canning.jpg",
+   "title": "File:Шпроты Canning.jpg",
+   "author": "Zeliotvankaizer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Sprat"
@@ -237,12 +241,13 @@
  {
   "id": "lv-rye-crisps",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "rupjmaize",
-    "Latvian rye bread"
-   ]
+   "file": "assets/images/souvenirs/lv/lv-rye-crisps.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Fried_Lithuanian_bread_with_garlic.JPG",
+   "title": "File:Fried Lithuanian bread with garlic.JPG",
+   "author": "Bearas",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -264,12 +269,13 @@
  {
   "id": "lv-plukt-tea",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "PLŪKT tea",
-    "Plukt tea Latvia"
-   ]
+   "file": "assets/images/souvenirs/lv/lv-plukt-tea.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Turaidas_mui%C5%BEas_pirts_telpa_(2).jpg",
+   "title": "File:Turaidas muižas pirts telpa (2).jpg",
+   "author": "Turaids",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -368,12 +374,13 @@
  {
   "id": "lt-grybukai",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Grybukai",
-    "Lithuanian mushroom cookies"
-   ]
+   "file": "assets/images/souvenirs/lt/lt-grybukai.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Meduoliniai_grybai,_Lietuva.JPG",
+   "title": "File:Meduoliniai grybai, Lietuva.JPG",
+   "author": "Bearas",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -393,12 +400,13 @@
  {
   "id": "lt-quince",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "svarainių sirupas",
-    "Chaenomeles syrup"
-   ]
+   "file": "assets/images/souvenirs/lt/lt-quince.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Japanese_quince_fruit_2015_G1.jpg",
+   "title": "File:Japanese quince fruit 2015 G1.jpg",
+   "author": "George Chernilevsky",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -418,12 +426,13 @@
  {
   "id": "lt-stakliskes-mead",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Stakliškės mead",
-    "Lithuanian mead midus"
-   ]
+   "file": "assets/images/souvenirs/lt/lt-stakliskes-mead.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Met_Flasche_und_Glas.jpg",
+   "title": "File:Met Flasche und Glas.jpg",
+   "author": "Stahlkocher",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -561,24 +570,26 @@
  {
   "id": "pl-sliwka-naleczowska",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Śliwka Nałęczowska",
-    "chocolate covered plum Solidarność"
-   ]
+   "file": "assets/images/souvenirs/pl/pl-sliwka-naleczowska.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Plums_in_chocolate,_Wawel.jpg",
+   "title": "File:Plums in chocolate, Wawel.jpg",
+   "author": "Kingaklos",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "pl-ptasie-mleczko",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Ptasie mleczko",
-    "Ptasie mleczko Wedel"
-   ]
+   "file": "assets/images/souvenirs/pl/pl-ptasie-mleczko.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Ptasie_mleczko_2007_by_RaBoe_02.jpg",
+   "title": "File:Ptasie mleczko 2007 by RaBoe 02.jpg",
+   "author": "Ra Boe",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Ptasie_mleczko"
@@ -658,13 +669,13 @@
  {
   "id": "pl-zakopane-slippers",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Zakopane sheepskin slippers",
-    "Gubałówka market",
-    "Zakopane market wool"
-   ]
+   "file": "assets/images/souvenirs/pl/pl-zakopane-slippers.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Kierpce_-_traditional_shoes_of_Beskid_and_Podhale_gorals.jpg",
+   "title": "File:Kierpce - traditional shoes of Beskid and Podhale gorals.jpg",
+   "author": "Marta Malina Moraczewska",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -682,23 +693,26 @@
  {
   "id": "pl-cztery-szpaki",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Cztery Szpaki"
-   ]
+   "file": "assets/images/souvenirs/pl/pl-cztery-szpaki.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Soap_P1140887.jpg",
+   "title": "File:Soap P1140887.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "pl-poster-prints",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Polish School of Posters",
-    "Polish poster"
-   ]
+   "file": "assets/images/souvenirs/pl/pl-poster-prints.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Muzeum_Plakatu_w_Wilanowie_011.JPG",
+   "title": "File:Muzeum Plakatu w Wilanowie 011.JPG",
+   "author": "Adrian Grycuk",
+   "license": "CC BY-SA 3.0 pl",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Polish_School_of_Posters"
@@ -707,13 +721,13 @@
  {
   "id": "pl-wawel-mieszanka",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Wawel chocolate",
-    "Mieszanka Krakowska",
-    "Wawel Kraków confectionery"
-   ]
+   "file": "assets/images/souvenirs/pl/pl-wawel-mieszanka.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_Cukierki_Micha%C5%82ki_z_Wawelu_Bia%C5%82e.jpg",
+   "title": "File:2023 Cukierki Michałki z Wawelu Białe.jpg",
+   "author": "Jacek Halicki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -733,12 +747,13 @@
  {
   "id": "cz-pardubice-pernik",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Pardubický perník",
-    "Pardubice gingerbread"
-   ]
+   "file": "assets/images/souvenirs/cz/cz-pardubice-pernik.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Pardubice,_M%C3%ADru_ave.jpg",
+   "title": "File:Pardubice, Míru ave.jpg",
+   "author": "Czech Wikipedia user Packa",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -784,12 +799,13 @@
  {
   "id": "cz-palava-wine",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Pálava wine",
-    "Pálava grape"
-   ]
+   "file": "assets/images/souvenirs/cz/cz-palava-wine.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:P%C3%A1lava_Grape_Cluster_in_South_Moravia.jpg",
+   "title": "File:Pálava Grape Cluster in South Moravia.jpg",
+   "author": "Arielle.desoucey",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/P%C3%A1lava_(grape)"
@@ -887,12 +903,13 @@
  {
   "id": "cz-krtek",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Krtek mole toy",
-    "Krteček plush"
-   ]
+   "file": "assets/images/souvenirs/cz/cz-krtek.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Kisvakond_-_Mole_-_Krtek_-_panoramio.jpg",
+   "title": "File:Kisvakond - Mole - Krtek - panoramio.jpg",
+   "author": "El Nino",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -915,12 +932,13 @@
  {
   "id": "sk-skalicky-trdelnik",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Skalický trdelník",
-    "trdelník Skalica"
-   ]
+   "file": "assets/images/souvenirs/sk/sk-skalicky-trdelnik.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:SkalickyTrdelnik.JPG",
+   "title": "File:SkalickyTrdelnik.JPG",
+   "author": "Zlerman",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Trdeln%C3%ADk"
@@ -955,12 +973,13 @@
  {
   "id": "sk-berry-jam",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "bilberry jam Slovakia",
-    "čučoriedkový džem"
-   ]
+   "file": "assets/images/souvenirs/sk/sk-berry-jam.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:LingonberryJam.jpeg",
+   "title": "File:LingonberryJam.jpeg",
+   "author": "The original uploader was Hephaestos at English Wikipedia .",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1004,12 +1023,13 @@
  {
   "id": "sk-cicmany",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Čičmany",
-    "Čičmany pattern"
-   ]
+   "file": "assets/images/souvenirs/sk/sk-cicmany.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%C4%8Ci%C4%8Dmany_%C4%8Ci%C4%8Dmany_Slovakia.jpg",
+   "title": "File:Čičmany Čičmany Slovakia.jpg",
+   "author": "Szombat78",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/%C4%8Ci%C4%8Dmany"
@@ -1018,12 +1038,13 @@
  {
   "id": "sk-drotarstvo",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "drotárstvo",
-    "Slovak wire craft tinker"
-   ]
+   "file": "assets/images/souvenirs/sk/sk-drotarstvo.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Budat%C3%ADnsky_z%C3%A1mok,_expoz%C3%ADcia_drot%C3%A1rstva_21.jpg",
+   "title": "File:Budatínsky zámok, expozícia drotárstva 21.jpg",
+   "author": "Palickap",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1098,11 +1119,13 @@
  {
   "id": "hu-eros-pista",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Erős Pista"
-   ]
+   "file": "assets/images/souvenirs/hu/hu-eros-pista.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Eros_Pista_termekfoto_uj.png",
+   "title": "File:Eros Pista termekfoto uj.png",
+   "author": "Losonczy Tamás",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1164,12 +1187,13 @@
  {
   "id": "hu-soproni-kekfrankos",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kékfrankos wine",
-    "Sopron wine"
-   ]
+   "file": "assets/images/souvenirs/hu/hu-soproni-kekfrankos.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Blaufr%C3%A4nkisch.jpg",
+   "title": "File:Blaufränkisch.jpg",
+   "author": "Scops~commonswiki",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1191,12 +1215,13 @@
  {
   "id": "hu-zsolnay",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Zsolnay eosin",
-    "Zsolnay porcelain"
-   ]
+   "file": "assets/images/souvenirs/hu/hu-zsolnay.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Zsolnay_eosin_glaze_vase_side.jpg",
+   "title": "File:Zsolnay eosin glaze vase side.jpg",
+   "author": "Tangerineduel",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Zsolnay",
@@ -1206,12 +1231,13 @@
  {
   "id": "hu-buso-mask",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Busó mask",
-    "Busójárás mask"
-   ]
+   "file": "assets/images/souvenirs/hu/hu-buso-mask.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bus%C3%B3j%C3%A1r%C3%A1s_(Moh%C3%A1cs),_2009.jpg",
+   "title": "File:Busójárás (Mohács), 2009.jpg",
+   "author": "Baráth Gábor Original uploader was Bennó at hu.wikipedia",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Bus%C3%B3j%C3%A1r%C3%A1s"
@@ -1269,24 +1295,26 @@
  {
   "id": "hu-sport-szelet",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Sport szelet"
-   ]
+   "file": "assets/images/souvenirs/hu/hu-sport-szelet.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Sportszelet1.jpg",
+   "title": "File:Sportszelet1.jpg",
+   "author": "Illustratedjc",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "si-piran-salt",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Piran fleur de sel",
-    "Sečovlje salt pans",
-    "Piranske soline"
-   ]
+   "file": "assets/images/souvenirs/si/si-piran-salt.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Salt_fields_near_Piran,_Slovenia_(19629102184).jpg",
+   "title": "File:Salt fields near Piran, Slovenia (19629102184).jpg",
+   "author": "Jeroen Komen from Utrecht, Netherlands",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://www.soline.si/"
@@ -1295,12 +1323,13 @@
  {
   "id": "si-pumpkin-oil",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "pumpkin seed oil",
-    "bučno olje"
-   ]
+   "file": "assets/images/souvenirs/si/si-pumpkin-oil.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbiskern%C3%B6lflaschen.jpg",
+   "title": "File:Kürbiskernölflaschen.jpg",
+   "author": "Benreis",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Pumpkin_seed_oil"
@@ -1309,24 +1338,26 @@
  {
   "id": "si-karst-honey",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kraški med",
-    "Slovenian honey"
-   ]
+   "file": "assets/images/souvenirs/si/si-karst-honey.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Miels_d%27Alsace_agriculture_biologique.jpg",
+   "title": "File:Miels d'Alsace agriculture biologique.jpg",
+   "author": "CClaude Truong-Ngoc",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "si-istrian-olive-oil",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Slovenian Istria olive oil",
-    "olive oil Slovenia"
-   ]
+   "file": "assets/images/souvenirs/si/si-istrian-olive-oil.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bottle_of_Extra_Virgin_Olive_Oil.jpg",
+   "title": "File:Bottle of Extra Virgin Olive Oil.jpg",
+   "author": "Mervat Salman",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1348,24 +1379,26 @@
  {
   "id": "si-teran",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Teran wine",
-    "Teran Kras"
-   ]
+   "file": "assets/images/souvenirs/si/si-teran.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Teran,_Croatian_Istria_(2016).jpg",
+   "title": "File:Teran, Croatian Istria (2016).jpg",
+   "author": "Silverije",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "si-medica",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "medica honey liqueur",
-    "Slovenian honey brandy"
-   ]
+   "file": "assets/images/souvenirs/si/si-medica.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Slovenian_Medeno_%C5%BEganje_bottled_from_Leskovica.png",
+   "title": "File:Slovenian Medeno žganje bottled from Leskovica.png",
+   "author": "Estrellato",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1413,24 +1446,26 @@
  {
   "id": "si-lepa-vida",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Lepa Vida Sečovlje",
-    "Lepa Vida thalasso"
-   ]
+   "file": "assets/images/souvenirs/si/si-lepa-vida.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Se%C4%8Dovlje-234887.jpg",
+   "title": "File:Sečovlje-234887.jpg",
+   "author": "pepe nero",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "si-pomelaj-cornhusk",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "corn husk weaving Slovenia",
-    "Pomelaj"
-   ]
+   "file": "assets/images/souvenirs/si/si-pomelaj-cornhusk.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Corn_husk_doll.jpg",
+   "title": "File:Corn husk doll.jpg",
+   "author": "John Morgan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://www.homofaber.com/en/artisans/pomelaj-cq97xe"
@@ -1439,12 +1474,13 @@
  {
   "id": "si-olm-plush",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "olm plush toy",
-    "Proteus anguinus toy"
-   ]
+   "file": "assets/images/souvenirs/si/si-olm-plush.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Proteus_anguinus_Postojnska_Jama_Slovenija.jpg",
+   "title": "File:Proteus anguinus Postojnska Jama Slovenija.jpg",
+   "author": "Boštjan Burger",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1462,13 +1498,13 @@
  {
   "id": "hr-pag-salt",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Pag salt",
-    "Solana Pag",
-    "Paška sol"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-pag-salt.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:PA%C5%A0KA_SOL_7_1.jpg",
+   "title": "File:PAŠKA SOL 7 1.jpg",
+   "author": "Solana Pag",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1488,11 +1524,13 @@
  {
   "id": "hr-paprenjak",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Paprenjak"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-paprenjak.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Paprenjak_biscuit.jpg",
+   "title": "File:Paprenjak biscuit.jpg",
+   "author": "Julia Underwood",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Paprenjak"
@@ -1514,24 +1552,26 @@
  {
   "id": "hr-istrian-olive-oil",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Istrian olive oil",
-    "olive oil Istria"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-istrian-olive-oil.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Huile_d%27olive_01.jpg",
+   "title": "File:Huile d'olive 01.jpg",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "hr-maraschino",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Maraschino Maraska",
-    "Maraschino liqueur"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-maraschino.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Maraschino_Maraska_Bottle.jpg",
+   "title": "File:Maraschino Maraska Bottle.jpg",
+   "author": "AlMare",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Maraschino"
@@ -1555,12 +1595,13 @@
  {
   "id": "hr-pag-lace",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Pag lace",
-    "Paška čipka"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-pag-lace.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%A1ka_%C4%8Dipka.JPG",
+   "title": "File:Paška čipka.JPG",
+   "author": "SpeedyGonsales",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Pag_lace"
@@ -1609,24 +1650,26 @@
  {
   "id": "hr-sestine-umbrella",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Šestine umbrella",
-    "Šestinski kišobran"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-sestine-umbrella.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Dolac_Zagreb_18062011_2_roberta_f.jpg",
+   "title": "File:Dolac Zagreb 18062011 2 roberta f.jpg",
+   "author": "Roberta F.",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "hr-croata-tie",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Croata necktie",
-    "cravat Croatia"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-croata-tie.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Tie_collection.jpg",
+   "title": "File:Tie collection.jpg",
+   "author": "Ana_Cotta",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://www.croata.hr/"
@@ -1635,49 +1678,52 @@
  {
   "id": "hr-hvar-lavender",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Hvar lavender",
-    "lavender Hvar"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-hvar-lavender.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:J32_771_Lavendel.jpg",
+   "title": "File:J32 771 Lavendel.jpg",
+   "author": "Falk2",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "hr-vucedol-dove",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Vučedol dove replica",
-    "Vučedolska golubica replika",
-    "Vučedol dove souvenir"
-   ]
+   "file": "assets/images/souvenirs/hr/hr-vucedol-dove.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Vucedol_Culture_ceramic_dove_maximized.jpg",
+   "title": "File:Vucedol Culture ceramic dove maximized.jpg",
+   "author": "LZMK",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ba-zlatna-dzezva",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Zlatna džezva",
-    "Bosnian coffee"
-   ]
+   "file": "assets/images/souvenirs/ba/ba-zlatna-dzezva.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bosnian_coffee_(13926468997).jpg",
+   "title": "File:Bosnian coffee (13926468997).jpg",
+   "author": "Michał Huniewicz",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ba-rahat-lokum",
   "image": {
-   "status": "missing",
-   "note": "후보는 있으나 검토에서 채택하지 않음",
-   "searchQueries": [
-    "rahat lokum Sarajevo",
-    "Bosnian coffee lokum"
-   ]
+   "file": "assets/images/souvenirs/ba/ba-rahat-lokum.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:A_plate_of_Turkish_Delight.jpg",
+   "title": "File:A plate of Turkish Delight.jpg",
+   "author": "BorgQueen ( talk ) ( Uploads )",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1697,12 +1743,13 @@
  {
   "id": "ba-ajvar",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "ajvar jar",
-    "ajvar"
-   ]
+   "file": "assets/images/souvenirs/ba/ba-ajvar.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%98%D0%B2%D0%B0%D1%80_%D0%B2%D0%BE_%D1%82%D0%B5%D0%B3%D0%BB%D0%B0.jpg",
+   "title": "File:Ајвар во тегла.jpg",
+   "author": "Ivan.trpkov",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1736,13 +1783,13 @@
  {
   "id": "ba-copper-dzezva",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "džezva copper Sarajevo",
-    "Kazandžiluk",
-    "Bosnian coffee set copper"
-   ]
+   "file": "assets/images/souvenirs/ba/ba-copper-dzezva.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bosnian_cezves.jpg",
+   "title": "File:Bosnian cezves.jpg",
+   "author": "Ekaterina Kvelidze",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1810,11 +1857,13 @@
  {
   "id": "ba-sevdalinka",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "sevdalinka"
-   ]
+   "file": "assets/images/souvenirs/ba/ba-sevdalinka.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_Nada_Mamula,_Tv_emisija_Sjelo_na_vrelu_Bosne,_1962.jpg",
+   "title": "File:Stevan Kragujevic, Nada Mamula, Tv emisija Sjelo na vrelu Bosne, 1962.jpg",
+   "author": "Stevan Kragujević",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Sevdalinka"
@@ -1823,12 +1872,13 @@
  {
   "id": "rs-leskovac-ajvar",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Leskovački ajvar",
-    "ajvar Serbia"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-leskovac-ajvar.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Ajvar,_Srbija.jpg",
+   "title": "File:Ajvar, Srbija.jpg",
+   "author": "Verica 1966",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Ajvar"
@@ -1852,24 +1902,26 @@
  {
   "id": "rs-vanilice",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "vanilice cookies",
-    "vanilice"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-vanilice.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Doma%C4%87e_vanilice.jpg",
+   "title": "File:Domaće vanilice.jpg",
+   "author": "Milena Djurasovic",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "rs-kitnikez",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "kitnikez",
-    "quince cheese"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-kitnikez.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Catalonia_Codonyat-tall.JPG",
+   "title": "File:Catalonia Codonyat-tall.JPG",
+   "author": "Friviere",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1919,12 +1971,13 @@
  {
   "id": "rs-pirot-kilim",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Pirot kilim",
-    "Pirotski ćilim"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-pirot-kilim.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Pirot_carpet,_%22dulovi_na_lancu%22.jpg",
+   "title": "File:Pirot carpet, \"dulovi na lancu\".jpg",
+   "author": "Orjen",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Pirot_carpet"
@@ -1946,12 +1999,13 @@
  {
   "id": "rs-kovacica-naive",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kovačica naive art",
-    "Kovačica painting"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-kovacica-naive.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Kova%C4%8Dica_Gallery_of_Naive_Art.jpg",
+   "title": "File:Kovačica Gallery of Naive Art.jpg",
+   "author": "Stefan Perkovic",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -1984,12 +2038,13 @@
  {
   "id": "rs-sirogojno",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Sirogojno sweater",
-    "Sirogojno knitwear"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-sirogojno.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Etno-Selo-Sirogojno.JPG",
+   "title": "File:Etno-Selo-Sirogojno.JPG",
+   "author": "Katastrofa",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2009,24 +2064,26 @@
  {
   "id": "rs-tesla-museum",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Nikola Tesla Museum Belgrade"
-   ]
+   "file": "assets/images/souvenirs/rs/rs-tesla-museum.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Belgrade_(48820181342).jpg",
+   "title": "File:Belgrade (48820181342).jpg",
+   "author": "Rico van Manen",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "me-bar-olive",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Stara maslina Bar",
-    "olive oil Montenegro",
-    "Bar olive tree"
-   ]
+   "file": "assets/images/souvenirs/me/me-bar-olive.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Oliva_in_Bar.jpg",
+   "title": "File:Oliva in Bar.jpg",
+   "author": "Кокан",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2059,24 +2116,26 @@
  {
   "id": "me-mountain-honey",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Montenegro honey",
-    "mountain honey Durmitor"
-   ]
+   "file": "assets/images/souvenirs/me/me-mountain-honey.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Honey-miel.jpg",
+   "title": "File:Honey-miel.jpg",
+   "author": "Emmanuel Boutet",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "me-vranac",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Vranac wine",
-    "Vranac Plantaže"
-   ]
+   "file": "assets/images/souvenirs/me/me-vranac.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Vranac_Crnogoski_(Plantaze,_2011).jpg",
+   "title": "File:Vranac Crnogoski (Plantaze, 2011).jpg",
+   "author": "Wikiarius",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Vranac"
@@ -2085,12 +2144,13 @@
  {
   "id": "me-medovaca",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "medovača",
-    "medovaca honey rakija"
-   ]
+   "file": "assets/images/souvenirs/me/me-medovaca.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Hrvatski_doma%C4%87e_rakije.JPG",
+   "title": "File:Hrvatski domaće rakije.JPG",
+   "author": "Wikiarius",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2109,24 +2169,26 @@
  {
   "id": "me-kotor-prints",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kotor cats museum",
-    "Kotor cat souvenir"
-   ]
+   "file": "assets/images/souvenirs/me/me-kotor-prints.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_cat_in_Kotor,_Montenegro.jpg",
+   "title": "File:Street cat in Kotor, Montenegro.jpg",
+   "author": "Trish Hartmann",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "me-olive-wood",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "olive wood spoon",
-    "olive wood kitchenware"
-   ]
+   "file": "assets/images/souvenirs/me/me-olive-wood.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Olivenholz-Brettchen.jpg",
+   "title": "File:Olivenholz-Brettchen.jpg",
+   "author": "Koppi2",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2171,12 +2233,13 @@
  {
   "id": "xk-sar-honey",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Šar Mountains honey",
-    "Sharr honey"
-   ]
+   "file": "assets/images/souvenirs/xk/xk-sar-honey.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Honey_comb.jpg",
+   "title": "File:Honey comb.jpg",
+   "author": "Merdal at Turkish Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2196,12 +2259,13 @@
  {
   "id": "xk-prizren-lokum",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "lokum Prizren",
-    "Turkish delight"
-   ]
+   "file": "assets/images/souvenirs/xk/xk-prizren-lokum.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Lokum_(Turkish_Delight).jpg",
+   "title": "File:Lokum (Turkish Delight).jpg",
+   "author": "ProjectManhattan",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2221,12 +2285,13 @@
  {
   "id": "xk-raki",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "raki Kosovo",
-    "rakia bottle"
-   ]
+   "file": "assets/images/souvenirs/xk/xk-raki.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Raki_Rrushi_nga_Eko_Hotel_Marub.jpg",
+   "title": "File:Raki Rrushi nga Eko Hotel Marub.jpg",
+   "author": "Kleadahari",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2261,24 +2326,26 @@
  {
   "id": "xk-kilim",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kosovo kilim",
-    "Albanian kilim"
-   ]
+   "file": "assets/images/souvenirs/xk/xk-kilim.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:26_Ciutadella_de_Berat_(K%C3%ABshtjella_e_Beratit),_kilims_vora_el_mur_est_de_l%27acr%C3%B2polis.jpg",
+   "title": "File:26 Ciutadella de Berat (Kështjella e Beratit), kilims vora el mur est de l'acròpolis.jpg",
+   "author": "Enric",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "xk-goddess-replica",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Goddess on the Throne replica",
-    "Hyjnesha në Fron souvenir"
-   ]
+   "file": "assets/images/souvenirs/xk/xk-goddess-replica.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Prishtina_Goddess_on_the_Throne_(cropped).jpg",
+   "title": "File:Prishtina Goddess on the Throne (cropped).jpg",
+   "author": "Albinfo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2339,24 +2406,26 @@
  {
   "id": "mk-lokum",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "lokum Skopje",
-    "Turkish delight"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-lokum.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Lokum_(Brussels).jpg",
+   "title": "File:Lokum (Brussels).jpg",
+   "author": "Tamorlan",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "mk-halva",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "halva tahini",
-    "halva"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-halva.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Halawe_tahinniye.jpg",
+   "title": "File:Halawe tahinniye.jpg",
+   "author": "Mauro Cateb",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2376,24 +2445,26 @@
  {
   "id": "mk-tikves-vranec",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Tikveš winery",
-    "Vranec wine Tikveš"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-tikves-vranec.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%BD%D0%B0_%D0%BE%D0%B4_%D0%A2%D0%B8%D0%BA%D0%B2%D0%B5%D1%88.jpg",
+   "title": "File:Вина од Тиквеш.jpg",
+   "author": "Македонец",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "mk-mastika",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "mastika Strumica",
-    "mastika liqueur"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-mastika.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Mastika.jpg",
+   "title": "File:Mastika.jpg",
+   "author": "KVM MK",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2413,12 +2484,13 @@
  {
   "id": "mk-ohrid-filigree",
   "image": {
-   "status": "missing",
-   "note": "후보는 있으나 검토에서 채택하지 않음",
-   "searchQueries": [
-    "filigree Ohrid",
-    "silver filigree Macedonia"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-ohrid-filigree.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Needle_-_Macedonian_traditional_jewelry.jpg",
+   "title": "File:Needle - Macedonian traditional jewelry.jpg",
+   "author": "Orce Wiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2438,12 +2510,13 @@
  {
   "id": "mk-stobi-flips",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Stobi Flips",
-    "Vitaminka Prilep"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-stobi-flips.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Peanuts_maize_chips_2.jpg",
+   "title": "File:Peanuts maize chips 2.jpg",
+   "author": "Ondřej Langr",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2461,12 +2534,13 @@
  {
   "id": "mk-stanusina",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Stanušina wine",
-    "Stanushina grape"
-   ]
+   "file": "assets/images/souvenirs/mk/mk-stanusina.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%80%D0%BB%D0%BE%D1%82-_%D0%A1%D1%82%D0%B0%D0%BD%D1%83%D1%88%D0%B8%D0%BD%D0%B0.jpg",
+   "title": "File:Мерлот- Станушина.jpg",
+   "author": "Иван Ж",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2525,12 +2599,13 @@
  {
   "id": "al-olive-oil",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "olive oil Albania",
-    "olive grove Albania"
-   ]
+   "file": "assets/images/souvenirs/al/al-olive-oil.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg",
+   "title": "File:Bottle of olive oil.jpg",
+   "author": "margenauer from Pixabay",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2576,24 +2651,26 @@
  {
   "id": "al-kruje-kilim",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Krujë bazaar",
-    "Kruja bazaar carpets"
-   ]
+   "file": "assets/images/souvenirs/al/al-kruje-kilim.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_weaving_(6788240726).jpg",
+   "title": "File:Carpet weaving (6788240726).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "al-filigree",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "filigree Albania",
-    "Albanian filigree"
-   ]
+   "file": "assets/images/souvenirs/al/al-filigree.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Albanian_Filigree.JPG",
+   "title": "File:Albanian Filigree.JPG",
+   "author": "Albane.B",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2613,12 +2690,13 @@
  {
   "id": "al-gjirokaster-miniature",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Gjirokastër souvenir house",
-    "Gjirokaster bazaar souvenirs"
-   ]
+   "file": "assets/images/souvenirs/al/al-gjirokaster-miniature.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Gjirokast%C3%ABr_(42709243910).jpg",
+   "title": "File:Gjirokastër (42709243910).jpg",
+   "author": "Nicolas Vollmer from Paris [France]",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2637,35 +2715,39 @@
  {
   "id": "al-mulliri-vjeter",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Mulliri Vjetër"
-   ]
+   "file": "assets/images/souvenirs/al/al-mulliri-vjeter.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Macchiato_(7199366530).jpg",
+   "title": "File:Macchiato (7199366530).jpg",
+   "author": "Jen Arrr",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "al-bunkart",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Bunk'Art Tirana",
-    "Bunk Art museum"
-   ]
+   "file": "assets/images/souvenirs/al/al-bunkart.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bunk%27Art_1_Entrance.jpg",
+   "title": "File:Bunk'Art 1 Entrance.jpg",
+   "author": "BBB2021",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ro-magiun-topoloveni",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Magiun de prune Topoloveni",
-    "magiun Topoloveni"
-   ]
+   "file": "assets/images/souvenirs/ro/ro-magiun-topoloveni.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Powidl1.png",
+   "title": "File:Powidl1.png",
+   "author": "Accu",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2741,12 +2823,13 @@
  {
   "id": "ro-tuica",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Țuică",
-    "tuica bottle"
-   ]
+   "file": "assets/images/souvenirs/ro/ro-tuica.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Tuica_bottle_from_romania_(3776749792).jpg",
+   "title": "File:Tuica bottle from romania (3776749792).jpg",
+   "author": "Jessie Pearl from Yucaipa, CA, USA",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/%C8%9Auic%C4%83"
@@ -2770,24 +2853,26 @@
  {
   "id": "ro-bucovina-eggs",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Bucovina painted eggs",
-    "ouă încondeiate"
-   ]
+   "file": "assets/images/souvenirs/ro/ro-bucovina-eggs.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Oua_impistrite_bucovina.jpg",
+   "title": "File:Oua impistrite bucovina.jpg",
+   "author": "Răzvan Mihăilescu",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ro-ie",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Romanian ie blouse",
-    "ie romanească"
-   ]
+   "file": "assets/images/souvenirs/ro/ro-ie.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Ie_(Iasi,_Moldova,_end_of_XIX_cent.).jpg",
+   "title": "File:Ie (Iasi, Moldova, end of XIX cent.).jpg",
+   "author": "Unknown author Unknown author",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2819,12 +2904,13 @@
  {
   "id": "ro-dacia-miniature",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Dacia 1300 model car",
-    "Dacia 1300"
-   ]
+   "file": "assets/images/souvenirs/ro/ro-dacia-miniature.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:1971_Dacia_1300_Taxi_(2).jpg",
+   "title": "File:1971 Dacia 1300 Taxi (2).jpg",
+   "author": "TrainSimFan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2846,12 +2932,13 @@
  {
   "id": "ro-covrigi-buzau",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "covrigi",
-    "covrigi Buzău"
-   ]
+   "file": "assets/images/souvenirs/ro/ro-covrigi-buzau.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Covrigi-brasonveni.jpg",
+   "title": "File:Covrigi-brasonveni.jpg",
+   "author": "Nicubunu",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Covrigi"
@@ -2873,25 +2960,26 @@
  {
   "id": "bg-rose-cosmetics",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Bulgarian rose oil",
-    "rose water Bulgaria",
-    "Bulgarian rose cosmetics"
-   ]
+   "file": "assets/images/souvenirs/bg/bg-rose-cosmetics.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Rose_oil.jpg",
+   "title": "File:Rose oil.jpg",
+   "author": "Animsaj",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "bg-rose-lokum",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "rose lokum",
-    "rose Turkish delight"
-   ]
+   "file": "assets/images/souvenirs/bg/bg-rose-lokum.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Bulgarian_Lokum.jpg",
+   "title": "File:Bulgarian Lokum.jpg",
+   "author": "Kritzolina",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2913,12 +3001,13 @@
  {
   "id": "bg-sharena-sol",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Sharena sol",
-    "шарена сол"
-   ]
+   "file": "assets/images/souvenirs/bg/bg-sharena-sol.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Scharen_sol_20090502_002.JPG",
+   "title": "File:Scharen sol 20090502 002.JPG",
+   "author": "Politikaner",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Sharena_sol"
@@ -2927,12 +3016,13 @@
  {
   "id": "bg-mursalski-chai",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Mursalski tea",
-    "Sideritis scardica"
-   ]
+   "file": "assets/images/souvenirs/bg/bg-mursalski-chai.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Sideritis_scardica.jpg",
+   "title": "File:Sideritis scardica.jpg",
+   "author": "Lemur12",
+   "license": "Attribution",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -2980,12 +3070,13 @@
  {
   "id": "bg-chiprovtsi",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Chiprovtsi carpet",
-    "Chiprovtsi kilim"
-   ]
+   "file": "assets/images/souvenirs/bg/bg-chiprovtsi.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:BASA-2072K-1-339-4-Chiprovtsi-carpet.jpg",
+   "title": "File:BASA-2072K-1-339-4-Chiprovtsi-carpet.jpg",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/Chiprovtsi_kilim"
@@ -3045,24 +3136,26 @@
  {
   "id": "bg-shevitsa",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Bulgarian shevitsa embroidery",
-    "Bulgarian embroidery pattern"
-   ]
+   "file": "assets/images/souvenirs/bg/bg-shevitsa.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D0%B2%D0%B8%D1%86%D0%B0,_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D0%BB%D1%8A%D1%88%D0%BA%D0%BE.jpg",
+   "title": "File:Шевица, Казанлъшко.jpg",
+   "author": "Template:Rumiana Ivanova",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "md-bucuria",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Bucuria chocolate",
-    "Bucuria Chișinău"
-   ]
+   "file": "assets/images/souvenirs/md/md-bucuria.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%82%D1%8B_%D0%91%D1%83%D0%BA%D1%83%D1%80%D0%B8%D1%8F_-_%D0%94%D0%BE%D0%BD%D0%BE%D1%80.JPG",
+   "title": "File:Конфеты Букурия - Донор.JPG",
+   "author": "Донор",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3081,12 +3174,13 @@
  {
   "id": "md-dried-fruit",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "dried fruit market Chișinău",
-    "dried fruits market"
-   ]
+   "file": "assets/images/souvenirs/md/md-dried-fruit.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Jablka,_gruszki,_sliwki_suszone_z_Wandalina.jpg",
+   "title": "File:Jablka, gruszki, sliwki suszone z Wandalina.jpg",
+   "author": "Ministerstwo Rolnictwa i Rozwoju Wsi",
+   "license": "CC BY 3.0 pl",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3121,12 +3215,13 @@
  {
   "id": "md-rara-neagra",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Rara Neagra wine",
-    "Băbească neagră"
-   ]
+   "file": "assets/images/souvenirs/md/md-rara-neagra.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Negru_de_Purcari.png",
+   "title": "File:Negru de Purcari.png",
+   "author": "Adelina Palancica",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3146,24 +3241,26 @@
  {
   "id": "md-carpet",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Moldovan carpet",
-    "Bessarabian carpet"
-   ]
+   "file": "assets/images/souvenirs/md/md-carpet.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Moldovan_carpet_-_7..._(50037017312).jpg",
+   "title": "File:Moldovan carpet - 7... (50037017312).jpg",
+   "author": "Ion Chibzii from Chisinau, Republic of Moldova",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "md-martisor",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Mărțișor",
-    "martisor"
-   ]
+   "file": "assets/images/souvenirs/md/md-martisor.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Martisor_snowdrop.jpg",
+   "title": "File:Martisor snowdrop.jpg",
+   "author": "Andreirusan",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://en.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or"
@@ -3172,12 +3269,13 @@
  {
   "id": "md-black-pottery",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "black pottery Moldova",
-    "Hoginești pottery"
-   ]
+   "file": "assets/images/souvenirs/md/md-black-pottery.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceramica_Marginea.jpg",
+   "title": "File:Ceramica Marginea.jpg",
+   "author": "The original uploader was Bogdan29roman at Romanian Wikipedia .",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://moldova.travel/en/rutele-vietii/national-fair-of-potters-la-vatra-olarului-vasile/"
@@ -3186,12 +3284,13 @@
  {
   "id": "md-cricova",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Cricova winery",
-    "Cricova wine cellar"
-   ]
+   "file": "assets/images/souvenirs/md/md-cricova.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:MD.C.Cricova_-_vin%C4%83ria_-_feb_2021_-_03.jpg",
+   "title": "File:MD.C.Cricova - vinăria - feb 2021 - 03.jpg",
+   "author": "Gikü ( talk )",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://cricova.md/"
@@ -3211,59 +3310,65 @@
  {
   "id": "md-guguta",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Guguță",
-    "Gugutse Vangheli"
-   ]
+   "file": "assets/images/souvenirs/md/md-guguta.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%22%D0%93%D1%83%D0%B3%D1%83%D1%86%D1%8D%22.jpg",
+   "title": "File:Памятник \"Гугуцэ\".jpg",
+   "author": "Tihonhn",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "md-gagauz-dolls",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Gagauz costume",
-    "Gagauz textile"
-   ]
+   "file": "assets/images/souvenirs/md/md-gagauz-dolls.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Gagauz-children.jpg",
+   "title": "File:Gagauz-children.jpg",
+   "author": "Danyalov",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "by-kommunarka",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Kommunarka chocolate",
-    "Kommunarka Minsk"
-   ]
+   "file": "assets/images/souvenirs/by/by-kommunarka.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BC%D1%83%D0%BD%D0%B0%D1%80%D0%BA%D0%B0._%D0%A8%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B4%D0%BD%D1%8B_%D0%B1%D0%B0%D1%82%D0%BE%D0%BD%D1%87%D1%8B%D0%BA.jpg",
+   "title": "File:Камунарка. Шакаладны батончык.jpg",
+   "author": "Паўлюк Шапецька",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "by-spartak",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Spartak Gomel confectionery"
-   ]
+   "file": "assets/images/souvenirs/by/by-spartak.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:SpartakGomel.jpg",
+   "title": "File:SpartakGomel.jpg",
+   "author": "Alexander Sokolov",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "by-cranberries",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "cranberries in sugar",
-    "клюква в сахаре"
-   ]
+   "file": "assets/images/souvenirs/by/by-cranberries.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Cranberries_in_bowl.jpg",
+   "title": "File:Cranberries in bowl.jpg",
+   "author": "Corn cheese",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3389,12 +3494,13 @@
  {
   "id": "by-mtz-tractor",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "MTZ Belarus tractor",
-    "Belarus tractor"
-   ]
+   "file": "assets/images/souvenirs/by/by-mtz-tractor.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Belarus_80X_tractor,_Minsk_Tractor_Works.jpg",
+   "title": "File:Belarus 80X tractor, Minsk Tractor Works.jpg",
+   "author": "Szajci",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3412,12 +3518,13 @@
  {
   "id": "ua-kyiv-dry-jam",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Kyiv dry jam",
-    "Kyiv dry varenye"
-   ]
+   "file": "assets/images/souvenirs/ua/ua-kyiv-dry-jam.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Dry_pear_varenye_Kiev-style.jpg",
+   "title": "File:Dry pear varenye Kiev-style.jpg",
+   "author": "Tatyana Smetanina @ nyam.ru ; cropped by Off-shell",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3437,12 +3544,13 @@
  {
   "id": "ua-yurashky",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Yurashky gingerbread",
-    "Lviv gingerbread"
-   ]
+   "file": "assets/images/souvenirs/ua/ua-yurashky.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_Christmas_pink_gingerbread.jpg",
+   "title": "File:Ukrainian Christmas pink gingerbread.jpg",
+   "author": "UeArtemis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": [
    "https://lviv.travel/en/places/attractions/maisternia-prianikiv-iurashki"
@@ -3451,24 +3559,26 @@
  {
   "id": "ua-berry-jam",
   "image": {
-   "status": "missing",
-   "note": "자동 검색에서 조건에 맞는 사진 없음",
-   "searchQueries": [
-    "Carpathian blueberry jam",
-    "bilberry jam Ukraine"
-   ]
+   "file": "assets/images/souvenirs/ua/ua-berry-jam.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Blueberry_sauce.jpg",
+   "title": "File:Blueberry sauce.jpg",
+   "author": "Wen Tong Neo from Jurong West, Singapore, Singapore",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ua-honey",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "Ukrainian honey",
-    "honey Ukraine"
-   ]
+   "file": "assets/images/souvenirs/ua/ua-honey.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BC%D1%91%D0%B4.jpg",
+   "title": "File:Сотовый мёд.jpg",
+   "author": "George Shuklin",
+   "license": "CC BY-SA 1.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
@@ -3554,23 +3664,26 @@
  {
   "id": "ua-gunia",
   "image": {
-   "status": "missing",
-   "note": "검토 결과 정확히 일치하는 자유 라이선스 사진 없음",
-   "searchQueries": [
-    "GUNIA Project"
-   ]
+   "file": "assets/images/souvenirs/ua/ua-gunia.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B5%D1%87%D0%B8%D0%BA,_%D0%9A%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0_%D1%81%D1%96%D0%BC%27%D1%97_%D0%A2%D1%80%D0%BE%D1%86%D1%8C.jpg",
+   "title": "File:Глечик, Кераміка сім'ї Троць.jpg",
+   "author": "Meridian-mer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },
  {
   "id": "ua-stamps",
   "image": {
-   "status": "missing",
-   "note": "내려받기 실패: 썸네일을 받지 못함(429·잘림)",
-   "searchQueries": [
-    "Ukrposhta stamp",
-    "stamps of Ukraine 2022"
-   ]
+   "file": "assets/images/souvenirs/ua/ua-stamps.webp",
+   "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Ukraine,_2014-02.jpg",
+   "title": "File:Stamps of Ukraine, 2014-02.jpg",
+   "author": "Ukrposhta",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "modified": "크기 축소·WebP 변환"
   },
   "references": []
  },

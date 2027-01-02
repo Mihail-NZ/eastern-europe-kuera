@@ -1047,3 +1047,8 @@ a.tag.is-major:hover { background: var(--blue-ink); color: #fff; }
 @media (max-width: 560px) { .ab { padding: 12px; } .ab .ab-grid { grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 5px; } .ab-t b { font-size: 17px; } }
 .ab .ab-grid li { margin: 0; }
 .ab-t b .lc { font-weight: 400; color: var(--muted); margin-left: 1px; }
+
+/* 사진이 없는 칸은 현지 이름으로, 대표 물건 사진은 '예시 사진' 표시로 */
+.place-img.is-empty .place-photo span, .sv-ph.is-empty span { padding: 0 16px; text-align: center; font-size: 17px; font-weight: 600; letter-spacing: 0; line-height: 1.4; }
+.sv-ph { position: relative; }
+.sv-ex { position: absolute; left: 8px; bottom: 8px; padding: 2px 8px; border-radius: 999px; background: rgba(12, 22, 48, .72); color: #fff; font-size: 11px; line-height: 1.5; }

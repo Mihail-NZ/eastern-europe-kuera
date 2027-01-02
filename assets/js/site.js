@@ -552,16 +552,17 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
     const remote = p.image_remote || '';
     return p.image_downloaded && local ? [local, remote] : [remote, ''];
   }
+  // 출처 이름은 원본 주소에서 정한다
+  const photoHost = u => /flickr\.com/.test(u || '') ? 'Flickr' : 'Wikimedia Commons';
   function photoCredit(p) {
     if (!p.image_author) return '';
     const link = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
-    return `사진: ${link(p.image_source, p.image_author)} · ${link(p.image_license_url, p.image_license)} · Wikimedia Commons`;
+    return `사진: ${link(p.image_source, p.image_author)} · ${link(p.image_license_url, p.image_license)} · ${photoHost(p.image_source)}${p.image_sample ? ` · 예시 사진(${esc(p.image_sample)})` : ''}`;
   }
   function placePhoto(p, slug) {
     const [src, alt] = photoUrls(p, slug);
     // 라이선스를 확인한 실제 사진이 아직 없는 항목은 다른 사진으로 대신하지 않고 빈 상태로 둔다
-    if (!src) return `<figure class="place-img is-empty"><div class="place-photo"><span>사진 준비 중</span></div>
-    <figcaption>맞는 사진을 구하는 대로 채웁니다. 다른 사진으로 대신하지 않습니다.</figcaption></figure>`;
+    if (!src) return `<figure class="place-img is-empty"><div class="place-photo"><span lang="und">${esc(p.pl || p.title)}</span></div></figure>`;
     return `<figure class="place-img"><div class="place-photo"><img src="${esc(src)}" alt="${esc(p.image_subject || p.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"${alt ? ` data-alt="${esc(alt)}" onerror="this.onerror=null;this.src=this.dataset.alt"` : ''}></div>
     <figcaption>${photoCredit(p)}</figcaption></figure>`;
   }
@@ -575,8 +576,7 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
       : [['주재료', 'ingredients'], ['맛과 식감', 'taste'], ['현지 식문화', 'context'], ['어디서 먹나', 'where'], ['알레르기 정보', 'allergens'], ['참고', 'notes']];
     const lang = { czechia: 'cs', hungary: 'hu', slovakia: 'sk', slovenia: 'sl', croatia: 'hr', serbia: 'sr', estonia: 'et', moldova: 'ro', bulgaria: 'bg',
       romania: 'ro', latvia: 'lv', lithuania: 'lt', ukraine: 'uk', belarus: 'be', 'north-macedonia': 'mk', albania: 'sq', 'bosnia-herzegovina': 'bs', montenegro: 'sr', kosovo: 'sq' }[slug] || 'pl';
-    const noPhoto = items.filter(p => !photoUrls(p, slug)[0]).length;
-    return `<p class="img-note">사진은 Wikimedia Commons에 공개된 실제 촬영본이며, 저작자와 라이선스를 각 사진 아래에 적었습니다. 촬영한 ${kind === 'travel' ? '날씨·시기·구도' : kind === 'culture' ? '시기·장소' : '식당·지역·조리법'}에 따라 실제 모습은 다를 수 있습니다.${noPhoto ? ` 맞는 사진을 아직 찾지 못한 ${noPhoto}곳은 비워 두었습니다.` : ''}</p>
+    return `<p class="img-note">사진은 Wikimedia Commons에 공개된 실제 촬영본이며, 저작자와 라이선스를 각 사진 아래에 적었습니다. 꼭 맞는 사진이 없으면 비슷한 것을 "예시 사진"으로 표시했습니다. 촬영한 ${kind === 'travel' ? '날씨·시기·구도' : kind === 'culture' ? '시기·장소' : '식당·지역·조리법'}에 따라 실제 모습은 다를 수 있습니다.</p>
 <ul class="place-grid">${items.map(p => {
       const tags = kind === 'travel' ? [p.type, p.region] : kind === 'culture' ? [p.category, p.region] : [p.category];
       const src = (p.sources || []).map(k => sources[k]).filter(Boolean);
@@ -703,9 +703,9 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
   const svCountry = slug => SV && Object.keys(SV.countries).find(cc => SV.countries[cc].slug === slug);
   const svCat = id => ((SV && SV.cats.find(c => c[0] === id)) || [id, id])[1];
   function svPhoto(it, big) {
-    if (!it.img) return `<span class="sv-ph is-empty"><span>사진 준비 중</span></span>`;
+    if (!it.img) return `<span class="sv-ph is-empty"><span lang="und">${esc(it.lo || it.en)}</span></span>`;
     const [f, w, h] = it.img, tall = h > w * 1.08;
-    return `<span class="sv-ph${tall ? ' is-tall' : ''}"><img src="${ROOT}${esc(f)}" alt="${esc(it.ko)}" width="${w}" height="${h}"${big ? '' : ' loading="lazy"'} decoding="async"></span>`;
+    return `<span class="sv-ph${tall ? ' is-tall' : ''}"><img src="${ROOT}${esc(f)}" alt="${esc(it.ko)}" width="${w}" height="${h}"${big ? '' : ' loading="lazy"'} decoding="async">${it.img[7] ? '<span class="sv-ex">예시 사진</span>' : ''}</span>`;
   }
   function svCard(it, top) {
     return `<li class="sv-card${top ? ' is-top' : ''}" data-cat="${it.c}"${top ? '' : ` id="sv-${it.id}"`}><button type="button" class="sv-open" data-sv="${it.id}" aria-haspopup="dialog">
@@ -721,8 +721,8 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
     const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
     const host = u => u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0];
     const refs = [it.u ? link(it.u, `공식·관련 사이트 (${host(it.u)})`) : '', ...(it.r || []).map(u => link(u, /wikipedia/.test(u) ? '위키백과 문서' : host(u)))].filter(Boolean);
-    const credit = it.img ? `사진: ${esc(it.img[3])} · ${it.img[5] ? link(it.img[5], it.img[4]) : esc(it.img[4])} · ${link(it.img[6], 'Wikimedia Commons 원본')} · 크기 축소·WebP 변환`
-      : '이 상품과 정확히 일치하는 자유 라이선스 사진을 아직 찾지 못했습니다. 다른 사진으로 대신하지 않습니다.';
+    const credit = it.img ? `사진: ${esc(it.img[3])} · ${it.img[5] ? link(it.img[5], it.img[4]) : esc(it.img[4])} · ${link(it.img[6], `${photoHost(it.img[6])} 원본`)} · 크기 축소·WebP 변환${it.img[7] ? ` · 예시 사진: ${esc(it.img[7])}` : ''}`
+      : '';
     return `<div class="sv-dlg-ph">${svPhoto(it, true)}</div>
 <div class="sv-dlg-body">
   <p class="sv-cat">${esc(svCat(it.c))}${(it.t || []).map(t => ` · ${esc(t)}`).join('')}</p>
@@ -732,13 +732,12 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
   <dl class="sv-dl">
     ${row('지역', esc(it.rg))}${row('브랜드·제조사', esc(it.br))}
     ${warn ? row('구매 안내', '여행경보 지역이라 현지 구매를 안내하지 않습니다.') : row('현지에서 사기 좋은 곳', esc(it.b))}
-    ${row('예상 가격', '확인 필요 · 검증된 가격 자료가 없어 표시하지 않습니다.')}
-    ${row('국내 구매', esc(it.kr || '확인 필요'))}
+    ${row('국내 구매', it.kr && !/확인 필요/.test(it.kr) ? esc(it.kr) : '')}
     ${row('한국 반입 유의사항', esc(it.im ? SV.imports[it.im] : '개인 사용 목적의 일반 공산품입니다. 여행자 휴대품 면세 한도(1인 US$800) 안에서 반입하세요.'))}
-    ${row('정보 확인', it.v ? '상품 존재·원산지 확인' : '상품은 확인했으나 판매처·세부 정보는 다시 확인 필요')}
+    ${row('정보 확인', it.v ? '' : '판매처와 세부 정보는 구매 전에 다시 확인하세요.')}
   </dl>
   ${refs.length ? `<p class="sv-refs">참고: ${refs.join(' · ')}</p>` : ''}
-  <p class="sv-credit">${credit}</p>
+  ${credit ? `<p class="sv-credit">${credit}</p>` : ''}
 </div>`;
   }
   function souvenirSection(slug) {
@@ -748,10 +747,9 @@ ${window.REPORTS ? `<section class="home-reports wrap" id="reports" aria-labelle
     const top = meta.top.map(id => list.find(x => x.id === id)).filter(Boolean);
     const cats = SV.cats.filter(([id]) => list.some(x => x.c === id));
     const sorted = [...list].sort((a, b) => b.p - a.p);
-    const photos = list.filter(x => x.img).length;
     const html = `<div class="sv" data-sv-root="${cc}">
   ${meta.warn ? `<p class="sv-warn" role="note"><strong>여행경보 안내</strong> ${esc(meta.warn)}</p>` : ''}
-  <div class="sv-intro"><p class="sv-count"><strong>${list.length}</strong>개 추천 상품<small>사진 ${photos}개 확보</small></p><p>${esc(meta.why)}</p></div>
+  <div class="sv-intro"><p class="sv-count"><strong>${list.length}</strong>개 추천 상품</p><p>${esc(meta.why)}</p></div>
   <h3 class="sv-h">대표 TOP 3</h3>
   <ol class="sv-grid sv-top">${top.map(x => svCard(x, true)).join('')}</ol>
   <h3 class="sv-h">카테고리별 전체 상품</h3>
@@ -1777,19 +1775,17 @@ ${countryTabs(c, id)}
     return `<li class="src-row">
   <div class="src-name"><a href="${esc(s.source_url)}" target="_blank" rel="noopener">${esc(s.source_name)}</a><span class="src-cov">${esc((s.coverage_countries || []).join(', '))}</span></div>
   <div class="src-meta"><span class="src-m ${cls}">${esc(m)}</span><span class="src-v">${esc(s.verification_status)}${s.last_source_checked_at ? ` · ${fmtDate(s.last_source_checked_at)} 확인` : ''}</span></div>
-  ${s.access_notes ? `<p class="src-note">${esc(s.access_notes)}</p>` : ''}
   ${s.program ? `<p class="src-note src-prog">급여: ${esc(s.program.pay)} · 참가비: ${esc(s.program.fee)} · 자격: ${esc(s.program.eligibility)}</p>` : ''}
 </li>`;
   }
   function sourcesSection() {
-    const all = JOBS.sources, act = all.filter(s => s.active), off = all.filter(s => !s.active);
+    const act = JOBS.sources.filter(s => s.active);
     const count = m => act.filter(s => s.collection_method === m).length;
     return `<section class="jobs-sources" id="sources" aria-labelledby="src-h">
   <div class="section-head"><h2 id="src-h">출처 목록</h2></div>
-  <p class="src-summary">출처 ${all.length}곳 — 수동 검토 ${count('수동 검토')} · 링크 안내 ${count('링크 안내')} · 검토 대기 ${off.length} · <strong>자동 수집 연결 ${count('자동 수집')}</strong></p>
+  <p class="src-summary">출처 ${act.length}곳 · 수동 검토 ${count('수동 검토')} · 링크 안내 ${count('링크 안내')}</p>
   <p class="src-lead">수동 검토: 운영자가 매주 직접 확인 · 링크 안내: 직접 찾아보도록 안내하는 출처</p>
   ${SRC_GROUPS.map(([label, fn]) => { const list = act.filter(fn); return list.length ? `<h3 class="src-h3">${esc(label)} <span>${list.length}</span></h3><ul class="src-list">${list.map(sourceRow).join('')}</ul>` : ''; }).join('')}
-  ${off.length ? `<details class="src-off"><summary>검토 대기·비활성 출처 ${off.length}곳</summary><ul class="src-list">${off.map(sourceRow).join('')}</ul></details>` : ''}
 </section>`;
   }
 

@@ -8,7 +8,7 @@ $root = Split-Path $PSScriptRoot -Parent
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $ua = @{ 'User-Agent' = 'travel-route-site-photo-fetch/1.0 (static site build script)' }
 $slides = [ordered]@{
-  'prague-vienna-budapest' = @('assets/images/trip/prague-3.jpg', 'assets/images/trip/vienna-3.jpg', 'assets/images/trip/budapest-1.jpg')
+  'prague-vienna-budapest' = @('assets/images/trip/prague-3.jpg', 'assets/images/trip/vienna-3.jpg', 'assets/images/trip/budapest-1b.jpg')
   'croatia-classic'        = @('croatia/plitvice', 'assets/images/trip/split-2.jpg', 'assets/images/trip/dubrovnik-3.jpg')
   'baltic-capitals'        = @('assets/images/trip/tallinn-2.jpg', 'assets/images/trip/riga-1.jpg', 'assets/images/trip/vilnius-1.jpg')
   'transylvania'           = @('assets/images/trip/brasov-1.jpg', 'assets/images/trip/sighisoara-1.jpg', 'romania/sibiu')
