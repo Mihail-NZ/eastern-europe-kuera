@@ -1890,10 +1890,18 @@ ${countryTabs(c, id)}
   document.getElementById('site-footer')?.remove();
   const main = document.getElementById('main');
   const TRIP = window.TRIP_RENDER || {}; // 여행 카테고리(trip.js)
+  /* 데이터 파일을 못 불러왔으면(검색 로봇·불안정한 연결) prerender가 넣어 둔 본문을 빈 화면으로 덮어쓰지 않고 그대로 둔다. */
+  const needs = { home: ['COUNTRY_DATA', 'MAP_DATA'], countries: ['COUNTRY_DATA', 'MAP_DATA', 'WEEKLY_NEWS'], news: ['COUNTRY_DATA', 'MAP_DATA', 'NEWS_DATA', 'MAJOR_NEWS'],
+    jobs: ['COUNTRY_DATA', 'JOBS_DATA'], country: ['COUNTRY_DATA', 'MAP_DATA', 'COUNTRY_DEEP'], section: ['COUNTRY_DATA', 'COUNTRY_DEEP'] }[PAGE] || [];
+  const isNewsRedirect = PAGE === 'section' && body.dataset.section === 'news';
+  if (!isNewsRedirect && main.querySelector('h1') && needs.some(k => !window[k])) return;
+  // 홈은 지도가 중요하므로 뉴스만 없을 때는 지도를 그리고 뉴스 칸만 저장된 본문으로 되돌린다
+  const savedNews = PAGE === 'home' && !NEWS.length && main.querySelector('.home-news');
   ({ home: renderHome, countries: renderCountries, news: renderNews, jobs: renderJobs, games: renderGames, about: renderAbout,
      trip: m => TRIP.main && TRIP.main(m), 'trip-route': m => TRIP.route && TRIP.route(m, body.dataset.route), 'trip-best': m => TRIP.best && TRIP.best(m), 'trip-sim': m => TRIP.sim && TRIP.sim(m),
      country: m => renderCountry(m, body.dataset.slug),
      section: m => renderSection(m, body.dataset.slug, body.dataset.section) }[PAGE] || renderHome)(main);
+  if (savedNews) main.querySelector('.home-news').replaceWith(savedNews);
 })();
 
 // Load the optional app controls under the published project scope.
